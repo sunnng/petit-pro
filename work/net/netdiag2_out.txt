@@ -1,0 +1,520 @@
+class Kcp.KcpNative
+m .ctor ptr=0x7c3dc73514(?) inst System.Void()
+m kcp_client_get_tx_bandwidth ptr=0x7c3dc73534(?) static System.Int32(System.IntPtr)
+m kcp_client_get_peer_congestion ptr=0x7c3dc73554(?) static System.Int32(System.IntPtr)
+m kcp_client_create ptr=0x7c3dc73574(?) static System.IntPtr(Kcp.KcpClientInitParams&)
+m kcp_client_reconnect ptr=0x7c3dc73594(?) static System.Int32(System.IntPtr,System.UInt32,System.UInt32)
+m kcp_client_get_packet_loss ptr=0x7c3dc735b4(?) static System.Int32(System.IntPtr)
+m kcp_client_send_packet ptr=0x7c3dc735d4(?) static System.Int32(System.IntPtr,Kcp.KcpPacket*)
+m kcp_client_set_log_mask ptr=0x7c3dc735f4(?) static System.Void(System.IntPtr,System.Int32)
+m kcp_client_network_thread ptr=0x7c3dc73614(?) static System.Int32(System.IntPtr,System.Int32)
+m kcp_client_try_deque_event ptr=0x7c3dc73634(?) static System.Int32(System.IntPtr,Kcp.KcpEvent&)
+m kcp_packet_create ptr=0x7c3dc73654(?) static Kcp.KcpPacket*(System.Byte[],System.Int32)
+m kcp_client_disconnect ptr=0x7c3dc73674(?) static System.Void(System.IntPtr,System.UInt32,System.UInt32)
+m kcp_client_get_waitsnd ptr=0x7c3dc73694(?) static System.Int32(System.IntPtr)
+m kcp_set_log_callback ptr=0x7c3dc736b4(?) static System.Void(System.IntPtr)
+m kcp_packet_destroy ptr=0x7c3dc736d4(?) static System.Void(Kcp.KcpPacket*)
+m kcp_packet_create ptr=0x7c3dc736f4(?) static Kcp.KcpPacket*(System.Byte*,System.Int32)
+m kcp_client_get_rx_bandwidth ptr=0x7c3dc73714(?) static System.Int32(System.IntPtr)
+m kcp_client_get_rtt ptr=0x7c3dc73734(?) static System.Int32(System.IntPtr)
+m kcp_client_destroy ptr=0x7c3dc73754(?) static System.Void(System.IntPtr)
+m kcp_client_connect ptr=0x7c3dc73774(?) static System.Int32(System.IntPtr,Kcp.NativeKcpAddress&,System.UInt32,System.UInt32)
+class Kcp.KcpNative methods=20
+f LIB : System.String
+class Kcp.KcpNative fields=1
+class Kcp.KcpPacket
+class Kcp.KcpPacket methods=0
+f data : System.IntPtr
+f dataLen : System.UInt32
+class Kcp.KcpPacket fields=2
+class Kcp.KcpClientInitParams
+class Kcp.KcpClientInitParams methods=0
+f connection_timeout_time : System.UInt64
+f mtu : System.UInt32
+f snd_wnd : System.UInt32
+f rcv_wnd : System.UInt32
+f kcp_log_mask : System.Int32
+f is_debug_disable : System.Int32
+f byte_check_mode : System.Int32
+f debug_byte_check : System.Int32
+class Kcp.KcpClientInitParams fields=8
+class Kcp.NativeKcpAddress
+m op_Implicit ptr=0x7c3ddc7a54(?) static System.Net.IPEndPoint(Kcp.NativeKcpAddress)
+m op_Explicit ptr=0x7c3ddc7a74(?) static Kcp.NativeKcpAddress(System.Net.IPEndPoint)
+class Kcp.NativeKcpAddress methods=2
+f host : Kcp.AllHostAddress
+f port : System.UInt16
+class Kcp.NativeKcpAddress fields=2
+class Kcp.AllHostAddress
+class Kcp.AllHostAddress methods=0
+f is_ipv6 : System.Byte
+f host_v4 : System.UInt32
+f host_v6 : Kcp.AllHostAddress.<host_v6>e__FixedBuffer
+class Kcp.AllHostAddress fields=3
+class miHoYo.HYG.Network.NetHandler
+m .ctor ptr=0x7c3e0a9474(?) inst System.Void()
+m .cctor ptr=0x7c3e0a9494(?) static System.Void()
+m RegisterCmdHandler ptr=0x7c3e0a94b4(?) inst System.Boolean(HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>)
+m RegisterCmdHandler ptr=0x7c3e0a94d4(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>,System.UInt32)
+m BeginDispatchHold ptr=0x7c3e0a94f4(?) static System.Void(Proto.IProtoMessage)
+m TryGetCmdType ptr=0x7c3e0a9514(?) inst System.Boolean(System.Int32,System.Type&)
+m IsEscapeRetCode ptr=0x7c3e0a9534(?) inst System.Boolean(Google.Protobuf.IMessage,System.Int32)
+m TimeCount ptr=0x7c3e0a9554(?) inst System.Void()
+m UnregisterCmdHandler ptr=0x7c3e0a9574(?) inst System.Void(HotProto.IHotProtoFacadeFactory)
+m EndDispatchHold ptr=0x7c3e0a9594(?) static System.Void(Proto.IProtoMessage)
+m OnPlayerRetcodeHintNotify ptr=0x7c3e0a95b4(?) inst System.Void(Proto.PlayerRetcodeHintNotify)
+m get_instance ptr=0x7c3e0a95d4(?) static miHoYo.HYG.Network.NetHandler()
+m RegisterCmdHandler ptr=0x7c3e0a95f4(?) inst System.Boolean(System.Action<Google.Protobuf.IMessage>,System.Type,System.UInt32)
+m MockOnMsgHandler ptr=0x7c3e0a9614(?) inst System.Void(System.Type,Google.Protobuf.IMessage)
+m UnregisterCmdHandler ptr=0x7c3e0a9634(?) inst System.Void(System.Action<ABA34AE9343DBE78>)
+m SendData ptr=0x7c3e0a9654(?) inst System.Void(System.Int32,System.Byte[],System.Action)
+m FlushMsgCount ptr=0x7c3e0a9674(?) inst System.Void()
+m CountAbilityByIds ptr=0x7c3e0a9694(?) inst System.Void(System.Collections.Generic.List<System.ValueTuple<System.UInt32,System.Single>>)
+m UnregisterCmdHandler ptr=0x7c3e0a96b4(?) inst System.Void(HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>)
+m PackAndSend ptr=0x7c3e0a96d4(?) inst System.Void(Proto.IProtoMessage,System.Boolean,System.UInt32)
+m IsGloballyEscapedRetcode ptr=0x7c3e0a96f4(?) static System.Boolean(Proto.Retcode)
+m Send ptr=0x7c3e0a9714(?) inst System.Void(Proto.IProtoMessage,System.Action<Google.Protobuf.IMessage>,System.Type,System.Boolean)
+m OnShowTipsRsp ptr=0x7c3e0a9734(?) inst System.Void(Proto.ShowTipsRsp)
+m Send ptr=0x7c3e0a9754(?) inst System.Void(HotProto.IHotProtoFacade,HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>,System.Boolean,System.Boolean)
+m RemoveMsgHandler ptr=0x7c3e0a9774(?) static System.Void(System.Collections.Generic.List<miHoYo.HYG.Network.NetHandler.INetMsgHandler>,System.Delegate)
+m RegisterLuaCmdHandler ptr=0x7c3e0a9794(?) inst System.Boolean(System.Int32,System.Action<Google.Protobuf.IMessage>)
+m PreCheck ptr=0x7c3e0a97b4(?) inst System.Boolean()
+m TryCreateDic ptr=0x7c3e0a97d4(?) inst System.Void(miHoYo.HYG.Network.NetHandler.MsgId,System.Boolean)
+m TryCreateAbilityDic ptr=0x7c3e0a97f4(?) inst System.Void(System.UInt32)
+m Send ptr=0x7c3e0a9814(?) inst System.Void(System.Int32,System.Byte[],System.Action)
+m SendRpc ptr=0x7c3e0a9834(?) inst System.UInt32(Proto.IProtoMessage,System.Action<ABA34AE9343DBE78>,System.Boolean,System.Boolean)
+m EndSample ptr=0x7c3e0a9854(?) static System.Void()
+m RegisterCmdHandler ptr=0x7c3e0a9874(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>)
+m ProcessNetPacket ptr=0x7c3e0a9894(?) inst System.Void(E9FFDDF99763FA5A)
+m GetCmdTypeStr ptr=0x7c3e0a98b4(?) inst System.String(System.Type)
+m UnregisterRpcHandler ptr=0x7c3e0a98d4(?) inst System.Void(System.UInt32)
+m CheckRectCode ptr=0x7c3e0a98f4(?) inst System.Void(System.UInt32,Google.Protobuf.IMessage)
+m CountMsg ptr=0x7c3e0a9914(?) inst System.Void(E9FFDDF99763FA5A,System.Boolean)
+m OnProtoFreqLimitNotify ptr=0x7c3e0a9934(?) inst System.Void(Proto.ProtoFreqLimitNotify)
+m CollectAbilityByDoRecurrent ptr=0x7c3e0a9954(?) inst System.Void(Proto.ProtoMessageBase,System.Collections.Generic.List<System.ValueTuple<System.UInt32,System.Single>>)
+m BindMsgHandlerType ptr=0x7c3e0a9974(?) static System.Void(miHoYo.HYG.Network.NetHandler.MsgHandler,System.Type)
+m OnMapPlayMoveRsp ptr=0x7c3e0a9994(?) inst System.Void(Proto.MapPlayMoveRsp)
+m IsEscapeRetCode ptr=0x7c3e0a99b4(?) inst System.Boolean(System.Type,System.Int32)
+m RegisterCmdHandler ptr=0x7c3e0a99d4(?) inst System.Boolean(System.Action<Google.Protobuf.IMessage>,System.Type)
+m Send ptr=0x7c3e0a99f4(?) inst System.Void(Proto.IProtoMessage,System.Action<ABA34AE9343DBE78>,System.Boolean,System.Boolean)
+m UnregisterCmdHandler ptr=0x7c3e0a9a14(?) inst System.Void(System.Action<Google.Protobuf.IMessage>,System.Type)
+m TryGetAbilityIdFromNode ptr=0x7c3e0a9a34(?) static System.Boolean(Proto.ProtoMessageBase,System.UInt32&,System.Single&)
+m MockOnMsgHandler ptr=0x7c3e0a9a54(?) inst System.Void(ABA34AE9343DBE78)
+m InitCmdDic ptr=0x7c3e0a9a74(?) inst System.Void()
+m GetCmdId ptr=0x7c3e0a9a94(?) inst System.Int32()
+m TryGetSampleMarker ptr=0x7c3e0a9ab4(?) static System.Boolean(System.Type,System.Delegate,Unity.Profiling.ProfilerMarker&)
+m UnregisterLuaCmdHandler ptr=0x7c3e0a9ad4(?) inst System.Void(System.Int32)
+m GetCmdTypeStr ptr=0x7c3e0a9af4(?) inst System.String(System.Int32)
+m InvokeMsgHandlers ptr=0x7c3e0a9b14(?) static System.Void(miHoYo.HYG.Network.NetHandler.MsgHandler,Google.Protobuf.IMessage,System.Boolean,System.UInt32)
+m IniRegHandler ptr=0x7c3e0a9b34(?) inst System.Void()
+m Send ptr=0x7c3e0a9b54(?) inst System.Void(HotProto.IHotProtoFacade,System.Boolean,System.Boolean)
+m get_CurrentReceivedClientSequenceId ptr=0x7c3e0a9b74(?) static System.UInt32()
+m CountSubMsg ptr=0x7c3e0a9b94(?) inst System.Void(E9FFDDF99763FA5A,System.Int32,System.Type,System.Boolean,System.Int32)
+m Send ptr=0x7c3e0a9bb4(?) inst System.Void(Proto.IProtoMessage,System.Boolean,System.Boolean)
+m RegisterCmdHandlerBefore ptr=0x7c3e0a9bd4(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>)
+m GetCmdId ptr=0x7c3e0a9bf4(?) inst System.Int32(System.Type)
+m CountSplitMsg ptr=0x7c3e0a9c14(?) inst System.Void(E9FFDDF99763FA5A,System.Boolean)
+m CountAbility ptr=0x7c3e0a9c34(?) inst System.Void(System.UInt32,System.Single)
+m BeginSample ptr=0x7c3e0a9c54(?) static System.Void(System.Type,miHoYo.HYG.Network.NetHandler.INetMsgHandler)
+class miHoYo.HYG.Network.NetHandler methods=64
+f _protoType2IdLut : System.Collections.Generic.Dictionary<System.Type,System.Int32>
+f msgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+f _protoId2TypeLut : System.Collections.Generic.Dictionary<System.Int32,System.Type>
+f oneSecondSizeMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+f _freqLimitRecords : System.Collections.Generic.Dictionary<System.UInt32,miHoYo.HYG.Network.NetHandler.FreqLimitRecord>
+f oneSecondMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+f sendAbilityMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+f receiveSumary : miHoYo.HYG.Tool.SimpleRingList<System.Int32>
+f sendAbilitySizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+f sendSumary : miHoYo.HYG.Tool.SimpleRingList<System.Int32>
+f pendingsAfterSnapshot : System.Collections.Generic.List<miHoYo.HYG.IAuthorityPendingRequest>
+f _protoTypeToString : System.Collections.Generic.Dictionary<System.Type,System.String>
+f receSizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+f receMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+f oneSecondSendAbilityMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+f oneSecondSendAbilitySizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+f oneSecondReceMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+f rpcRspHandlers : System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.Dictionary<System.UInt32,miHoYo.HYG.Network.NetHandler.MsgHandler>>
+f oneSecondReceSizeMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+f notifyHandlers : System.Collections.Generic.Dictionary<System.Int32,miHoYo.HYG.Network.NetHandler.MsgHandler>
+f msgSizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+f record : System.Boolean
+f _lastFlushTime : System.Single
+f _instance : miHoYo.HYG.Network.NetHandler
+f CountKey : miHoYo.HYG.Network.NetHandler.MsgId
+f _currentReceivedClientSequenceId : System.UInt32
+f isShowNpc : System.Boolean
+f kFreqLimitReportIntervalSec : System.Single
+f DefautSaveCount : System.Int32
+class miHoYo.HYG.Network.NetHandler fields=29
+class miHoYo.HYG.Network.NetManager
+m .ctor ptr=0x7c3dd30614(?) inst System.Void()
+m .cctor ptr=0x7c3dd30634(?) static System.Void()
+m get_serverLruList ptr=0x7c3dd30654(?) inst miHoYo.HYG.Network.ServerLRUList()
+m <>iFixBaseProxy_LateTick ptr=0x7c3dd30674(?) inst System.Void()
+m CommitGateConnected ptr=0x7c3dd30694(?) inst System.Boolean()
+m HandleError ptr=0x7c3dd306b4(?) inst System.Void(miHoYo.HYG.Network.NetError)
+m FinishAllPingDispatchAddress ptr=0x7c3dd306d4(?) inst System.Void()
+m ClearServerPattern ptr=0x7c3dd306f4(?) inst System.Void()
+m GetCurrentServerConfig ptr=0x7c3dd30714(?) inst miHoYo.HYG.Network.ServerConfigAddress()
+m get_PlayerSwitchGateDisconnectTimeout ptr=0x7c3dd30734(?) inst System.Single()
+m GetDateTimeFromTimeStamp ptr=0x7c3dd30754(?) inst System.DateTime(System.UInt32)
+m StopAllActiveDispatchRttRequests ptr=0x7c3dd30774(?) inst System.Void()
+m InitAssignments ptr=0x7c3dd30794(?) inst System.Void()
+m HandleSdkMessage ptr=0x7c3dd307b4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+m get_IsGateConnectTimeout ptr=0x7c3dd307d4(?) inst System.Boolean()
+m HasServerSelectHistory ptr=0x7c3dd307f4(?) inst System.Boolean()
+m get_PlayerSwitchGateConnectHost ptr=0x7c3dd30814(?) inst System.String()
+m SortByReferenceOptimized ptr=0x7c3dd30834(?) inst System.Void(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>&,System.Collections.Generic.List<System.String>)
+m SortServerList ptr=0x7c3dd30854(?) inst System.Void()
+m set_lastIPAddress ptr=0x7c3dd30874(?) inst System.Void(System.Net.IPAddress)
+m StartConnect ptr=0x7c3dd30894(?) inst System.Void()
+m OnPlayerSwitchGateSceneNotify ptr=0x7c3dd308b4(?) inst System.Void(Proto.SelfEnterSceneNotify)
+m StartAllPingDispatchAddress ptr=0x7c3dd308d4(?) inst System.Void()
+m get_PlayerSwitchGateEnterSceneTimeout ptr=0x7c3dd308f4(?) inst System.Single()
+m get_DeferConnectOnLoginScene ptr=0x7c3dd30914(?) inst System.Boolean()
+m StartGateResolve ptr=0x7c3dd30934(?) inst System.Boolean(System.String,miHoYo.HYG.Network.NetManager.GateDnsState)
+m get_curRegionInfo ptr=0x7c3dd30954(?) inst Proto.RegionInfo()
+m SendPacket ptr=0x7c3dd30974(?) inst System.Void(F0DEC767047ED33D,System.String)
+m ClearSelection ptr=0x7c3dd30994(?) inst System.Void()
+m ValidatePlayerSwitchGateContext ptr=0x7c3dd309b4(?) inst System.Boolean(System.String&)
+m get_HasPlayerSwitchGateSceneEntered ptr=0x7c3dd309d4(?) inst System.Boolean()
+m AddPacketCache ptr=0x7c3dd309f4(?) inst System.Void(F0DEC767047ED33D)
+m GetSocketState ptr=0x7c3dd30a14(?) inst miHoYo.HYG.Network.ClientState()
+m HandleRetCode ptr=0x7c3dd30a34(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+m AddGateAddress ptr=0x7c3dd30a54(?) static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.Net.IPAddress)
+m HandleError ptr=0x7c3dd30a74(?) inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+m FailPlayerSwitchGate ptr=0x7c3dd30a94(?) inst System.Void(System.String)
+m GetDispatchAliveUrl ptr=0x7c3dd30ab4(?) static System.String(System.String)
+m get_IsPlayerSwitchGateWaitingScene ptr=0x7c3dd30ad4(?) inst System.Boolean()
+m TryBeginPlayerSwitchGateConnect ptr=0x7c3dd30af4(?) inst System.Boolean()
+m GoBackHomeInternal ptr=0x7c3dd30b14(?) inst System.Collections.IEnumerator(System.Boolean,System.Single)
+m CalculateWaitTime ptr=0x7c3dd30b34(?) inst System.Single()
+m Init ptr=0x7c3dd30b54(?) inst System.Void()
+m get_clientType ptr=0x7c3dd30b74(?) inst miHoYo.HYG.Network.ClientType()
+m StartPreConnect ptr=0x7c3dd30b94(?) inst System.Void(miHoYo.HYG.GameConfig,System.Action)
+m TryGetKcpPeerCongestion ptr=0x7c3dd30bb4(?) static System.Boolean(System.UInt32&)
+m ResetServerStop ptr=0x7c3dd30bd4(?) inst System.Void()
+m OnApplicationFocus ptr=0x7c3dd30bf4(?) inst System.Void(System.Boolean)
+m ShowErrorDialog ptr=0x7c3dd30c14(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Action)
+m set_curRegionInfo ptr=0x7c3dd30c34(?) inst System.Void(Proto.RegionInfo)
+m set_isDispatchRttProbeComplete ptr=0x7c3dd30c54(?) inst System.Void(System.Boolean)
+m set_mNetState ptr=0x7c3dd30c74(?) static System.Void(miHoYo.HYG.Network.NetState)
+m Tick ptr=0x7c3dd30c94(?) inst System.Void()
+m BeginPlayerSwitchGateConnectPhase ptr=0x7c3dd30cb4(?) inst System.Void()
+m BeginPlayerSwitchGateControlledDisconnect ptr=0x7c3dd30cd4(?) inst System.Void()
+m HandlePlayerSwitchGateDisconnected ptr=0x7c3dd30cf4(?) inst System.Boolean(Proto.ENetReason)
+m InitClient ptr=0x7c3dd30d14(?) inst System.Void(miHoYo.HYG.Network.ClientType)
+m OnLoadingStateChange ptr=0x7c3dd30d34(?) inst System.Void(System.Object)
+m get_lastIPAddress ptr=0x7c3dd30d54(?) inst System.Net.IPAddress()
+m ReLoginEnd ptr=0x7c3dd30d74(?) inst System.Void()
+m CompleteOneDispatchRttProbe ptr=0x7c3dd30d94(?) inst System.Void()
+m StartGoBackHome ptr=0x7c3dd30db4(?) inst System.Void()
+m set_curStopServerInfo ptr=0x7c3dd30dd4(?) inst System.Void(Proto.StopServerInfo)
+m ReleaseDispatchRttRequest ptr=0x7c3dd30df4(?) inst System.Void(UnityEngine.Networking.UnityWebRequest)
+m ResetPlayerSwitchGateRuntime ptr=0x7c3dd30e14(?) inst System.Void()
+m IsSecondDispatchReady ptr=0x7c3dd30e34(?) inst System.Boolean(System.String)
+m StartCoroutine ptr=0x7c3dd30e54(?) inst UnityEngine.Coroutine(System.Collections.IEnumerator)
+m TryCloseClient ptr=0x7c3dd30e74(?) inst System.Boolean()
+m TickAssignments ptr=0x7c3dd30e94(?) inst System.Void()
+m <HandleSdkMessage>b__100_0 ptr=0x7c3dd30eb4(?) inst System.Void()
+m FailGateConnect ptr=0x7c3dd30ed4(?) inst System.Boolean(System.Boolean,System.String)
+m ConnectCoroutine ptr=0x7c3dd30ef4(?) inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.NetProcessBase>,System.Action)
+m IsGateLoopbackRejected ptr=0x7c3dd30f14(?) static System.Boolean(System.Net.IPAddress)
+m OnReceivePacketStruct ptr=0x7c3dd30f34(?) inst System.Boolean(BD61BA4E647DFE93)
+m ClearOnBackHome ptr=0x7c3dd30f54(?) inst System.Void()
+m IsInLogoOrLoading ptr=0x7c3dd30f74(?) inst System.Boolean()
+m NetworkTick ptr=0x7c3dd30f94(?) inst System.Void()
+m StartPlayerSwitchGate ptr=0x7c3dd30fb4(?) inst System.Void(Proto.PlayerSwitchGateNotify)
+m Disconnect ptr=0x7c3dd30fd4(?) inst System.Void(Proto.ENetReason)
+m get_isSocketConnected ptr=0x7c3dd30ff4(?) inst System.Boolean()
+m GateNowMs ptr=0x7c3dd31014(?) static System.Double()
+m Destroy ptr=0x7c3dd31034(?) inst System.Void()
+m NetReachability ptr=0x7c3dd31054(?) inst System.Boolean()
+m OnDisconnectedCallback ptr=0x7c3dd31074(?) inst System.Void(System.UInt32)
+m get_PlayerSwitchGateSocketType ptr=0x7c3dd31094(?) inst miHoYo.HYG.Network.ClientType()
+m CancelPlayerSwitchGatePendingConnect ptr=0x7c3dd310b4(?) inst System.Void()
+m HandleErrorInternal ptr=0x7c3dd310d4(?) inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+m SetPingInterval ptr=0x7c3dd310f4(?) inst System.Void(System.Int32)
+m StopProcess ptr=0x7c3dd31114(?) inst System.Void()
+m get_mNetState ptr=0x7c3dd31134(?) static miHoYo.HYG.Network.NetState()
+m GetIP ptr=0x7c3dd31154(?) inst System.String()
+m CompletePlayerSwitchGateSuccess ptr=0x7c3dd31174(?) inst System.Void()
+m StopCoroutine ptr=0x7c3dd31194(?) inst System.Void(UnityEngine.Coroutine)
+m get_PlayerSwitchGateTicket ptr=0x7c3dd311b4(?) inst System.String()
+m ConnectGateServer ptr=0x7c3dd311d4(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.String,System.String,System.Boolean,System.UInt32,System.Int32)
+m get_PlayerSwitchGateHandshakeTimeout ptr=0x7c3dd311f4(?) inst System.Single()
+m ConnectGameServer ptr=0x7c3dd31214(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Int32)
+m IsConnect ptr=0x7c3dd31234(?) inst System.Boolean()
+m GetClientRTT ptr=0x7c3dd31254(?) inst System.UInt32()
+m TryCompletePlayerSwitchGateHandshake ptr=0x7c3dd31274(?) inst System.Boolean(Proto.PlayerSwitchGateRsp,System.String&)
+m GetNextClientSequenceId ptr=0x7c3dd31294(?) inst System.UInt32()
+m SetClientNull ptr=0x7c3dd312b4(?) inst System.Void()
+m get_PlayerSwitchGateConnectTimeout ptr=0x7c3dd312d4(?) inst System.Single()
+m get_UsePacketStruct ptr=0x7c3dd312f4(?) inst System.Boolean()
+m ReLogin ptr=0x7c3dd31314(?) inst System.Void(System.Boolean)
+m SetServerStop ptr=0x7c3dd31334(?) inst System.Void(Proto.StopServerInfo,System.String)
+m OnReceivePacket ptr=0x7c3dd31354(?) inst System.Boolean(F0DEC767047ED33D)
+m OnGateResolveCompleted ptr=0x7c3dd31374(?) inst System.Void(System.IAsyncResult)
+m CheckConnectFromBack ptr=0x7c3dd31394(?) inst System.Void()
+m RemoveCache ptr=0x7c3dd313b4(?) inst System.Void(System.UInt32)
+m DisconnectGameServer ptr=0x7c3dd313d4(?) inst System.Void()
+m ShowErrorDialog ptr=0x7c3dd313f4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,miHoYo.HYG.Network.NetManager.NetInfoPack)
+m PingRegionAddress ptr=0x7c3dd31414(?) inst System.Collections.IEnumerator(miHoYo.HYG.Network.ServerConfigAddress)
+m PreparePlayerSwitchGateReconnectState ptr=0x7c3dd31434(?) inst System.Void()
+m TryBeginConnect ptr=0x7c3dd31454(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Net.IPAddress&)
+m HandleError ptr=0x7c3dd31474(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+m AddGateAddress ptr=0x7c3dd31494(?) static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.String)
+m BeginPlayerSwitchGateHandshakePhase ptr=0x7c3dd314b4(?) inst System.Void()
+m LateTick ptr=0x7c3dd314d4(?) inst System.Void()
+m PingAllDispatchAddress ptr=0x7c3dd314f4(?) inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>)
+m RequestSecondDispatchInBackground ptr=0x7c3dd31514(?) inst System.Void()
+m StopGateCoroutine ptr=0x7c3dd31534(?) inst System.Void()
+m OnConnectedCallback ptr=0x7c3dd31554(?) inst System.Void()
+m GetAllAddress ptr=0x7c3dd31574(?) inst System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>()
+m <PingAllDispatchAddress>b__71_0 ptr=0x7c3dd31594(?) inst System.Boolean()
+m get_isDispatchRttProbeComplete ptr=0x7c3dd315b4(?) inst System.Boolean()
+m SelectServer ptr=0x7c3dd315d4(?) inst System.Void(miHoYo.HYG.Network.ServerConfigAddress)
+m CancelGateConnect ptr=0x7c3dd315f4(?) inst System.Void()
+m get_curStopServerInfo ptr=0x7c3dd31614(?) inst Proto.StopServerInfo()
+m ShowNetInfoPage ptr=0x7c3dd31634(?) inst System.Void(System.String,System.String,System.Action,System.String,System.Action,System.Action)
+m BuildStopServerMessage ptr=0x7c3dd31654(?) inst System.String()
+m GetNextClientMessageId ptr=0x7c3dd31674(?) inst System.UInt32()
+m StopAllPingDispatchAddress ptr=0x7c3dd31694(?) inst System.Void()
+m ClearSecondDispatchData ptr=0x7c3dd316b4(?) inst System.Void()
+m SetClientNull ptr=0x7c3dd316d4(?) inst System.Void(A194B13FC5822776)
+m get_IsGateConnectFailed ptr=0x7c3dd316f4(?) inst System.Boolean()
+m get_PlayerSwitchGateUid ptr=0x7c3dd31714(?) inst System.UInt32()
+m GetClient ptr=0x7c3dd31734(?) inst A194B13FC5822776()
+m <>iFixBaseProxy_ClearOnBackHome ptr=0x7c3dd31754(?) inst System.Void()
+m <>iFixBaseProxy_ReloadRes ptr=0x7c3dd31774(?) inst System.Void()
+m get_IsGateConnectSucceeded ptr=0x7c3dd31794(?) inst System.Boolean()
+m ShowServerStop ptr=0x7c3dd317b4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+m get_PlayerSwitchGateConnectPort ptr=0x7c3dd317d4(?) inst System.UInt16()
+m ReloadRes ptr=0x7c3dd317f4(?) inst System.Void()
+m RestartProcess ptr=0x7c3dd31814(?) inst System.Void()
+m AddAddress ptr=0x7c3dd31834(?) inst System.Void(miHoYo.HYG.Network.ServerConfigAddress,miHoYo.HYG.Network.DispatchServerType)
+m get_HasPlayerSwitchGateSocketBroken ptr=0x7c3dd31854(?) inst System.Boolean()
+m get_HasPlayerSwitchGateDisconnectCompleted ptr=0x7c3dd31874(?) inst System.Boolean()
+m <>iFixBaseProxy_Tick ptr=0x7c3dd31894(?) inst System.Void()
+m GetDefaultServerConfig ptr=0x7c3dd318b4(?) inst miHoYo.HYG.Network.ServerConfigAddress(System.String)
+m set_DeferConnectOnLoginScene ptr=0x7c3dd318d4(?) inst System.Void(System.Boolean)
+m BgSecondDispatchWrapper ptr=0x7c3dd318f4(?) inst System.Collections.IEnumerator(miHoYo.HYG.Network.SecondDispatchProc,miHoYo.HYG.Network.ServerConfigAddress)
+m IsUsableGateAddress ptr=0x7c3dd31914(?) static System.Boolean(System.Net.IPAddress)
+m get_IsPlayerSwitchGateInProgress ptr=0x7c3dd31934(?) inst System.Boolean()
+m TryGetKcpWaitSnd ptr=0x7c3dd31954(?) static System.Boolean(System.UInt32&)
+m GateConnectCoroutine ptr=0x7c3dd31974(?) inst System.Collections.IEnumerator(miHoYo.HYG.Network.ClientType,System.Boolean,System.String,System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>)
+m ShowNetInfoPage ptr=0x7c3dd31994(?) inst System.Void(miHoYo.HYG.Network.NetManager.NetInfoPack)
+class miHoYo.HYG.Network.NetManager methods=157
+f _assignments : System.Collections.Generic.List<F52FC0D6676F30D4>
+f _serverLruList : miHoYo.HYG.Network.ServerLRUList
+f _curStopServerInfoRef : HYGProtoTool.ProtoRef<Proto.StopServerInfo>
+f curStopServerMsg : System.String
+f <lastIPAddress>k__BackingField : System.Net.IPAddress
+f _pingAllRegionAddressCoroutine : UnityEngine.Coroutine
+f _coroutine : miHoYo.HYG.Network.NetCoroutine
+f curServerName : System.String
+f _allAddressPingCoroutines : System.Collections.Generic.List<UnityEngine.Coroutine>
+f packetCache : System.Collections.Generic.List<F0DEC767047ED33D>
+f _bgSecondDispatchCoroutine : UnityEngine.Coroutine
+f _bgDispatchedServerName : System.String
+f _activeDispatchRttRequests : System.Collections.Generic.HashSet<UnityEngine.Networking.UnityWebRequest>
+f _curRegionInfoRef : HYGProtoTool.ProtoRef<Proto.RegionInfo>
+f cacheCallbackDic : System.Collections.Generic.Dictionary<System.UInt32,System.Action>
+f curServerConfig : miHoYo.HYG.Network.ServerConfigAddress
+f _processes : System.Collections.Generic.List<miHoYo.HYG.Network.NetProcessBase>
+f _playerSwitchGateContext : miHoYo.HYG.Network.NetManager.PlayerSwitchGateContext
+f _waitPack : miHoYo.HYG.Network.NetManager.NetWaitPack
+f serverPatterns : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.DispatchServerType,miHoYo.HYG.Network.ServerConfigPattern>
+f _client : A194B13FC5822776
+f _gateCoroutine : UnityEngine.Coroutine
+f runInMain : System.Action
+f _connectStartTime : System.Single
+f _reLoginTryCount : System.Int32
+f isGoBackHome : System.Boolean
+f _gateConnectTimeout : System.Boolean
+f _hasFocus : System.Boolean
+f _playerSwitchGateSocketBroken : System.Boolean
+f _hasStartProcess : System.Boolean
+f _isPlayerSwitchGateFallbacking : System.Boolean
+f _isInLoading : System.Boolean
+f _isPlayerSwitchGateInProgress : System.Boolean
+f _gateResult : miHoYo.HYG.Network.NetManager.GateConnectResult
+f _gateVersion : System.Int32
+f _clientMessageId : System.UInt32
+f reloginType : miHoYo.HYG.Network.ReLoginType
+f _playerSwitchGateLastDisconnectReason : Proto.ENetReason
+f _hasReportedLoadingClose : System.Boolean
+f <DeferConnectOnLoginScene>k__BackingField : System.Boolean
+f _onNetWaitingShowing : System.Boolean
+f _playerSwitchGatePreparedReconnectState : System.Boolean
+f _clientGen : System.Int32
+f _clientSequenceId : System.UInt32
+f _playerSwitchGateSceneEntered : System.Boolean
+f _inProcessing : System.Boolean
+f _isPlayerSwitchGateControlledDisconnect : System.Boolean
+f displayBlackScreenAfterLightReLogin : System.Boolean
+f _isSocketConnected : System.Boolean
+f isReLogin : System.Boolean
+f _hasReportedLoadingOpen : System.Boolean
+f <isDispatchRttProbeComplete>k__BackingField : System.Boolean
+f _clientType : miHoYo.HYG.Network.ClientType
+f _pauseApplicationTime : System.Single
+f secondClock : System.Double
+f _playerSwitchGatePhase : miHoYo.HYG.Network.NetManager.PlayerSwitchGatePhase
+f givenUID : System.UInt32
+f _gateDeadlineMs : System.Double
+f handlingError : System.Boolean
+f isServerStop : System.Boolean
+f hasAddresses : System.Boolean
+f _playerSwitchGateDisconnectComplete : System.Boolean
+f _pendingDispatchRttCount : System.Int32
+f GateConnectClock : System.Diagnostics.Stopwatch
+f ReceivePacketCountFrame : System.Int32
+f SendPacketCountFrame : System.Int32
+f SendPacketCountSecond : System.Int32
+f _mNetState : miHoYo.HYG.Network.NetState
+f Min_Retry_Interval : System.Single
+f _gateResolveInFlight : System.Int32
+f PingReqInterval : System.Int32
+f MaxServerLruCount : System.Int32
+f PingRegionAddressTimeoutSecond : System.Single
+f LogoutAndBackHome : System.Int32
+f BackHome : System.Int32
+f QuitGame : System.Int32
+f GateConnectMaxCandidates : System.Int32
+f GateConnectAttemptTimeoutMs : System.Int32
+f GateConnectResolveTimeoutMs : System.Int32
+f GateConnectMaxResolveInFlight : System.Int32
+f GateConnectDefaultTimeoutMs : System.Int32
+f USE_THREAD_PING : System.Boolean
+f MAX_CACHE_COUNT : System.Int32
+f GoBackHomeDisconnectTimeoutSeconds : System.Single
+class miHoYo.HYG.Network.NetManager fields=84
+class miHoYo.HYG.Network.NetState
+class miHoYo.HYG.Network.NetState methods=0
+f value__ : System.Int32
+f Disconnect : miHoYo.HYG.Network.NetState
+f Socket : miHoYo.HYG.Network.NetState
+f Gateway : miHoYo.HYG.Network.NetState
+f Login : miHoYo.HYG.Network.NetState
+f Connected : miHoYo.HYG.Network.NetState
+f Exception : miHoYo.HYG.Network.NetState
+f Connecting : miHoYo.HYG.Network.NetState
+class miHoYo.HYG.Network.NetState fields=8
+class miHoYo.HYG.Network.NetProcessBase
+m .ctor ptr=0x7c3df3ac94(?) inst System.Void(miHoYo.HYG.Network.NetManager,System.UInt32)
+m LogError ptr=0x7c3df3acb4(?) inst System.Void(System.String)
+m Start ptr=0x7c3df3acd4(?) inst System.Void()
+m Init ptr=0x7c3df3acf4(?) inst System.Void()
+m Process ptr=0x7c3df3ad14(?) inst System.Collections.IEnumerator()
+m Timer ptr=0x7c3df3ad34(?) inst System.Collections.IEnumerator()
+m SetParams ptr=0x7c3df3ad54(?) inst System.Void(System.Object[])
+m End ptr=0x7c3df3ad74(?) inst System.Void()
+m Log ptr=0x7c3df3ad94(?) inst System.Void(System.String)
+m OnDestroy ptr=0x7c3df3adb4(?) inst System.Void()
+m IsComplete ptr=0x7c3df3add4(?) inst System.Boolean()
+m LogWarning ptr=0x7c3df3adf4(?) inst System.Void(System.String)
+m TimeOut ptr=0x7c3df3ae14(?) inst System.Void()
+m StartTimer ptr=0x7c3df3ae34(?) inst System.Void()
+m StartProcess ptr=0x7c3df3ae54(?) inst System.Collections.IEnumerator()
+class miHoYo.HYG.Network.NetProcessBase methods=15
+f _timerCoroutine : UnityEngine.Coroutine
+f _manager : miHoYo.HYG.Network.NetManager
+f typeStr : System.String
+f needTimer : System.Boolean
+f timeOutTime : System.Single
+f sequenceId : System.UInt32
+f timeOutClock : System.Double
+class miHoYo.HYG.Network.NetProcessBase fields=7
+class miHoYo.HYG.Network.BasePackageRequest`2
+m .ctor ptr=0x7c3dbece34(?) inst System.Void(System.Type,System.Type)
+m GetReqType ptr=0x7c3dbece54(?) inst System.Type()
+m BuildData ptr=0x7c3dbece74(?) inst System.Void(System.Object[])
+m SendCurrentData ptr=0x7c3dbece94(?) inst System.Void()
+m SendFakeData ptr=0x7c3dbeceb4(?) inst System.Void()
+m SendCurrentDataWithRsp ptr=0x7c3dbeced4(?) inst System.Void()
+m GetRspType ptr=0x7c3dbecef4(?) inst System.Type()
+m CopyData ptr=0x7c3dbecf14(?) inst System.Void(E3E9F9D6D9772AC0)
+class miHoYo.HYG.Network.BasePackageRequest`2 methods=8
+f _reqtype : System.Type
+f _rsptype : System.Type
+f _currentdata : ABA34AE9343DBE78
+f _tempcurrentdata : Proto.IProtoMessage
+class miHoYo.HYG.Network.BasePackageRequest`2 fields=4
+class miHoYo.HYG.Network.PacketStatus
+class miHoYo.HYG.Network.PacketStatus methods=0
+f value__ : System.Int32
+f PACKET_CORRECT : miHoYo.HYG.Network.PacketStatus
+f PACKET_NOT_COMPLETE : miHoYo.HYG.Network.PacketStatus
+f PACKET_NOT_CORRECT : miHoYo.HYG.Network.PacketStatus
+class miHoYo.HYG.Network.PacketStatus fields=4
+class miHoYo.HYG.Network.ClientState
+class miHoYo.HYG.Network.ClientState methods=0
+f value__ : System.Int32
+f None : miHoYo.HYG.Network.ClientState
+f Init : miHoYo.HYG.Network.ClientState
+f Connecting : miHoYo.HYG.Network.ClientState
+f Connected : miHoYo.HYG.Network.ClientState
+f Disconnecting : miHoYo.HYG.Network.ClientState
+f Disconnected : miHoYo.HYG.Network.ClientState
+class miHoYo.HYG.Network.ClientState fields=7
+class MoleMole.MTEncrypt
+m .cctor ptr=0x7c3dc05a94(?) static System.Void()
+m .ctor ptr=0x7c3dc05ab4(?) inst System.Void()
+m _Refill_upper ptr=0x7c3dc05ad4(?) inst System.Void()
+m init ptr=0x7c3dc05af4(?) inst System.Void(System.UInt64)
+m Check ptr=0x7c3dc05b14(?) inst System.UInt64(System.UInt64)
+m next ptr=0x7c3dc05b34(?) inst System.UInt64()
+m _Refill_lower ptr=0x7c3dc05b54(?) inst System.Void()
+class MoleMole.MTEncrypt methods=7
+f ax : System.UInt64[]
+f idx : System.Int32
+f mx : System.Int32
+f nx : System.Int32
+class MoleMole.MTEncrypt fields=4
+class .Message
+class .Message methods=0
+f efftime : System.Double
+f timelineOwnerGuid : System.UInt64
+f authorityUID : System.UInt32
+f entityGuid : System.UInt64
+f msgHandler : System.Action
+class .Message fields=5
+class .Message
+class .Message methods=0
+f participantId : System.Int32
+f type : UnityEngine.InputSystem.InputRemoting.MessageType
+f data : System.Byte[]
+class .Message fields=3
+class miHoYo.HYG.PacketQueue`1
+m .ctor ptr=0x7c3df9d434(?) inst System.Void(System.Int32)
+m TryDequeue ptr=0x7c3df9d454(?) inst System.Boolean(ABA34AE9343DBE78&)
+m Enqueue ptr=0x7c3df9d474(?) inst System.Void(System.Collections.Generic.IEnumerable<ABA34AE9343DBE78>)
+m Contains ptr=0x7c3df9d494(?) inst System.Boolean(ABA34AE9343DBE78)
+m TryDrain ptr=0x7c3df9d4b4(?) inst System.Int32(System.Collections.Generic.IList<ABA34AE9343DBE78>)
+m TryPeek ptr=0x7c3df9d4d4(?) inst ABA34AE9343DBE78(System.Int32)
+m get_Count ptr=0x7c3df9d4f4(?) inst System.Int32()
+m ToArray ptr=0x7c3df9d514(?) inst ABA34AE9343DBE78[]()
+m Clear ptr=0x7c3df9d534(?) inst System.Void()
+m EnqueueFirst ptr=0x7c3df9d554(?) inst System.Void(ABA34AE9343DBE78)
+m get_Capacity ptr=0x7c3df9d574(?) inst System.Int32()
+m SetCapacity ptr=0x7c3df9d594(?) inst System.Void(System.Int32)
+m Enqueue ptr=0x7c3df9d5b4(?) inst System.Void(ABA34AE9343DBE78)
+class miHoYo.HYG.PacketQueue`1 methods=13
+f m_items : ABA34AE9343DBE78[]
+f m_lock : System.Threading.ReaderWriterLockSlim
+f m_size : System.Int32
+f m_head : System.Int32
+class miHoYo.HYG.PacketQueue`1 fields=4
+class miHoYo.HYG.Network.ServerConfigAddress
+m .ctor ptr=0x7c3ddd9e54(?) inst System.Void()
+class miHoYo.HYG.Network.ServerConfigAddress methods=1
+f name : System.String
+f ip : System.String
+f dispatchUrl : System.String
+f title : System.String
+f pingRtt : System.Int32
+f port : System.UInt16
+class miHoYo.HYG.Network.ServerConfigAddress fields=6
+done targets=16

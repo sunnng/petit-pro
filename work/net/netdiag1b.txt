@@ -1,0 +1,237 @@
+--------- beginning of main
+12-25 15:06:13.457 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:14.442 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:14.444 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:16.460 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:16.463 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:16.480 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:18.469 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:18.473 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:19.488 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:20.484 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:20.487 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:22.487 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:22.490 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:22.502 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:24.485 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:24.487 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:25.515 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:26.494 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:26.498 18980 18980 I Naiwa   : scene: scene=0 roots=5
+12-25 15:06:28.496 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:28.535 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:30.502 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:31.553 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:32.520 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:34.521 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:34.568 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:36.525 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:37.581 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:38.527 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:38.708 18980 18980 I Naiwa   : netdiag: trigger
+12-25 15:06:38.708 18980 18980 I Naiwa   : netdiag: image Assembly-CSharp.dll classes=25941
+12-25 15:06:38.708 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGLuaBridgeCsPacketModuleUtilWrap
+12-25 15:06:38.709 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarHasCipher
+12-25 15:06:38.709 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Tutorial.TutorialTriggerNetworkRoleFilterBase
+12-25 15:06:38.709 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.PacketSortCfgWrap
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.INetworkEntity
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls InteractivePacketTabInfo
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.BasePackageRequest`2
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Tutorial.Config.PacketOptionDynamicUIKey
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Performance.OpenUI_GemstonePacketPage
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarHasRequiredInsectInPacket
+12-25 15:06:38.710 18980 18980 I Naiwa   : netdiag: cls Crossing.Scripts.NetManager.Tools.QuickServer
+12-25 15:06:38.711 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarGetTransportPointString
+12-25 15:06:38.711 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.GameplayEvents.DecodeCustomEventDataNode`1
+12-25 15:06:38.711 18980 18980 I Naiwa   : netdiag: cls MoleMole.MTEncrypt
+12-25 15:06:38.711 18980 18980 I Naiwa   : netdiag: cls FurnitureDefPacketSortFunc
+12-25 15:06:38.712 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.MessageBoardHostContentPageParams
+12-25 15:06:38.712 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBStarMessageConstantCfgNode
+12-25 15:06:38.712 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.Config.NetErrorConfig
+12-25 15:06:38.713 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.FertilizerBlendPacketPageParams
+12-25 15:06:38.713 18980 18980 I Naiwa   : netdiag: cls PacketFilterInfo
+12-25 15:06:38.713 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetReqOverlayUGUI
+12-25 15:06:38.713 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetState
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls SerializedDummyEntity
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls DummyEntitySerializer
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls SerializedEntityWithConfigId
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls EntityWithConfigIdSerializer
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls HYGTools.Dyeing.Data.DyeingAssetConfigDeserializer
+12-25 15:06:38.714 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetHandleExtension
+12-25 15:06:38.715 18980 18980 I Naiwa   : netdiag: cls Kcp.KcpNative
+12-25 15:06:38.715 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.CheckScenePointTransportTaskNode
+12-25 15:06:38.715 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGNetworkNetHandleExtensionWrap
+12-25 15:06:38.715 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBTransportLevelCfgNode
+12-25 15:06:38.716 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.RedPacketNumberSetter
+12-25 15:06:38.716 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBTransportAnchorCfgNode
+12-25 15:06:38.716 18980 18980 I Naiwa   : netdiag: cls ConnectionDireciton
+12-25 15:06:38.716 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.SimpleListBinarySerializer`1
+12-25 15:06:38.717 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.GetEntitySocket
+12-25 15:06:38.717 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Tutorial.Config.PacketDynamicUIKeyByTag
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.EntityAtlasChannels
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.HygStructBinarySerializer`1
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.CameraInitTransportAxisActionNode
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.AI.BT.FindTransportNode
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarMessageBoardHasUnreadMessage
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls CommonDefPacketSortFunc
+12-25 15:06:38.718 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EntityQueryExtensionHasSocketPureNode
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EICTransportPointAuthoring
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DOAnimation.DOHoldableSwapSocketClipConfig
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls PacketSortTypeCfgBase
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarIsStandableSocketTerrainHeightConsistent
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarGetEntitySocketRotationBySocketName
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls PacketTabInfoBase
+12-25 15:06:38.719 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarGetEntitySocketEulerAnglesBySocketName
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls FurnitureSuitPacketSortFunc
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.MockEngine
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls FertilizerBlendPacketTabInfo
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Performance.OpenUI_NpcPacket
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetError
+12-25 15:06:38.720 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.PacketData
+12-25 15:06:38.721 18980 18980 I Naiwa   : netdiag: cls GeLianMarketPacketTabInfo
+12-25 15:06:38.721 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.SendEnterSceneByTransportTaskNode
+12-25 15:06:38.721 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.GameplayAbilities.CookSessionControllerTaskNode
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.SimpleSetBinarySerializer`1
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.UIMakeCookPacketPageParamsPureNode
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetManager
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls Message
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.Models.PacketInfo
+12-25 15:06:38.731 18980 18980 I Naiwa   : netdiag: cls Kcp.AllHostAddress
+12-25 15:06:38.732 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.DataWrapper.EntityTransportPointWrapper
+12-25 15:06:38.732 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.PacketSortFuncBaseWrap
+12-25 15:06:38.732 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.AI.BT.CfgBTFindTransportNode
+12-25 15:06:38.732 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.PacketInterceptor
+12-25 15:06:38.732 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGNetworkNetManagerNetInfoPackWrap
+12-25 15:06:38.733 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EditingEntityDataSerializerBase`1
+12-25 15:06:38.733 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.AdaptiveModelConnectionState
+12-25 15:06:38.733 18980 18980 I Naiwa   : netdiag: cls PacketStackConditionType
+12-25 15:06:38.733 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Performance.OpenUI_NpcDiyCardExchangePacketPage
+12-25 15:06:38.734 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.SocketErrorCode
+12-25 15:06:38.734 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DOAnimation.DOSocketEntityVisiblityTrack
+12-25 15:06:38.735 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.BoatingRouteSession
+12-25 15:06:38.735 18980 18980 I Naiwa   : netdiag: cls HYGProtoTool.Condition.ReadStarMessageFromOthersCountExtension
+12-25 15:06:38.735 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBStarMessageTypeCfgNode
+12-25 15:06:38.735 18980 18980 I Naiwa   : netdiag: cls Kcp.KcpClientInitParams
+12-25 15:06:38.735 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.PHLobsterTriggerNetworkActionConfig
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Render.HYGVolumetricLight.VolumetricLightChannel
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionGetAvatarTransportATLTagPureNode
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.SimpleArrayBinarySerializer`1
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DOAnimation.DOHoldableSwapSocketTrack
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionGetSlotTargetSocketNamePureNode
+12-25 15:06:38.736 18980 18980 I Naiwa   : netdiag: cls Kcp.NativeKcpAddress
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.LuaBridge.CsNetManagerUtil
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EICStarMessageAuthoring
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.ServerConfigAddress
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.InputFramework.PointerChannel
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.Config.HookConfigFile
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.Config.HookConfig
+12-25 15:06:38.737 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EntityTransportPointData
+12-25 15:06:38.738 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.TransportPointType
+12-25 15:06:38.738 18980 18980 I Naiwa   : netdiag: cls CookingDefPacketSortFunc
+12-25 15:06:38.738 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.CreatureCreateLocalCreatureByDisplayConfigOnEntitySocketActionNode
+12-25 15:06:38.738 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarGetSlotSocketForward
+12-25 15:06:38.738 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.PacketExtendSortTypeCfgWrap
+12-25 15:06:38.739 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Cutscene.SendMessageBehaviour
+12-25 15:06:38.739 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionDoTriggerLikeOrDislikeMessageBoardActionNode
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.HookSDKManager
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.GameplayAbilities.EntityLerpMoveToSocketTaskNode
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarTryGetNpcHouseSocketPositionByTag
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.UIMakeMessageBoardPageParamsPureNode
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGLuaBridgeCsNetManagerUtilWrap
+12-25 15:06:38.740 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionGetEntitySocketPositionBySocketNameActionNode
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.Display.DisplaySocketSemantic
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGNetworkNetManagerNetWaitPackWrap
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EntityQueryExtensionGetSocketTransformPureNode
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGNetworkNetHandlerWrap
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls ProtocolTestTool.HookSDK.Models.UploadPacketMessage
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls MsgHandler
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls MsgHandler`1
+12-25 15:06:38.741 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.WorldMessageDispatcher
+12-25 15:06:38.742 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DOAnimation.DOSocketEntityVisiblityClip
+12-25 15:06:38.742 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.ToolPacketLookup
+12-25 15:06:38.742 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Performance.LogMessage
+12-25 15:06:38.742 18980 18980 I Naiwa   : netdiag: cls ChannelInfo
+12-25 15:06:38.744 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.EntitiesSetMainObjectActiveNetworkActionNode
+12-25 15:06:38.744 18980 18980 I Naiwa   : netdiag: cls PacketType
+12-25 15:06:38.745 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionGetTransportPointDataPureNode
+12-25 15:06:38.745 18980 18980 I Naiwa   : netdiag: cls CommonPacketTabInfo
+12-25 15:06:38.745 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.DispatchErrorCode
+12-25 15:06:38.745 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.UIMakeMessageBoardHostContentPageParamsPureNode
+12-25 15:06:38.746 18980 18980 I Naiwa   : netdiag: cls New_SimulationCommonSettingDataSerializer
+12-25 15:06:38.746 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.EnumSerializer`1
+12-25 15:06:38.746 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Tile.TileIndexCondition_CompareEdgeConnectionDirection
+12-25 15:06:38.747 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.InteractionGetSlotSocketNamePureNode
+12-25 15:06:38.747 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DataSharing.ConfigVarGetSlotTargetSocketPosition
+12-25 15:06:38.747 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.AvatarHandSocket
+12-25 15:06:38.747 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBStarMessageReputationLevelCfgNode
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls PacketStackCfg
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Cutscene.SendMessageTrack
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetCoroutine
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls SerializableRecord
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBStarMessagePullFallbackCfgNode
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls NpcClothPacketTabInfo
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls Proto.PacketHeadReflection
+12-25 15:06:38.748 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.PacketCheckBeforeGainItemActionNode
+12-25 15:06:38.749 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.PacketStatus
+12-25 15:06:38.749 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.IEntitySerializer`1
+12-25 15:06:38.749 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.NetProcessBase
+12-25 15:06:38.749 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.ClientState
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.ShovelCreateLocalEntityOnEntitySocketActionNode
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.MessageBoardPageParams
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.RepSerializationException
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Network.SERVER_TYPE
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.GameplayTasks.LerpEntityToSocketTaskNode
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Tutorial.TutorialTriggerNetworkRoleAuthorityFilter
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.PacketGetLastSendGiftItemGuidPureNode
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls TtsSessionInfo
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls TtsSessionEntry
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls PacketSortFuncBase
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls PhotoSessionState
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls PhotoSessionEndReason
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Scripting.GetBMarketMessageNode
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.AI.BT.FindTransportMode
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls ChannelPayload
+12-25 15:06:38.750 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.AdvanceNoticeChannel
+12-25 15:06:38.751 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Entities.UIMakeFertilizerBlendPacketPageParamsPureNode
+12-25 15:06:38.751 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Cutscene.SendMessageClip
+12-25 15:06:38.751 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Performance.OpenUI_NpcDispatchPacketPage
+12-25 15:06:38.752 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.UIMemoryProfilerMessage
+12-25 15:06:38.752 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.BaseStructBinarySerializer`1
+12-25 15:06:38.752 18980 18980 I Naiwa   : netdiag: cls PacketExtendSortTypeCfg
+12-25 15:06:38.752 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.DOAnimation.DOSocketEntityVisiblityClipConfig
+12-25 15:06:38.753 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.PacketQueue`1
+12-25 15:06:38.753 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.miHoYoHYGNetworkNetManagerNetErrorPackWrap
+12-25 15:06:38.753 18980 18980 I Naiwa   : netdiag: cls Kcp.KcpPacket
+12-25 15:06:38.754 18980 18980 I Naiwa   : netdiag: cls XLua.CSObjectWrap.PacketDefSortTypeCfgWrap
+12-25 15:06:38.754 18980 18980 I Naiwa   : netdiag: cls SerializedType
+12-25 15:06:38.754 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.UI.SerializedField
+12-25 15:06:38.754 18980 18980 I Naiwa   : netdiag: cls miHoYo.HYG.Serialization.PolyFormatter`1
+12-25 15:06:38.754 18980 18980 I Naiwa   : netdiag: cls BackPackTypePacketTabInfo
+12-25 15:06:40.544 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:40.576 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:42.543 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:43.574 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:44.554 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:46.558 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:46.584 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:48.559 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:49.597 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:50.563 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:52.570 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:52.595 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:54.585 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:55.609 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:06:56.597 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:58.596 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:06:58.620 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:07:00.610 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:01.631 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:07:02.615 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:04.617 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:04.643 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:07:06.619 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:07.653 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:07:08.624 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:10.628 18980 18980 I Naiwa   : edata: failed exc=0x0
+12-25 15:07:10.647 18980 18980 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:07:12.636 18980 18980 I Naiwa   : edata: failed exc=0x0

@@ -1,0 +1,16 @@
+Kcp.KcpNative
+Kcp.KcpPacket
+Kcp.KcpClientInitParams
+Kcp.NativeKcpAddress
+Kcp.AllHostAddress
+miHoYo.HYG.Network.NetHandler
+miHoYo.HYG.Network.NetManager
+miHoYo.HYG.Network.NetState
+miHoYo.HYG.Network.NetProcessBase
+miHoYo.HYG.Network.BasePackageRequest`2
+miHoYo.HYG.Network.PacketStatus
+miHoYo.HYG.Network.ClientState
+MoleMole.MTEncrypt
+Message
+miHoYo.HYG.PacketQueue`1
+miHoYo.HYG.Network.ServerConfigAddress

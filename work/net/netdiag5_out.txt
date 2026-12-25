@@ -1,0 +1,68 @@
+12-25 15:27:03.997 28077 28077 I Naiwa   : netdiag2: trigger
+12-25 15:27:03.998 28077 28077 I Naiwa   : netdiag2: out file opened=1
+12-25 15:27:04.044 28077 28077 I Naiwa   : netdiag2: done targets=3
+class Kcp.Packet
+m .ctor m=0x5f8b833620 q=7c3e006214,5f815cd580,7cc2cb752c,7ccb58260c,0,7cc2cb7524,8011886ffff0000,5f8b833820 inst System.Void(Kcp.KcpPacket*)
+m Dispose m=0x5f815cd7b0 q=7c3e006234,5f815cd580,7cc2cb7414,7ccb59d13c,0,7cc2cb7304,1e600040000,5f8b833840 inst System.Void()
+m Initialize m=0x5f8b833660 q=7c3e006254,5f815cd580,7cc2cb76a4,7ccb55699c,0,7cc2cb7534,20086ffff0000,5f8b833860 inst System.Void(System.Byte[],System.Int64)
+m IsInitialized m=0x5f8b8336a0 q=7c3e006274,5f815cd580,7cc2cb7780,7ccb599250,0,7cc2cb76ac,86ffff0000,5f8b833880 inst System.Boolean()
+m CheckInitialized m=0x5f8b8336e0 q=7c3e006294,5f815cd580,7cc2cb7958,7ccb59d13c,0,7cc2cb7854,81ffff0000,5f8b8338a0 inst System.Void()
+m get_NativeData m=0x5f8b833720 q=7c3e0062b4,5f815cd580,7cc2cb7968,7ccb58cb38,0,7cc2cb7960,886ffff0000,5f8b8338c0 inst Kcp.KcpPacket*()
+m CopyTo m=0x5f8b833760 q=7c3e0062d4,5f815cd580,7cc2cb7ab0,7ccb556984,0,7cc2cb7970,20086ffff0000,5f8b8338e0 inst System.Void(System.Byte[],System.Int32)
+m CopyTo m=0x5f8b8337a0 q=7c3e0062f4,5f815cd580,7cc2cb7be4,7ccb5857e8,0,7cc2cb7ab8,10086ffff0000,5f8b833900 inst System.Void(System.Byte[])
+m get_Length m=0x5f8b8337e0 q=7c3e006314,5f815cd580,7cc2cb7c10,7ccb59a840,0,7cc2cb7bec,886ffff0000,5f8b833920 inst System.Int32()
+class Kcp.Packet methods=9
+f _packet : Kcp.KcpPacket* @0x10
+class Kcp.Packet fields=1
+class .E03DBB1AA835541D
+m .ctor m=0x5f8bf40710 q=7c3e29e6f4,5f815cd820,7cbfa56304,7ccb5857e8,0,7cc456ee50,8011886ffff0000,5f8bf40750 inst System.Void(Proto.PacketHead)
+class .E03DBB1AA835541D methods=1
+f BE7163C1AC26419C : System.UInt32 @0x10
+f E50BD2C3AEE5D022 : System.UInt32 @0x14
+f A3EEE378D76C71C0 : System.Boolean @0x18
+class .E03DBB1AA835541D fields=3
+class .F0DEC767047ED33D
+m .ctor m=0x5f8bcb6750 q=7c3e1d46f4,5f818358f0,7cbeda378c,7ccb59d13c,0,7cbeda378c,8001886ffff0000,5f8bcb6c90 inst System.Void()
+m A1348E229CCFC584 m=0x5f8bcb6790 q=7c3e1d4714,5f818358f0,7cbeda31bc,7ccb5857e8,0,7cbeda31bc,10086ffff0000,5f8bcb6cb0 inst System.Void(System.Byte[])
+m BACA9AEB6FF80E53 m=0x5f8bcb67d0 q=7c3e1d4734,5f818358f0,7cbeda3384,7ccb39150c,0,7cbeda3384,20096ffff0000,5f8bcb6cd0 static System.UInt16(System.Byte[],System.Int32)
+m B149F53706ECDED4 m=0x5f8bcb6810 q=7c3e1d4754,5f818358f0,7cbeda34bc,7ccb59b290,0,7cbeda34bc,886ffff0000,5f8bcb6cf0 inst Proto.PacketHead()
+m ADDAA4491A69AC03 m=0x5f8bcb6850 q=7c3e1d4774,5f818358f0,7cbeda359c,7ccb32e6dc,0,7cbeda359c,40096ffff0000,5f8bcb6d10 static System.Boolean(System.Int32,System.Byte[],F0DEC767047ED33D&,System.Boolean)
+m F4C7D7C65BE13458 m=0x5f8bcb6890 q=7c3e1d4794,5f818358f0,7cbeda3798,7ccb59b290,0,7cbeda3798,86ffff0000,5f8bcb6d30 inst System.Byte[]()
+m E6F99B2381563673 m=0x5f81835ca0 q=7c3e1d47b4,5f818358f0,7cbeda3864,7ccb59cdd0,0,7cbeda3864,9e600060000,5f8bcb6d50 inst System.UInt32()
+m A15F24E3E833DD02 m=0x5f8bcb68d0 q=7c3e1d47d4,5f818358f0,7cbeda3880,7ccb3918b8,0,7cbeda3880,20096ffff0000,5f8bcb6d70 static System.UInt32(System.Byte[],System.Int32)
+m ADED86E8121898D5 m=0x5f81835c60 q=7c3e1d47f4,5f818358f0,7cbeda3964,7ccb599250,0,7cbeda3964,9e600050000,5f8bcb6d90 inst System.Boolean()
+m ADDAA4491A69AC03 m=0x5f8bcb6910 q=7c3e1d4814,5f818358f0,7cbeda396c,7ccb32ee44,0,7cbeda396c,40096ffff0000,5f8bcb6db0 static System.Boolean(Proto.IProtoMessage,F0DEC767047ED33D&,System.String&,System.UInt32)
+m EFA1FD4105F29A96 m=0x5f8bcb6950 q=7c3e1d4834,5f818358f0,7cbeda51d0,7ccb59cdb0,0,7cbeda51d0,86ffff0000,5f8bcb6dd0 inst System.UInt16()
+m B7B8FF0796EFECEC m=0x5f8bcb6990 q=7c3e1d4854,5f818358f0,7cbeda529c,7ccb3a9240,0,7cbeda529c,96ffff0000,5f8bcb6df0 static System.UInt32()
+m B721417AAE6AA65B m=0x5f8bcb69d0 q=7c3e1d4874,5f818358f0,7cbeda536c,7ccb59a840,0,7cbeda536c,86ffff0000,5f8bcb6e10 inst System.Int32()
+m F894D01F11E25957 m=0x5f8bcb6a10 q=7c3e1d4894,5f818358f0,7cbeda4cf8,7ccb39bf7c,0,7cbeda4cf8,10096ffff0000,5f8bcb6e30 static System.Int32(Proto.IProtoMessage)
+m B7AB64E6EF129C99 m=0x5f81835d60 q=7c3e1d48b4,5f818358f0,7cbeda5438,7ccb59d13c,0,7cbeda5438,1e600090000,5f8bcb6e50 inst System.Void()
+m B1150A54CBDA5F58 m=0x5f8bcb6a50 q=7c3e1d48d4,5f818358f0,7cbeda550c,7ccb359b50,0,7cbeda550c,20096ffff0000,5f8bcb6e70 static System.Boolean(System.ReadOnlySpan<System.Byte>,System.Int32&)
+m F9C0678015506C51 m=0x5f8bcb6a90 q=7c3e1d48f4,5f818358f0,7cbeda5644,7ccb3a9240,0,7cbeda5644,896ffff0000,5f8bcb6e90 static System.UInt32()
+m E4CC7B4606EA5E5D m=0x5f8bcb6ad0 q=7c3e1d4914,5f818358f0,7cbeda5650,7ccb571590,0,7cbeda5650,10086ffff0000,5f8bcb6eb0 inst System.Boolean(System.IO.MemoryStream)
+m FF626D7A04BD8422 m=0x5f81835d20 q=7c3e1d4934,5f818358f0,7cbeda59c0,7ccb58c8b8,0,7cbeda59c0,9e100080000,5f8bcb6ed0 inst System.ReadOnlySpan<System.Byte>()
+m B4770E924BF877E8 m=0x5f8bcb6b10 q=7c3e1d4954,5f818358f0,7cbeda5ac8,7ccb346184,0,7cbeda5ac8,30096ffff0000,5f8bcb6ef0 static System.Boolean(System.Span<System.Byte>,F0DEC767047ED33D&,System.Int32&)
+m A4D6A2D983E39487 m=0x5f81835ce0 q=7c3e1d4974,5f818358f0,7cbeda6404,7ccb59cdd0,0,7cbeda6404,9e600070000,5f8bcb6f10 inst System.UInt32()
+m B3FADD7765552CCC m=0x5f8bcb6b50 q=7c3e1d4994,5f818358f0,7cbeda4e28,7ccb49be68,0,7cbeda4e28,40081ffff0000,5f8bcb6f30 inst System.Void(System.Byte[]&,System.Int32&,Google.Protobuf.IMessage,System.Boolean)
+m EC66431F33D0D48E m=0x5f8bcb6b90 q=7c3e1d49b4,5f818358f0,7cbeda6420,7ccb4ded90,0,7cbeda6420,30086ffff0000,5f8bcb6f50 inst System.Void(System.Int32,System.Byte[],System.Int32)
+m EA3C6859359B8A64 m=0x5f8bcb6bd0 q=7c3e1d49d4,5f818358f0,7cbeda58dc,7ccb59a840,0,7cbeda58dc,86ffff0000,5f8bcb6f70 inst System.Int32()
+m F09C8BE5EEE56475 m=0x5f81835c20 q=7c3e1d49f4,5f818358f0,7cbeda652c,7ccb59cdb0,0,7cbeda652c,9e100040000,5f8bcb6f90 inst System.UInt16()
+m A0AB2E80DE819E9B m=0x5f81835da0 q=7c3e1d4a14,5f818358f0,7cbeda6604,7ccb59d13c,0,7cbeda6604,1e6000a0000,5f8bcb6fb0 inst System.Void()
+m A23F046D0EA0E309 m=0x5f8bcb6c10 q=7c3e1d4a34,5f818358f0,7cbeda6730,7ccb5857e8,0,7cbeda6730,10086ffff0000,5f8bcb6fd0 inst System.Void(Proto.PacketHead)
+m A7EEC070CE2B5D49 m=0x5f8bcb6c50 q=7c3e1d4a54,5f818358f0,7cbeda5110,7ccb3a9240,0,7cbeda5110,91ffff0000,5f8bcb6ff0 static System.UInt32()
+class .F0DEC767047ED33D methods=28
+f B7A3ECBE0F4BC398 : System.Byte[] @0x10
+f ED464B24D5EEE734 : System.Byte[] @0x18
+f AFA5F1A4EDA78DC8 : Proto.PacketHead @0x20
+f FF865912191C7B10 : System.UInt32 @0x28
+f FC4099EC5B0615A1 : System.UInt16 @0x2c
+f F69AFFDD2C8649CB : System.UInt16 @0x2e
+f B442C0641A385390 : System.Boolean @0x30
+f E2234026FE9CE582 : System.UInt32 @0x5b28
+f A63D10FAF940A1F2 : System.UInt32 @0x5b2c
+f F298530BAE48F943 : System.Double @0x5b30
+f EC3929849E9BD487 : System.Int32 @0x0
+f B6553D011CE0B812 : System.UInt16 @0x0
+f BB5DDE79E5F2FA44 : System.UInt16 @0x0
+class .F0DEC767047ED33D fields=13
+done targets=3

@@ -1,0 +1,118 @@
+class .A194B13FC5822776
+m FAEEE15750ECF0C6 ptr=0x7c3dcfcf94(?) inst System.Single()
+m F5FE5D31EB4D262C ptr=0x7c3dcfcfb4(?) inst System.Void(BC377341F8DB492E.AA693E3003227B14)
+m ABACEBCD96BA689B ptr=0x7c3dcfcfd4(?) inst System.Int32()
+m E42AD5A84C174D70 ptr=0x7c3dcfcff4(?) inst System.Boolean(F0DEC767047ED33D)
+m BD7D9F07AD315F58 ptr=0x7c3dcfd014(?) inst System.Int32()
+m A404B0C828889CEC ptr=0x7c3dcfd034(?) inst System.Int32()
+m AC08971EB883F3DC ptr=0x7c3dcfd054(?) inst System.Void(BC377341F8DB492E.BF841C36B149767F)
+m A74EBE2436D022A6 ptr=0x7c3dcfd074(?) inst System.Boolean(System.Int32)
+m F84FCD258BF327CD ptr=0x7c3dcfd094(?) inst System.Int32()
+m E2CAFF9CBF70F644 ptr=0x7c3dcfd0b4(?) inst System.Int32()
+m A12FA49ADA2D2782 ptr=0x7c3dcfd0d4(?) inst ECEDA8E57C1612DA()
+m ED195B994865CD81 ptr=0x7c3dcfd0f4(?) inst System.Void(BC377341F8DB492E.AA693E3003227B14)
+m AC08971EB883F3DC ptr=0x7c3dcfd114(?) inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m A4A94364DB0DE452 ptr=0x7c3dcfd134(?) inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m AE09B66507A1D4B2 ptr=0x7c3dcfd154(?) inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m E7A10AF454C64A87 ptr=0x7c3dcfd174(?) inst System.Void(BC377341F8DB492E.B859967D144D66BE)
+m A6F6C739BBECD8ED ptr=0x7c3dcfd194(?) inst System.Boolean(System.String,System.UInt16,System.Net.IPAddress&)
+m BACD7742DB331C93 ptr=0x7c3dcfd1b4(?) inst System.Void(BC377341F8DB492E.B859967D144D66BE)
+m E37582831E6556C4 ptr=0x7c3dcfd1d4(?) inst System.Boolean(System.Int32,F0DEC767047ED33D)
+m ADBD3E00FE9D3BCC ptr=0x7c3dcfd1f4(?) inst System.Void(System.UInt32)
+m A0FD3C3A2102F5A2 ptr=0x7c3dcfd214(?) inst System.UInt64()
+m EA5F99973FE7C3A6 ptr=0x7c3dcfd234(?) inst miHoYo.HYG.Network.ClientType()
+m F2C50CDCC4F7DA5B ptr=0x7c3dcfd254(?) inst System.Void()
+m BD06D8D9246A22B8 ptr=0x7c3dcfd274(?) inst System.Void()
+class .A194B13FC5822776 methods=24
+class .A194B13FC5822776 fields=0
+class .F0DEC767047ED33D
+m .ctor ptr=0x7c3e1d46f4(?) inst System.Void()
+m A1348E229CCFC584 ptr=0x7c3e1d4714(?) inst System.Void(System.Byte[])
+m BACA9AEB6FF80E53 ptr=0x7c3e1d4734(?) static System.UInt16(System.Byte[],System.Int32)
+m B149F53706ECDED4 ptr=0x7c3e1d4754(?) inst Proto.PacketHead()
+m ADDAA4491A69AC03 ptr=0x7c3e1d4774(?) static System.Boolean(System.Int32,System.Byte[],F0DEC767047ED33D&,System.Boolean)
+m F4C7D7C65BE13458 ptr=0x7c3e1d4794(?) inst System.Byte[]()
+m E6F99B2381563673 ptr=0x7c3e1d47b4(?) inst System.UInt32()
+m A15F24E3E833DD02 ptr=0x7c3e1d47d4(?) static System.UInt32(System.Byte[],System.Int32)
+m ADED86E8121898D5 ptr=0x7c3e1d47f4(?) inst System.Boolean()
+m ADDAA4491A69AC03 ptr=0x7c3e1d4814(?) static System.Boolean(Proto.IProtoMessage,F0DEC767047ED33D&,System.String&,System.UInt32)
+m EFA1FD4105F29A96 ptr=0x7c3e1d4834(?) inst System.UInt16()
+m B7B8FF0796EFECEC ptr=0x7c3e1d4854(?) static System.UInt32()
+m B721417AAE6AA65B ptr=0x7c3e1d4874(?) inst System.Int32()
+m F894D01F11E25957 ptr=0x7c3e1d4894(?) static System.Int32(Proto.IProtoMessage)
+m B7AB64E6EF129C99 ptr=0x7c3e1d48b4(?) inst System.Void()
+m B1150A54CBDA5F58 ptr=0x7c3e1d48d4(?) static System.Boolean(System.ReadOnlySpan<System.Byte>,System.Int32&)
+m F9C0678015506C51 ptr=0x7c3e1d48f4(?) static System.UInt32()
+m E4CC7B4606EA5E5D ptr=0x7c3e1d4914(?) inst System.Boolean(System.IO.MemoryStream)
+m FF626D7A04BD8422 ptr=0x7c3e1d4934(?) inst System.ReadOnlySpan<System.Byte>()
+m B4770E924BF877E8 ptr=0x7c3e1d4954(?) static System.Boolean(System.Span<System.Byte>,F0DEC767047ED33D&,System.Int32&)
+m A4D6A2D983E39487 ptr=0x7c3e1d4974(?) inst System.UInt32()
+m B3FADD7765552CCC ptr=0x7c3e1d4994(?) inst System.Void(System.Byte[]&,System.Int32&,Google.Protobuf.IMessage,System.Boolean)
+m EC66431F33D0D48E ptr=0x7c3e1d49b4(?) inst System.Void(System.Int32,System.Byte[],System.Int32)
+m EA3C6859359B8A64 ptr=0x7c3e1d49d4(?) inst System.Int32()
+m F09C8BE5EEE56475 ptr=0x7c3e1d49f4(?) inst System.UInt16()
+m A0AB2E80DE819E9B ptr=0x7c3e1d4a14(?) inst System.Void()
+m A23F046D0EA0E309 ptr=0x7c3e1d4a34(?) inst System.Void(Proto.PacketHead)
+m A7EEC070CE2B5D49 ptr=0x7c3e1d4a54(?) static System.UInt32()
+class .F0DEC767047ED33D methods=28
+f B7A3ECBE0F4BC398 : System.Byte[]
+f ED464B24D5EEE734 : System.Byte[]
+f AFA5F1A4EDA78DC8 : Proto.PacketHead
+f FF865912191C7B10 : System.UInt32
+f FC4099EC5B0615A1 : System.UInt16
+f F69AFFDD2C8649CB : System.UInt16
+f B442C0641A385390 : System.Boolean
+f E2234026FE9CE582 : System.UInt32
+f A63D10FAF940A1F2 : System.UInt32
+f F298530BAE48F943 : System.Double
+f EC3929849E9BD487 : System.Int32
+f B6553D011CE0B812 : System.UInt16
+f BB5DDE79E5F2FA44 : System.UInt16
+class .F0DEC767047ED33D fields=13
+class .F52FC0D6676F30D4
+m .ctor ptr=0x7c3df8a6f4(?) inst System.Void()
+m F0E5EC324C5583D4 ptr=0x7c3df8a714(?) inst System.Void()
+m F2C50CDCC4F7DA5B ptr=0x7c3df8a734(?) inst System.Void()
+m F86C5D467503C278 ptr=0x7c3df8a754(?) inst System.Void(miHoYo.HYG.Network.NetManager)
+class .F52FC0D6676F30D4 methods=4
+f EC13431CFFFAE8BC : miHoYo.HYG.Network.NetManager
+f F45D16EAB6D6EBFE : System.Boolean
+class .F52FC0D6676F30D4 fields=2
+class .BD61BA4E647DFE93
+m E6F99B2381563673 ptr=0x7c3e0ed3d4(?) inst System.UInt32()
+m F1B304E66804104C ptr=0x7c3e0ed3f4(?) inst System.Void()
+m E7B97E69C29CF392 ptr=0x7c3e0ed414(?) inst System.ReadOnlySpan<System.Byte>()
+m ADED86E8121898D5 ptr=0x7c3e0ed434(?) inst System.Boolean()
+m B7FCC4469D0B908D ptr=0x7c3e0ed454(?) inst System.Span<System.Byte>()
+m AECECFB4E5682C8E ptr=0x7c3e0ed474(?) static BD61BA4E647DFE93.DeserializeResult(BD61BA4E647DFE93&,System.ReadOnlySpan<System.Byte>,System.UInt16,System.UInt32)
+m E36E8DD6DF006395 ptr=0x7c3e0ed494(?) inst System.Boolean()
+m B629189BA2DF58E9 ptr=0x7c3e0ed4b4(?) static BD61BA4E647DFE93.DeserializeResult(Kcp.Packet,BD61BA4E647DFE93&)
+m FB2F42A19497CC42 ptr=0x7c3e0ed4d4(?) static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,System.Int32&)
+m E5177B00EFA6CBF9 ptr=0x7c3e0ed4f4(?) static System.Void(BD61BA4E647DFE93&,System.UInt16,System.UInt16,System.UInt32,System.ReadOnlySpan<System.Byte>)
+m E84417B4782BA310 ptr=0x7c3e0ed514(?) static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,System.UInt16&,System.UInt16&,System.UInt32&)
+m AD4C6B3C1947390B ptr=0x7c3e0ed534(?) inst System.Span<System.Byte>()
+m E02358CE77667ADB ptr=0x7c3e0ed554(?) inst System.Span<System.Byte>()
+m A4D6A2D983E39487 ptr=0x7c3e0ed574(?) inst System.UInt32()
+m A657A1F116CDBD19 ptr=0x7c3e0ed594(?) static System.Void(BD61BA4E647DFE93&,System.ReadOnlySpan<System.Byte>)
+m E5B06CB8A32587E9 ptr=0x7c3e0ed5b4(?) inst System.UInt16()
+m B629189BA2DF58E9 ptr=0x7c3e0ed5d4(?) static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,BD61BA4E647DFE93&)
+m AC7131D87D77D313 ptr=0x7c3e0ed5f4(?) static System.Void(BD61BA4E647DFE93&,System.UInt16,System.UInt16,System.UInt32,System.ReadOnlySpan<System.Byte>,Kcp.Packet)
+m EBB9A0D483595990 ptr=0x7c3e0ed614(?) inst BD61BA4E647DFE93()
+class .BD61BA4E647DFE93 methods=19
+f BEB3EB1483920924 : System.UInt16
+f A3CF7B910A75CC33 : System.UInt16
+f FADAD3DE844CA627 : System.UInt32
+f E15A355A2730581C : System.Byte[]
+f F5C1876C1279EC5B : System.Byte[]
+f A6CE13729710ED80 : Kcp.Packet
+f A7A11C5DBB8715FD : E03DBB1AA835541D
+f B96B282094475873 : Proto.PacketHead
+f E4FFED76C601107E : System.Int32
+f E1607EBCAD72C54E : System.Int32
+f FE98788019D4F459 : System.Int32
+f B6553D011CE0B812 : System.UInt16
+f BB5DDE79E5F2FA44 : System.UInt16
+class .BD61BA4E647DFE93 fields=13
+class-not-found E9FFDDF99763FA5A
+class-not-found ABA34AE9343DBE78
+done targets=6

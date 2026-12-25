@@ -1,0 +1,120 @@
+
+D:\dev\projects\petit-pro\work\net\libs\libil2cpp.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+00000000082a2408 <__emutls_get_address>:
+ c5891bc: f81d0ffe     	str	x30, [sp, #-0x30]!
+ c5891c0: a90157f6     	stp	x22, x21, [sp, #0x10]
+ c5891c4: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ c5891c8: aa0003f4     	mov	x20, x0
+ c5891cc: 5285fde0     	mov	w0, #0x2fef             // =12271
+ c5891d0: 72a00020     	movk	w0, #0x1, lsl #16
+ c5891d4: aa0103f3     	mov	x19, x1
+ c5891d8: 9521e22f     	bl	0x10e01a94 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2ERKS5_+0xc794>
+ c5891dc: 36000360     	tbz	w0, #0x0, 0xc589248 <__emutls_get_address+0x42e6e40>
+ c5891e0: 9007f175     	adrp	x21, 0x1c3b5000
+ c5891e4: 3940daa8     	ldrb	w8, [x21, #0x36]
+ c5891e8: 7100051f     	cmp	w8, #0x1
+ c5891ec: 54000a01     	b.ne	0xc58932c <__emutls_get_address+0x42e6f24>
+ c5891f0: f00804c8     	adrp	x8, 0x1c624000 <__cxa_new_handler+0xac520>
+ c5891f4: f9469100     	ldr	x0, [x8, #0xd20]
+ c5891f8: b9401c08     	ldr	w8, [x0, #0x1c]
+ c5891fc: 34000ac8     	cbz	w8, 0xc589354 <__emutls_get_address+0x42e6f4c>
+ c589200: 900811a8     	adrp	x8, 0x1c7bd000 <__cxa_new_handler+0x245520>
+ c589204: f9406508     	ldr	x8, [x8, #0xc8]
+ c589208: b4000ae8     	cbz	x8, 0xc589364 <__emutls_get_address+0x42e6f5c>
+ c58920c: f9400d09     	ldr	x9, [x8, #0x18]
+ c589210: 5285fdea     	mov	w10, #0x2fef            // =12271
+ c589214: 72a0002a     	movk	w10, #0x1, lsl #16
+ c589218: eb0a013f     	cmp	x9, x10
+ c58921c: 54000a69     	b.ls	0xc589368 <__emutls_get_address+0x42e6f60>
+ c589220: 528ff309     	mov	w9, #0x7f98             // =32664
+ c589224: 72a00129     	movk	w9, #0x9, lsl #16
+ c589228: f8696900     	ldr	x0, [x8, x9]
+ c58922c: b4000a40     	cbz	x0, 0xc589374 <__emutls_get_address+0x42e6f6c>
+ c589230: aa1403e1     	mov	x1, x20
+ c589234: aa1303e2     	mov	x2, x19
+ c589238: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+ c58923c: a94157f6     	ldp	x22, x21, [sp, #0x10]
+ c589240: f84307fe     	ldr	x30, [sp], #0x30
+ c589244: 1560888a     	b	0x11dab46c <_ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5rfindEcm+0xd32be4>
+ c589248: b4000993     	cbz	x19, 0xc589378 <__emutls_get_address+0x42e6f70>
+ c58924c: b9401a68     	ldr	w8, [x19, #0x18]
+ c589250: 7100051f     	cmp	w8, #0x1
+ c589254: 54000929     	b.ls	0xc589378 <__emutls_get_address+0x42e6f70>
+ c589258: 528ce8aa     	mov	w10, #0x6745            // =26437
+ c58925c: aa1303f6     	mov	x22, x19
+ c589260: 121f7909     	and	w9, w8, #0xfffffffe
+ c589264: 7100093f     	cmp	w9, #0x2
+ c589268: 78020eca     	strh	w10, [x22, #0x20]!
+ c58926c: 54000860     	b.eq	0xc589378 <__emutls_get_address+0x42e6f70>
+ c589270: 79405a8a     	ldrh	w10, [x20, #0x2c]
+ c589274: 7100113f     	cmp	w9, #0x4
+ c589278: 5ac0094a     	rev	w10, w10
+ c58927c: 53107d4a     	lsr	w10, w10, #16
+ c589280: 790006ca     	strh	w10, [x22, #0x2]
+ c589284: 540007a0     	b.eq	0xc589378 <__emutls_get_address+0x42e6f70>
+ c589288: 79405e89     	ldrh	w9, [x20, #0x2e]
+ c58928c: 51001908     	sub	w8, w8, #0x6
+ c589290: 71000d1f     	cmp	w8, #0x3
+ c589294: 5ac00929     	rev	w9, w9
+ c589298: 53107d29     	lsr	w9, w9, #16
+ c58929c: 79000ac9     	strh	w9, [x22, #0x4]
+ c5892a0: 540006c9     	b.ls	0xc589378 <__emutls_get_address+0x42e6f70>
+ c5892a4: b9402a88     	ldr	w8, [x20, #0x28]
+ c5892a8: 5ac00908     	rev	w8, w8
+ c5892ac: b80062c8     	stur	w8, [x22, #0x6]
+ c5892b0: 79405e84     	ldrh	w4, [x20, #0x2e]
+ c5892b4: 34000124     	cbz	w4, 0xc5892d8 <__emutls_get_address+0x42e6ed0>
+ c5892b8: f9400e80     	ldr	x0, [x20, #0x18]
+ c5892bc: 52800143     	mov	w3, #0xa                // =10
+ c5892c0: 2a1f03e1     	mov	w1, wzr
+ c5892c4: aa1303e2     	mov	x2, x19
+ c5892c8: 95219f26     	bl	0x10df0f60 <_Znwm+0x5ea4>
+ c5892cc: 79405e88     	ldrh	w8, [x20, #0x2e]
+ c5892d0: 11002915     	add	w21, w8, #0xa
+ c5892d4: 14000002     	b	0xc5892dc <__emutls_get_address+0x42e6ed4>
+ c5892d8: 52800155     	mov	w21, #0xa               // =10
+ c5892dc: f9400a80     	ldr	x0, [x20, #0x10]
+ c5892e0: b9402a84     	ldr	w4, [x20, #0x28]
+ c5892e4: 2a1f03e1     	mov	w1, wzr
+ c5892e8: aa1303e2     	mov	x2, x19
+ c5892ec: 2a1503e3     	mov	w3, w21
+ c5892f0: 95219f1c     	bl	0x10df0f60 <_Znwm+0x5ea4>
+ c5892f4: b9402a88     	ldr	w8, [x20, #0x28]
+ c5892f8: b9401a69     	ldr	w9, [x19, #0x18]
+ c5892fc: 0b150108     	add	w8, w8, w21
+ c589300: 6b09011f     	cmp	w8, w9
+ c589304: 540003e8     	b.hi	0xc589380 <__emutls_get_address+0x42e6f78>
+ c589308: 4b080129     	sub	w9, w9, w8
+ c58930c: 7100053f     	cmp	w9, #0x1
+ c589310: 54000349     	b.ls	0xc589378 <__emutls_get_address+0x42e6f70>
+ c589314: 52957129     	mov	w9, #0xab89             // =43913
+ c589318: 7828cac9     	strh	w9, [x22, w8, sxtw]
+ c58931c: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+ c589320: a94157f6     	ldp	x22, x21, [sp, #0x10]
+ c589324: f84307fe     	ldr	x30, [sp], #0x30
+ c589328: d65f03c0     	ret
+ c58932c: 528ba6c0     	mov	w0, #0x5d36             // =23862
+ c589330: 72a00020     	movk	w0, #0x1, lsl #16
+ c589334: 952231d1     	bl	0x10e15a78 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_+0x6748>
+ c589338: d5033bbf     	dmb	ish
+ c58933c: 52800028     	mov	w8, #0x1                // =1
+ c589340: 3900daa8     	strb	w8, [x21, #0x36]
+ c589344: f00804c8     	adrp	x8, 0x1c624000 <__cxa_new_handler+0xac520>
+ c589348: f9469100     	ldr	x0, [x8, #0xd20]
+ c58934c: b9401c08     	ldr	w8, [x0, #0x1c]
+ c589350: 35fff588     	cbnz	w8, 0xc589200 <__emutls_get_address+0x42e6df8>
+ c589354: 952173ac     	bl	0x10de6204 <__cxa_guard_acquire+0x62e8>
+ c589358: 900811a8     	adrp	x8, 0x1c7bd000 <__cxa_new_handler+0x245520>
+ c58935c: f9406508     	ldr	x8, [x8, #0xc8]
+ c589360: b5fff568     	cbnz	x8, 0xc58920c <__emutls_get_address+0x42e6e04>
+ c589364: 952155ec     	bl	0x10ddeb14 <_ZNSt11logic_errorC2EPKc+0x20a4>
+ c589368: 95212b16     	bl	0x10dd3fc0 <__emutls_get_address+0x8b31bb8>
+ c58936c: aa1f03e1     	mov	x1, xzr
+ c589370: 95212b78     	bl	0x10dd4150 <__emutls_get_address+0x8b31d48>
+ c589374: 952155e8     	bl	0x10ddeb14 <_ZNSt11logic_errorC2EPKc+0x20a4>
+ c589378: 52800380     	mov	w0, #0x1c               // =28
+ c58937c: 9563a99b     	bl	0x11e739e8 <_ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5rfindEcm+0xdfb160>
+ c589380: 956398ba     	bl	0x11e6f668 <_ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5rfindEcm+0xdf6de0>

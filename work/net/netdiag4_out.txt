@@ -1,0 +1,398 @@
+12-25 15:22:36.555 28077 28077 I Naiwa   : netdiag2: trigger
+12-25 15:22:36.555 28077 28077 I Naiwa   : netdiag2: out file opened=1
+12-25 15:22:36.618 28077 28077 I Naiwa   : netdiag2: done targets=6
+class .F0DEC767047ED33D
+m .ctor m=0x5f8bcb6750 q=7c3e1d46f4,5f818358f0,7cbeda378c,7ccb59d13c,0,7cbeda378c,8001886ffff0000,5f8bcb6c90 inst System.Void()
+m A1348E229CCFC584 m=0x5f8bcb6790 q=7c3e1d4714,5f818358f0,7cbeda31bc,7ccb5857e8,0,7cbeda31bc,10086ffff0000,5f8bcb6cb0 inst System.Void(System.Byte[])
+m BACA9AEB6FF80E53 m=0x5f8bcb67d0 q=7c3e1d4734,5f818358f0,7cbeda3384,7ccb39150c,0,7cbeda3384,20096ffff0000,5f8bcb6cd0 static System.UInt16(System.Byte[],System.Int32)
+m B149F53706ECDED4 m=0x5f8bcb6810 q=7c3e1d4754,5f818358f0,7cbeda34bc,7ccb59b290,0,7cbeda34bc,886ffff0000,5f8bcb6cf0 inst Proto.PacketHead()
+m ADDAA4491A69AC03 m=0x5f8bcb6850 q=7c3e1d4774,5f818358f0,7cbeda359c,7ccb32e6dc,0,7cbeda359c,40096ffff0000,5f8bcb6d10 static System.Boolean(System.Int32,System.Byte[],F0DEC767047ED33D&,System.Boolean)
+m F4C7D7C65BE13458 m=0x5f8bcb6890 q=7c3e1d4794,5f818358f0,7cbeda3798,7ccb59b290,0,7cbeda3798,86ffff0000,5f8bcb6d30 inst System.Byte[]()
+m E6F99B2381563673 m=0x5f81835ca0 q=7c3e1d47b4,5f818358f0,7cbeda3864,7ccb59cdd0,0,7cbeda3864,9e600060000,5f8bcb6d50 inst System.UInt32()
+m A15F24E3E833DD02 m=0x5f8bcb68d0 q=7c3e1d47d4,5f818358f0,7cbeda3880,7ccb3918b8,0,7cbeda3880,20096ffff0000,5f8bcb6d70 static System.UInt32(System.Byte[],System.Int32)
+m ADED86E8121898D5 m=0x5f81835c60 q=7c3e1d47f4,5f818358f0,7cbeda3964,7ccb599250,0,7cbeda3964,9e600050000,5f8bcb6d90 inst System.Boolean()
+m ADDAA4491A69AC03 m=0x5f8bcb6910 q=7c3e1d4814,5f818358f0,7cbeda396c,7ccb32ee44,0,7cbeda396c,40096ffff0000,5f8bcb6db0 static System.Boolean(Proto.IProtoMessage,F0DEC767047ED33D&,System.String&,System.UInt32)
+m EFA1FD4105F29A96 m=0x5f8bcb6950 q=7c3e1d4834,5f818358f0,7cbeda51d0,7ccb59cdb0,0,7cbeda51d0,86ffff0000,5f8bcb6dd0 inst System.UInt16()
+m B7B8FF0796EFECEC m=0x5f8bcb6990 q=7c3e1d4854,5f818358f0,7cbeda529c,7ccb3a9240,0,7cbeda529c,96ffff0000,5f8bcb6df0 static System.UInt32()
+m B721417AAE6AA65B m=0x5f8bcb69d0 q=7c3e1d4874,5f818358f0,7cbeda536c,7ccb59a840,0,7cbeda536c,86ffff0000,5f8bcb6e10 inst System.Int32()
+m F894D01F11E25957 m=0x5f8bcb6a10 q=7c3e1d4894,5f818358f0,7cbeda4cf8,7ccb39bf7c,0,7cbeda4cf8,10096ffff0000,5f8bcb6e30 static System.Int32(Proto.IProtoMessage)
+m B7AB64E6EF129C99 m=0x5f81835d60 q=7c3e1d48b4,5f818358f0,7cbeda5438,7ccb59d13c,0,7cbeda5438,1e600090000,5f8bcb6e50 inst System.Void()
+m B1150A54CBDA5F58 m=0x5f8bcb6a50 q=7c3e1d48d4,5f818358f0,7cbeda550c,7ccb359b50,0,7cbeda550c,20096ffff0000,5f8bcb6e70 static System.Boolean(System.ReadOnlySpan<System.Byte>,System.Int32&)
+m F9C0678015506C51 m=0x5f8bcb6a90 q=7c3e1d48f4,5f818358f0,7cbeda5644,7ccb3a9240,0,7cbeda5644,896ffff0000,5f8bcb6e90 static System.UInt32()
+m E4CC7B4606EA5E5D m=0x5f8bcb6ad0 q=7c3e1d4914,5f818358f0,7cbeda5650,7ccb571590,0,7cbeda5650,10086ffff0000,5f8bcb6eb0 inst System.Boolean(System.IO.MemoryStream)
+m FF626D7A04BD8422 m=0x5f81835d20 q=7c3e1d4934,5f818358f0,7cbeda59c0,7ccb58c8b8,0,7cbeda59c0,9e100080000,5f8bcb6ed0 inst System.ReadOnlySpan<System.Byte>()
+m B4770E924BF877E8 m=0x5f8bcb6b10 q=7c3e1d4954,5f818358f0,7cbeda5ac8,7ccb346184,0,7cbeda5ac8,30096ffff0000,5f8bcb6ef0 static System.Boolean(System.Span<System.Byte>,F0DEC767047ED33D&,System.Int32&)
+m A4D6A2D983E39487 m=0x5f81835ce0 q=7c3e1d4974,5f818358f0,7cbeda6404,7ccb59cdd0,0,7cbeda6404,9e600070000,5f8bcb6f10 inst System.UInt32()
+m B3FADD7765552CCC m=0x5f8bcb6b50 q=7c3e1d4994,5f818358f0,7cbeda4e28,7ccb49be68,0,7cbeda4e28,40081ffff0000,5f8bcb6f30 inst System.Void(System.Byte[]&,System.Int32&,Google.Protobuf.IMessage,System.Boolean)
+m EC66431F33D0D48E m=0x5f8bcb6b90 q=7c3e1d49b4,5f818358f0,7cbeda6420,7ccb4ded90,0,7cbeda6420,30086ffff0000,5f8bcb6f50 inst System.Void(System.Int32,System.Byte[],System.Int32)
+m EA3C6859359B8A64 m=0x5f8bcb6bd0 q=7c3e1d49d4,5f818358f0,7cbeda58dc,7ccb59a840,0,7cbeda58dc,86ffff0000,5f8bcb6f70 inst System.Int32()
+m F09C8BE5EEE56475 m=0x5f81835c20 q=7c3e1d49f4,5f818358f0,7cbeda652c,7ccb59cdb0,0,7cbeda652c,9e100040000,5f8bcb6f90 inst System.UInt16()
+m A0AB2E80DE819E9B m=0x5f81835da0 q=7c3e1d4a14,5f818358f0,7cbeda6604,7ccb59d13c,0,7cbeda6604,1e6000a0000,5f8bcb6fb0 inst System.Void()
+m A23F046D0EA0E309 m=0x5f8bcb6c10 q=7c3e1d4a34,5f818358f0,7cbeda6730,7ccb5857e8,0,7cbeda6730,10086ffff0000,5f8bcb6fd0 inst System.Void(Proto.PacketHead)
+m A7EEC070CE2B5D49 m=0x5f8bcb6c50 q=7c3e1d4a54,5f818358f0,7cbeda5110,7ccb3a9240,0,7cbeda5110,91ffff0000,5f8bcb6ff0 static System.UInt32()
+class .F0DEC767047ED33D methods=28
+f B7A3ECBE0F4BC398 : System.Byte[] @0x10
+f ED464B24D5EEE734 : System.Byte[] @0x18
+f AFA5F1A4EDA78DC8 : Proto.PacketHead @0x20
+f FF865912191C7B10 : System.UInt32 @0x28
+f FC4099EC5B0615A1 : System.UInt16 @0x2c
+f F69AFFDD2C8649CB : System.UInt16 @0x2e
+f B442C0641A385390 : System.Boolean @0x30
+f E2234026FE9CE582 : System.UInt32 @0x5b28
+f A63D10FAF940A1F2 : System.UInt32 @0x5b2c
+f F298530BAE48F943 : System.Double @0x5b30
+f EC3929849E9BD487 : System.Int32 @0x0
+f B6553D011CE0B812 : System.UInt16 @0x0
+f BB5DDE79E5F2FA44 : System.UInt16 @0x0
+class .F0DEC767047ED33D fields=13
+class .A194B13FC5822776
+m FAEEE15750ECF0C6 m=0x5f8ae16d10 q=7c3dcfcf94,5f81d747b0,7ccb985514,7ccd2a8144,0,7ccb9b25d0,5c600000000,5f8ae16d50 inst System.Single()
+m F5FE5D31EB4D262C m=0x5f8ae16d70 q=7c3dcfcfb4,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c600010000,5f8ae16db0 inst System.Void(BC377341F8DB492E.AA693E3003227B14)
+m ABACEBCD96BA689B m=0x5f8ae16de0 q=7c3dcfcfd4,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600020000,5f8ae16e20 inst System.Int32()
+m E42AD5A84C174D70 m=0x5f8ae16e40 q=7c3dcfcff4,5f81d747b0,7ccb92052c,7ccd2a8144,0,7ccb9b0dec,105c600030000,5f8ae16e80 inst System.Boolean(F0DEC767047ED33D)
+m BD7D9F07AD315F58 m=0x5f8ae16eb0 q=7c3dcfd014,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600040000,5f8ae16ef0 inst System.Int32()
+m A404B0C828889CEC m=0x5f8ae16f10 q=7c3dcfd034,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600050000,5f8ae16f50 inst System.Int32()
+m AC08971EB883F3DC m=0x5f8ae16f70 q=7c3dcfd054,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c600060000,5f8ae16fb0 inst System.Void(BC377341F8DB492E.BF841C36B149767F)
+m A74EBE2436D022A6 m=0x5f8ae16fe0 q=7c3dcfd074,5f81d747b0,7ccb91ce30,7ccd2a8144,0,7ccb9b0c7c,105c600070000,5f8ae17020 inst System.Boolean(System.Int32)
+m F84FCD258BF327CD m=0x5f8ae17050 q=7c3dcfd094,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600080000,5f8ae17090 inst System.Int32()
+m E2CAFF9CBF70F644 m=0x5f8ae170b0 q=7c3dcfd0b4,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600090000,5f8ae170f0 inst System.Int32()
+m A12FA49ADA2D2782 m=0x5f8ae17110 q=7c3dcfd0d4,5f81d747b0,7ccb97ed60,7ccd2a8144,0,7ccb9b19a0,5c6000a0000,5f8ae17150 inst ECEDA8E57C1612DA()
+m ED195B994865CD81 m=0x5f8ae17170 q=7c3dcfd0f4,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c6000b0000,5f8ae171b0 inst System.Void(BC377341F8DB492E.AA693E3003227B14)
+m AC08971EB883F3DC m=0x5f8ae171e0 q=7c3dcfd114,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c6000c0000,5f8ae17220 inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m A4A94364DB0DE452 m=0x5f8ae17250 q=7c3dcfd134,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c6000d0000,5f8ae17290 inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m AE09B66507A1D4B2 m=0x5f8ae172c0 q=7c3dcfd154,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c6000e0000,5f8ae17300 inst System.Void(BC377341F8DB492E.EB28E23D63BAB2D7)
+m E7A10AF454C64A87 m=0x5f8ae17330 q=7c3dcfd174,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c6000f0000,5f8ae17370 inst System.Void(BC377341F8DB492E.B859967D144D66BE)
+m A6F6C739BBECD8ED m=0x5f8ae173a0 q=7c3dcfd194,5f81d747b0,7ccb9217c4,7ccd2a8144,0,0,305c600100000,5f8ae173e0 inst System.Boolean(System.String,System.UInt16,System.Net.IPAddress&)
+m BACD7742DB331C93 m=0x5f8ae17420 q=7c3dcfd1b4,5f81d747b0,7ccb996794,7ccd2a8144,0,7ccb9b39bc,105c600110000,5f8ae17460 inst System.Void(BC377341F8DB492E.B859967D144D66BE)
+m E37582831E6556C4 m=0x5f8ae17490 q=7c3dcfd1d4,5f81d747b0,7ccb91d6e8,7ccd2a8144,0,7ccb9b0cc0,205c600120000,5f8ae174d0 inst System.Boolean(System.Int32,F0DEC767047ED33D)
+m ADBD3E00FE9D3BCC m=0x5f8ae17500 q=7c3dcfd1f4,5f81d747b0,7ccb99f674,7ccd2a8144,0,7ccb9b419c,105c600130000,5f8ae17540 inst System.Void(System.UInt32)
+m A0FD3C3A2102F5A2 m=0x5f8ae17570 q=7c3dcfd214,5f81d747b0,7ccb9898a0,7ccd2a8144,0,7ccb9b29c8,5c600140000,5f8ae175b0 inst System.UInt64()
+m EA5F99973FE7C3A6 m=0x5f8ae175d0 q=7c3dcfd234,5f81d747b0,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,5c600150000,5f8ae17610 inst miHoYo.HYG.Network.ClientType()
+m F2C50CDCC4F7DA5B m=0x5f8ae17630 q=7c3dcfd254,5f81d747b0,7ccb98af38,7ccd2a8144,0,7ccb9b2b20,5c600160000,5f8ae17670 inst System.Void()
+m BD06D8D9246A22B8 m=0x5f8ae17690 q=7c3dcfd274,5f81d747b0,7ccb98af38,7ccd2a8144,0,7ccb9b2b20,5c600170000,5f8ae176d0 inst System.Void()
+class .A194B13FC5822776 methods=24
+class .A194B13FC5822776 fields=0
+class .BD61BA4E647DFE93
+m E6F99B2381563673 m=0x5f815cd2e0 q=7c3e0ed3d4,5f815cce70,7cbe050694,7ccb59cdd0,0,7cbe05068c,9e600060000,5f8bae24c0 inst System.UInt32()
+m F1B304E66804104C m=0x5f815cd3a0 q=7c3e0ed3f4,5f815cce70,7cbe050780,7ccb59d13c,0,7cbe05069c,1e600090000,5f8bae24e0 inst System.Void()
+m E7B97E69C29CF392 m=0x5f815cd360 q=7c3e0ed414,5f815cce70,7cbe050864,7ccb58c8b8,0,7cc36b478c,9e600080000,5f8bae2500 inst System.ReadOnlySpan<System.Byte>()
+m ADED86E8121898D5 m=0x5f815cd2a0 q=7c3e0ed434,5f815cce70,7cbe0508b0,7ccb599250,0,7cbe05087c,9e600050000,5f8bae2520 inst System.Boolean()
+m B7FCC4469D0B908D m=0x5f8bae2180 q=7c3e0ed454,5f815cce70,7cbe050a24,7ccb58c938,0,7cbe0508e4,81ffff0000,5f8bae2540 inst System.Span<System.Byte>()
+m AECECFB4E5682C8E m=0x5f8bae21c0 q=7c3e0ed474,5f815cce70,7cbe050a2c,7ccb332078,0,7cbe050a2c,40091ffff0000,5f8bae2820 static BD61BA4E647DFE93.DeserializeResult(BD61BA4E647DFE93&,System.ReadOnlySpan<System.Byte>,System.UInt16,System.UInt32)
+m E36E8DD6DF006395 m=0x5f8bae2200 q=7c3e0ed494,5f815cce70,7cbe050c28,7ccb599250,0,7cbe050c20,886ffff0000,5f8bae2840 inst System.Boolean()
+m B629189BA2DF58E9 m=0x5f8bae2240 q=7c3e0ed4b4,5f815cce70,7cbe050c30,7ccb38aeb4,0,7cbe050c30,20096ffff0000,5f8bae2860 static BD61BA4E647DFE93.DeserializeResult(Kcp.Packet,BD61BA4E647DFE93&)
+m FB2F42A19497CC42 m=0x5f8bae2280 q=7c3e0ed4d4,5f815cce70,7cbe0512ec,7ccb38a3d4,0,7cbe0512ec,20096ffff0000,5f8bae2880 static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,System.Int32&)
+m E5177B00EFA6CBF9 m=0x5f8bae22c0 q=7c3e0ed4f4,5f815cce70,7cbe051518,7ccb328dd4,0,7cbe051518,50091ffff0000,5f8bae28a0 static System.Void(BD61BA4E647DFE93&,System.UInt16,System.UInt16,System.UInt32,System.ReadOnlySpan<System.Byte>)
+m E84417B4782BA310 m=0x5f8bae2300 q=7c3e0ed514,5f815cce70,7cbe050fb0,7ccb331fe0,0,7cbe050fb0,40091ffff0000,5f8bae28c0 static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,System.UInt16&,System.UInt16&,System.UInt32&)
+m AD4C6B3C1947390B m=0x5f8bae2340 q=7c3e0ed534,5f815cce70,7cbe051ae4,7ccb58c938,0,7cc36b47a0,81ffff0000,5f8bae28e0 inst System.Span<System.Byte>()
+m E02358CE77667ADB m=0x5f8bae2380 q=7c3e0ed554,5f815cce70,7cbe051af0,7ccb58c938,0,7cbe051aec,886ffff0000,5f8bae2900 inst System.Span<System.Byte>()
+m A4D6A2D983E39487 m=0x5f815cd320 q=7c3e0ed574,5f815cce70,7cbe051b00,7ccb59cdd0,0,7cbe051af8,9e600070000,5f8bae2920 inst System.UInt32()
+m A657A1F116CDBD19 m=0x5f8bae23c0 q=7c3e0ed594,5f815cce70,7cbe05178c,7ccb393900,0,7cbe05178c,20091ffff0000,5f8bae2940 static System.Void(BD61BA4E647DFE93&,System.ReadOnlySpan<System.Byte>)
+m E5B06CB8A32587E9 m=0x5f815cd260 q=7c3e0ed5b4,5f815cce70,7cbe051b10,7ccb59cdb0,0,7cbe051b08,9e600040000,5f8bae2960 inst System.UInt16()
+m B629189BA2DF58E9 m=0x5f8bae2400 q=7c3e0ed5d4,5f815cce70,7cbe051b18,7ccb38a3d4,0,7cbe051b18,20096ffff0000,5f8bae2980 static BD61BA4E647DFE93.DeserializeResult(System.ReadOnlySpan<System.Byte>,BD61BA4E647DFE93&)
+m AC7131D87D77D313 m=0x5f8bae2440 q=7c3e0ed5f4,5f815cce70,7cbe051188,7ccb31e914,0,7cbe051188,60091ffff0000,5f8bae29a0 static System.Void(BD61BA4E647DFE93&,System.UInt16,System.UInt16,System.UInt32,System.ReadOnlySpan<System.Byte>,Kcp.Packet)
+m EBB9A0D483595990 m=0x5f8bae2480 q=7c3e0ed614,5f815cce70,7cbe051ec4,7ccb59b164,0,7cbe051c88,86ffff0000,5f8bae29c0 inst BD61BA4E647DFE93()
+class .BD61BA4E647DFE93 methods=19
+f BEB3EB1483920924 : System.UInt16 @0x10
+f A3CF7B910A75CC33 : System.UInt16 @0x12
+f FADAD3DE844CA627 : System.UInt32 @0x14
+f E15A355A2730581C : System.Byte[] @0x18
+f F5C1876C1279EC5B : System.Byte[] @0x20
+f A6CE13729710ED80 : Kcp.Packet @0x28
+f A7A11C5DBB8715FD : E03DBB1AA835541D @0x30
+f B96B282094475873 : Proto.PacketHead @0x0
+f E4FFED76C601107E : System.Int32 @0x0
+f E1607EBCAD72C54E : System.Int32 @0x0
+f FE98788019D4F459 : System.Int32 @0x0
+f B6553D011CE0B812 : System.UInt16 @0x0
+f BB5DDE79E5F2FA44 : System.UInt16 @0x0
+class .BD61BA4E647DFE93 fields=13
+class Kcp.KcpNative
+m .ctor m=0x5f8ac62130 q=7c3dc73514,5f81d781b0,7cbfacec58,7ccb59d13c,0,7cbfacec58,8001886ffff0000,5f8ac62630 inst System.Void()
+m kcp_client_get_tx_bandwidth m=0x5f8ac62170 q=7c3dc73534,5f81d781b0,7cbface9ec,7ccb39bec8,0,7cbface9ec,12096ffff0080,5f8ac62650 static System.Int32(System.IntPtr)
+m kcp_client_get_peer_congestion m=0x5f8ac621b0 q=7c3dc73554,5f81d781b0,7cbfacea68,7ccb39bec8,0,7cbfacea68,12096ffff0080,5f8ac62670 static System.Int32(System.IntPtr)
+m kcp_client_create m=0x5f8ac621f0 q=7c3dc73574,5f81d781b0,7cbfaceae4,7ccb39c76c,0,7cbfaceae4,12096ffff0080,5f8ac62690 static System.IntPtr(Kcp.KcpClientInitParams&)
+m kcp_client_reconnect m=0x5f8ac62230 q=7c3dc73594,5f81d781b0,7cbfaceb48,7ccb34cad0,0,7cbfaceb48,32096ffff0080,5f8ac626b0 static System.Int32(System.IntPtr,System.UInt32,System.UInt32)
+m kcp_client_get_packet_loss m=0x5f8ac62270 q=7c3dc735b4,5f81d781b0,7cbfacebdc,7ccb39bec8,0,7cbfacebdc,12096ffff0080,5f8ac626d0 static System.Int32(System.IntPtr)
+m kcp_client_send_packet m=0x5f8ac622b0 q=7c3dc735d4,5f81d781b0,7cbfacec5c,7ccb38aa94,0,7cbfacec5c,22096ffff0080,5f8ac626f0 static System.Int32(System.IntPtr,Kcp.KcpPacket*)
+m kcp_client_set_log_mask m=0x5f8ac622f0 q=7c3dc735f4,5f81d781b0,7cbfacecb8,7ccb39434c,0,7cbfacecb8,22096ffff0080,5f8ac62710 static System.Void(System.IntPtr,System.Int32)
+m kcp_client_network_thread m=0x5f8ac62330 q=7c3dc73614,5f81d781b0,7cbfacecf4,7ccb38aabc,0,7cbfacecf4,22096ffff0080,5f8ac62730 static System.Int32(System.IntPtr,System.Int32)
+m kcp_client_try_deque_event m=0x5f8ac62370 q=7c3dc73634,5f81d781b0,7cbfaced50,7ccb38aa94,0,7cbfaced50,22096ffff0080,5f8ac62750 static System.Int32(System.IntPtr,Kcp.KcpEvent&)
+m kcp_packet_create m=0x5f8ac623b0 q=7c3dc73654,5f81d781b0,7cbfacedac,7ccb35916c,0,7cbfacedac,22096ffff0080,5f8ac62770 static Kcp.KcpPacket*(System.Byte[],System.Int32)
+m kcp_client_disconnect m=0x5f8ac623f0 q=7c3dc73674,5f81d781b0,7cbfacee10,7ccb3560f0,0,7cbfacee10,32096ffff0080,5f8ac627e0 static System.Void(System.IntPtr,System.UInt32,System.UInt32)
+m kcp_client_get_waitsnd m=0x5f8ac62430 q=7c3dc73694,5f81d781b0,7cbfaceea4,7ccb39bec8,0,7cbfaceea4,12096ffff0080,5f8ac62800 static System.Int32(System.IntPtr)
+m kcp_set_log_callback m=0x5f8ac62470 q=7c3dc736b4,5f81d781b0,7cbfacef20,7ccb3a5228,0,7cbfacef20,12096ffff0080,5f8ac62820 static System.Void(System.IntPtr)
+m kcp_packet_destroy m=0x5f8ac624b0 q=7c3dc736d4,5f81d781b0,7cbfacef84,7ccb3a4fa8,0,7cbfacef84,12096ffff0080,5f8ac62840 static System.Void(Kcp.KcpPacket*)
+m kcp_packet_create m=0x5f8ac624f0 q=7c3dc736f4,5f81d781b0,7cbfacefe8,7ccb3590a8,0,7cbfacefe8,22096ffff0080,5f8ac62860 static Kcp.KcpPacket*(System.Byte*,System.Int32)
+m kcp_client_get_rx_bandwidth m=0x5f8ac62530 q=7c3dc73714,5f81d781b0,7cbfacf044,7ccb39bec8,0,7cbfacf044,12096ffff0080,5f8ac62880 static System.Int32(System.IntPtr)
+m kcp_client_get_rtt m=0x5f8ac62570 q=7c3dc73734,5f81d781b0,7cbfacf0c0,7ccb39bec8,0,7cbfacf0c0,12096ffff0080,5f8ac628a0 static System.Int32(System.IntPtr)
+m kcp_client_destroy m=0x5f8ac625b0 q=7c3dc73754,5f81d781b0,7cbfacf124,7ccb3a5228,0,7cbfacf124,12096ffff0080,5f8ac628c0 static System.Void(System.IntPtr)
+m kcp_client_connect m=0x5f8ac625f0 q=7c3dc73774,5f81d781b0,7cbfacf1a0,7ccb33279c,0,7cbfacf1a0,42096ffff0080,5f8ac628e0 static System.Int32(System.IntPtr,Kcp.NativeKcpAddress&,System.UInt32,System.UInt32)
+class Kcp.KcpNative methods=20
+f LIB : System.String @0x0
+class Kcp.KcpNative fields=1
+class miHoYo.HYG.Network.NetManager
+m .ctor m=0x5f8575dac0 q=7c3dd30614,5f81399b10,7cc05152d0,7ccb59d13c,0,7cc05152d0,8001886ffff0000,5f8575ff20 inst System.Void()
+m .cctor m=0x5f8575db00 q=7c3dd30634,5f81399b10,7cc38bba9c,7ccb3a9344,0,7cc38bba9c,4001891ffff0000,5f8575ff00 static System.Void()
+m get_serverLruList m=0x5f8575db40 q=7c3dd30654,5f81399b10,7cc0513af8,7ccb59b290,0,7cc0513af8,886ffff0000,5f8aebf210 inst miHoYo.HYG.Network.ServerLRUList()
+m <>iFixBaseProxy_LateTick m=0x5f8575db80 q=7c3dd30674,5f81399b10,7cc0513cc4,7ccb59d13c,0,7cc0513cc4,6ffff0000,5f8aebf230 inst System.Void()
+m CommitGateConnected m=0x5f8575dbc0 q=7c3dd30694,5f81399b10,7cc0513cc8,7ccb599250,0,7cc0513cc8,81ffff0000,5f8aebf250 inst System.Boolean()
+m HandleError m=0x5f8575dc00 q=7c3dd306b4,5f81399b10,7cc051414c,7ccb584cc4,0,7cc051414c,10086ffff0000,5f8aebf270 inst System.Void(miHoYo.HYG.Network.NetError)
+m FinishAllPingDispatchAddress m=0x5f8575dc40 q=7c3dd306d4,5f81399b10,7cc051442c,7ccb59d13c,0,7cc051442c,81ffff0000,5f8aebf290 inst System.Void()
+m ClearServerPattern m=0x5f8575dc80 q=7c3dd306f4,5f81399b10,7cc0514530,7ccb59d13c,0,7cc0514530,86ffff0000,5f8aebf2b0 inst System.Void()
+m GetCurrentServerConfig m=0x5f8575dcc0 q=7c3dd30714,5f81399b10,7cc0514e2c,7ccb59b290,0,7cc0514e2c,86ffff0000,5f8aebf2d0 inst miHoYo.HYG.Network.ServerConfigAddress()
+m get_PlayerSwitchGateDisconnectTimeout m=0x5f8575dd00 q=7c3dd30734,5f81399b10,7cc0514efc,7ccb59c20c,0,7cc0514efc,886ffff0000,5f8aebf2f0 inst System.Single()
+m GetDateTimeFromTimeStamp m=0x5f8575dd40 q=7c3dd30754,5f81399b10,7cc0514f18,7ccb575d68,0,7cc0514f18,10081ffff0000,5f8aebf310 inst System.DateTime(System.UInt32)
+m StopAllActiveDispatchRttRequests m=0x5f8575dd80 q=7c3dd30774,5f81399b10,7cc0515050,7ccb59d13c,0,7cc0515050,81ffff0000,5f8aebf330 inst System.Void()
+m InitAssignments m=0x5f8575ddc0 q=7c3dd30794,5f81399b10,7cc0515ae0,7ccb59d13c,0,7cc0515ae0,81ffff0000,5f8aebf350 inst System.Void()
+m HandleSdkMessage m=0x5f8575de00 q=7c3dd307b4,5f81399b10,7cc051620c,7ccb4dea98,0,7cc051620c,30086ffff0000,5f8aebf370 inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+m get_IsGateConnectTimeout m=0x5f8575de40 q=7c3dd307d4,5f81399b10,7cc0516ce8,7ccb599250,0,7cc0516ce8,883ffff0000,5f8aebf390 inst System.Boolean()
+m HasServerSelectHistory m=0x5f8575de80 q=7c3dd307f4,5f81399b10,7cc0516cf0,7ccb599250,0,7cc0516cf0,86ffff0000,5f8aebf3b0 inst System.Boolean()
+m get_PlayerSwitchGateConnectHost m=0x5f8575dec0 q=7c3dd30814,5f81399b10,7cc0516de4,7ccb59b290,0,7cc0516de4,886ffff0000,5f8aebf3d0 inst System.String()
+m SortByReferenceOptimized m=0x5f8575df00 q=7c3dd30834,5f81399b10,7cc0517004,7ccb551bbc,0,7cc0517004,20081ffff0000,5f8aebf3f0 inst System.Void(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>&,System.Collections.Generic.List<System.String>)
+m SortServerList m=0x5f8575df40 q=7c3dd30854,5f81399b10,7cc05173fc,7ccb59d13c,0,7cc05173fc,86ffff0000,5f8aebf410 inst System.Void()
+m set_lastIPAddress m=0x5f8575df80 q=7c3dd30874,5f81399b10,7cc05175c4,7ccb5857e8,0,7cc05175c4,10881ffff0000,5f8aebf430 inst System.Void(System.Net.IPAddress)
+m StartConnect m=0x5f8575dfc0 q=7c3dd30894,5f81399b10,7cc05175cc,7ccb59d13c,0,7cc05175cc,86ffff0000,5f8aebf450 inst System.Void()
+m OnPlayerSwitchGateSceneNotify m=0x5f8575e000 q=7c3dd308b4,5f81399b10,7cc0519594,7ccb5857e8,0,7cc0519594,10086ffff0000,5f8aebf470 inst System.Void(Proto.SelfEnterSceneNotify)
+m StartAllPingDispatchAddress m=0x5f8575e040 q=7c3dd308d4,5f81399b10,7cc0519688,7ccb59d13c,0,7cc0519688,86ffff0000,5f8aebf490 inst System.Void()
+m get_PlayerSwitchGateEnterSceneTimeout m=0x5f8575e080 q=7c3dd308f4,5f81399b10,7cc0519d88,7ccb59c20c,0,7cc0519d88,886ffff0000,5f8aebf4b0 inst System.Single()
+m get_DeferConnectOnLoginScene m=0x5f8575e0c0 q=7c3dd30914,5f81399b10,7cc0519da4,7ccb599250,0,7cc0519da4,886ffff0000,5f8aebf4d0 inst System.Boolean()
+m StartGateResolve m=0x5f8575e100 q=7c3dd30934,5f81399b10,7cc0519dac,7ccb53dac8,0,7cc0519dac,20081ffff0000,5f8aebf4f0 inst System.Boolean(System.String,miHoYo.HYG.Network.NetManager.GateDnsState)
+m get_curRegionInfo m=0x5f8575e140 q=7c3dd30954,5f81399b10,7cc0519230,7ccb59b290,0,7cc0519230,886ffff0000,5f8aebf510 inst Proto.RegionInfo()
+m SendPacket m=0x5f8575e180 q=7c3dd30974,5f81399b10,7cc051a0a4,7ccb557044,0,7cc051a0a4,20086ffff0000,5f8aebf530 inst System.Void(F0DEC767047ED33D,System.String)
+m ClearSelection m=0x5f8575e1c0 q=7c3dd30994,5f81399b10,7cc051a228,7ccb59d13c,0,7cc051a228,86ffff0000,5f8aebf550 inst System.Void()
+m ValidatePlayerSwitchGateContext m=0x5f8575e200 q=7c3dd309b4,5f81399b10,7cc051a2f8,7ccb56d8e4,0,7cc051a2f8,10081ffff0000,5f8aebf570 inst System.Boolean(System.String&)
+m get_HasPlayerSwitchGateSceneEntered m=0x5f8575e240 q=7c3dd309d4,5f81399b10,7cc051a4e0,7ccb599250,0,7cc051a4e0,886ffff0000,5f8aebf590 inst System.Boolean()
+m AddPacketCache m=0x5f8575e280 q=7c3dd309f4,5f81399b10,7cc051a4e8,7ccb5857e8,0,7cc051a4e8,10081ffff0000,5f8aebf5b0 inst System.Void(F0DEC767047ED33D)
+m GetSocketState m=0x5f8575e2c0 q=7c3dd30a14,5f81399b10,7cc051a5c4,7ccb59a840,0,7cc051a5c4,86ffff0000,5f8aebf5d0 inst miHoYo.HYG.Network.ClientState()
+m HandleRetCode m=0x5f8575e300 q=7c3dd30a34,5f81399b10,7cc051a704,7ccb4dea98,0,7cc051a704,30086ffff0000,5f8aebf760 inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+m AddGateAddress m=0x5f8575e340 q=7c3dd30a54,5f81399b10,7cc051addc,7ccb356ca4,0,7cc051addc,30091ffff0000,5f8aebf780 static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.Net.IPAddress)
+m HandleError m=0x5f8575e380 q=7c3dd30a74,5f81399b10,7cc0516bf4,7ccb5857e8,0,7cc0516bf4,10086ffff0000,5f8aebf7a0 inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+m FailPlayerSwitchGate m=0x5f8575e3c0 q=7c3dd30a94,5f81399b10,7cc051b99c,7ccb5857e8,0,7cc051b99c,10086ffff0000,5f8aebf7c0 inst System.Void(System.String)
+m GetDispatchAliveUrl m=0x5f8575e400 q=7c3dd30ab4,5f81399b10,7cc051c324,7ccb39e920,0,7cc051c324,10091ffff0000,5f8aebf7e0 static System.String(System.String)
+m get_IsPlayerSwitchGateWaitingScene m=0x5f8575e440 q=7c3dd30ad4,5f81399b10,7cc051c938,7ccb599250,0,7cc051c938,886ffff0000,5f8aebf800 inst System.Boolean()
+m TryBeginPlayerSwitchGateConnect m=0x5f8575e480 q=7c3dd30af4,5f81399b10,7cc051c948,7ccb599250,0,7cc051c948,83ffff0000,5f8aebf820 inst System.Boolean()
+m GoBackHomeInternal m=0x5f8575e4c0 q=7c3dd30b14,5f81399b10,7cc051d44c,7ccb54877c,0,7cc051d44c,20081ffff0000,5f8aebf840 inst System.Collections.IEnumerator(System.Boolean,System.Single)
+m CalculateWaitTime m=0x5f8575e500 q=7c3dd30b34,5f81399b10,7cc05190e0,7ccb59c20c,0,7cc05190e0,81ffff0000,5f8aebf860 inst System.Single()
+m Init m=0x5f8139a340 q=7c3dd30b54,5f81399b10,7cc051d63c,7ccb59d13c,0,7cc051d63c,c600070000,5f8aebf880 inst System.Void()
+m get_clientType m=0x5f8575e540 q=7c3dd30b74,5f81399b10,7cc051d940,7ccb59a840,0,7cc051d940,886ffff0000,5f8aebf8a0 inst miHoYo.HYG.Network.ClientType()
+m StartPreConnect m=0x5f8575e580 q=7c3dd30b94,5f81399b10,7cc051d948,7ccb557044,0,7cc051d948,20086ffff0000,5f8aebf8c0 inst System.Void(miHoYo.HYG.GameConfig,System.Action)
+m TryGetKcpPeerCongestion m=0x5f8575e5c0 q=7c3dd30bb4,5f81399b10,7cc051dd8c,7ccb3984ec,0,7cc051dd8c,10096ffff0000,5f8aebf8e0 static System.Boolean(System.UInt32&)
+m ResetServerStop m=0x5f8575e600 q=7c3dd30bd4,5f81399b10,7cc051df60,7ccb59d13c,0,7cc051df60,86ffff0000,5f8aebf900 inst System.Void()
+m OnApplicationFocus m=0x5f8575e640 q=7c3dd30bf4,5f81399b10,7cc051e0b4,7ccb5830a4,0,7cc051e0b4,10086ffff0000,5f8aebf920 inst System.Void(System.Boolean)
+m ShowErrorDialog m=0x5f8575e680 q=7c3dd30c14,5f81399b10,7cc051e1a4,7ccb554524,0,7cc051e1a4,20081ffff0000,5f8aebf940 inst System.Void(miHoYo.HYG.Network.NetError,System.Action)
+m set_curRegionInfo m=0x5f8575e6c0 q=7c3dd30c34,5f81399b10,7cc051e690,7ccb5857e8,0,7cc051e690,10886ffff0000,5f8aebf960 inst System.Void(Proto.RegionInfo)
+m set_isDispatchRttProbeComplete m=0x5f8575e700 q=7c3dd30c54,5f81399b10,7cc051e6dc,7ccb5830a4,0,7cc051e6dc,10881ffff0000,5f8aebf980 inst System.Void(System.Boolean)
+m set_mNetState m=0x5f8575e740 q=7c3dd30c74,5f81399b10,7cc051e6e8,7ccb3a5200,0,7cc051e6e8,10896ffff0000,5f8aebf9a0 static System.Void(miHoYo.HYG.Network.NetState)
+m Tick m=0x5f8139a380 q=7c3dd30c94,5f81399b10,7cc051e72c,7ccb59d13c,0,7cc051e72c,c600090000,5f8aebf9c0 inst System.Void()
+m BeginPlayerSwitchGateConnectPhase m=0x5f8575e780 q=7c3dd30cb4,5f81399b10,7cc051eb08,7ccb59d13c,0,7cc051eb08,86ffff0000,5f8aebf9e0 inst System.Void()
+m BeginPlayerSwitchGateControlledDisconnect m=0x5f8575e7c0 q=7c3dd30cd4,5f81399b10,7cc051ebe4,7ccb59d13c,0,7cc051ebe4,86ffff0000,5f8aebfa00 inst System.Void()
+m HandlePlayerSwitchGateDisconnected m=0x5f8575e800 q=7c3dd30cf4,5f81399b10,7cc051ef3c,7ccb570814,0,7cc051ef3c,10086ffff0000,5f8aebfa20 inst System.Boolean(Proto.ENetReason)
+m InitClient m=0x5f8575e840 q=7c3dd30d14,5f81399b10,7cc051f058,7ccb584cc4,0,7cc051f058,10081ffff0000,5f8aebfa40 inst System.Void(miHoYo.HYG.Network.ClientType)
+m OnLoadingStateChange m=0x5f846bee20 q=7c3dd30d34,5f81399b10,7cc051f770,7ccb5857e8,0,7cc051f770,10081ffff0000,5f8aebfa60 inst System.Void(System.Object)
+m get_lastIPAddress m=0x5f8575e880 q=7c3dd30d54,5f81399b10,7cc051fa90,7ccb59b290,0,7cc051fa90,886ffff0000,5f8aebfa80 inst System.Net.IPAddress()
+m ReLoginEnd m=0x5f8575e8c0 q=7c3dd30d74,5f81399b10,7cc051fa98,7ccb59d13c,0,7cc051fa98,86ffff0000,5f8aebfaa0 inst System.Void()
+m CompleteOneDispatchRttProbe m=0x5f8575e900 q=7c3dd30d94,5f81399b10,7cc051fba4,7ccb59d13c,0,7cc051fba4,81ffff0000,5f8aebfac0 inst System.Void()
+m StartGoBackHome m=0x5f8575e940 q=7c3dd30db4,5f81399b10,7cc051fc80,7ccb59d13c,0,7cc051fc80,86ffff0000,5f8aebfae0 inst System.Void()
+m set_curStopServerInfo m=0x5f8575e980 q=7c3dd30dd4,5f81399b10,7cc051e068,7ccb5857e8,0,7cc051e068,10886ffff0000,5f8aebfb00 inst System.Void(Proto.StopServerInfo)
+m ReleaseDispatchRttRequest m=0x5f8575e9c0 q=7c3dd30df4,5f81399b10,7cc051fef0,7ccb5857e8,0,7cc051fef0,10081ffff0000,5f8aebfb20 inst System.Void(UnityEngine.Networking.UnityWebRequest)
+m ResetPlayerSwitchGateRuntime m=0x5f8575ea00 q=7c3dd30e14,5f81399b10,7cc051bc8c,7ccb59d13c,0,7cc051bc8c,81ffff0000,5f8aebfb40 inst System.Void()
+m IsSecondDispatchReady m=0x5f8575ea40 q=7c3dd30e34,5f81399b10,7cc052021c,7ccb571590,0,7cc052021c,10086ffff0000,5f8aebfb60 inst System.Boolean(System.String)
+m StartCoroutine m=0x5f8575ea80 q=7c3dd30e54,5f81399b10,7cc05194b0,7ccb57bce4,0,7cc05194b0,10086ffff0000,5f8aebfb80 inst UnityEngine.Coroutine(System.Collections.IEnumerator)
+m TryCloseClient m=0x5f8575eac0 q=7c3dd30e74,5f81399b10,7cc052044c,7ccb599250,0,7cc052044c,81ffff0000,5f8aebfba0 inst System.Boolean()
+m TickAssignments m=0x5f8575eb00 q=7c3dd30e94,5f81399b10,7cc051e9ac,7ccb59d13c,0,7cc051e9ac,81ffff0000,5f8aebfbc0 inst System.Void()
+m <HandleSdkMessage>b__100_0 m=0x5f8575eb40 q=7c3dd30eb4,5f81399b10,7cc05207f8,7ccb59d13c,0,7cc05207f8,81ffff0000,5f8aebfbe0 inst System.Void()
+m FailGateConnect m=0x5f8575eb80 q=7c3dd30ed4,5f81399b10,7cc051404c,7ccb53a984,0,7cc051404c,20081ffff0000,5f8aebfc00 inst System.Boolean(System.Boolean,System.String)
+m ConnectCoroutine m=0x5f8575ebc0 q=7c3dd30ef4,5f81399b10,7cc05192d0,7ccb549aa0,0,7cc05192d0,20081ffff0000,5f8aebfc20 inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.NetProcessBase>,System.Action)
+m IsGateLoopbackRejected m=0x5f8575ec00 q=7c3dd30f14,5f81399b10,7cc0520810,7ccb398d34,0,7cc0520810,10091ffff0000,5f8aebfc40 static System.Boolean(System.Net.IPAddress)
+m OnReceivePacketStruct m=0x5f846bef20 q=7c3dd30f34,5f81399b10,7cc052090c,7ccb5712d0,0,7cc052090c,10081ffff0000,5f8aebfc60 inst System.Boolean(BD61BA4E647DFE93)
+m ClearOnBackHome m=0x5f8139a440 q=7c3dd30f54,5f81399b10,7cc0520a8c,7ccb59d13c,0,7cc0520a8c,c600160000,5f8aebfc80 inst System.Void()
+m IsInLogoOrLoading m=0x5f8575ec40 q=7c3dd30f74,5f81399b10,7cc0520bf8,7ccb599250,0,7cc0520bf8,81ffff0000,5f8aebfca0 inst System.Boolean()
+m NetworkTick m=0x5f8575ec80 q=7c3dd30f94,5f81399b10,7cc051e870,7ccb59d13c,0,7cc051e870,86ffff0000,5f8aebfcc0 inst System.Void()
+m StartPlayerSwitchGate m=0x5f8575ecc0 q=7c3dd30fb4,5f81399b10,7cc0520d08,7ccb5857e8,0,7cc0520d08,10086ffff0000,5f8aebfce0 inst System.Void(Proto.PlayerSwitchGateNotify)
+m Disconnect m=0x5f8575ed00 q=7c3dd30fd4,5f81399b10,7cc051edf4,7ccb584cc4,0,7cc051edf4,10086ffff0000,5f8aebfd00 inst System.Void(Proto.ENetReason)
+m get_isSocketConnected m=0x5f8575ed40 q=7c3dd30ff4,5f81399b10,7cc0521838,7ccb599250,0,7cc0521838,886ffff0000,5f8aebfd20 inst System.Boolean()
+m GateNowMs m=0x5f8575ed80 q=7c3dd31014,5f81399b10,7cc0513f34,7ccb3a8034,0,7cc0513f34,91ffff0000,5f8aebfd40 static System.Double()
+m Destroy m=0x5f8139a300 q=7c3dd31034,5f81399b10,7cc0521840,7ccb59d13c,0,7cc0521840,c600060000,5f8aebfd60 inst System.Void()
+m NetReachability m=0x5f847ab400 q=7c3dd31054,5f81399b10,7cc0521bf0,7ccb599250,0,7cc0521bf0,86ffff0000,5f8aebfd80 inst System.Boolean()
+m OnDisconnectedCallback m=0x5f846beea0 q=7c3dd31074,5f81399b10,7cc0521ce8,7ccb587970,0,7cc0521ce8,10081ffff0000,5f8aebfda0 inst System.Void(System.UInt32)
+m get_PlayerSwitchGateSocketType m=0x5f8575edc0 q=7c3dd31094,5f81399b10,7cc051ca68,7ccb59a840,0,7cc051ca68,886ffff0000,5f8aebfdc0 inst miHoYo.HYG.Network.ClientType()
+m CancelPlayerSwitchGatePendingConnect m=0x5f8575ee00 q=7c3dd310b4,5f81399b10,7cc052002c,7ccb59d13c,0,7cc052002c,83ffff0000,5f8aebfde0 inst System.Void()
+m HandleErrorInternal m=0x5f8575ee40 q=7c3dd310d4,5f81399b10,7cc051b60c,7ccb5857e8,0,7cc051b60c,10081ffff0000,5f8aebfe00 inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+m SetPingInterval m=0x5f8575ee80 q=7c3dd310f4,5f81399b10,7cc05221c4,7ccb584cc4,0,7cc05221c4,10086ffff0000,5f8aebfe20 inst System.Void(System.Int32)
+m StopProcess m=0x5f8575eec0 q=7c3dd31114,5f81399b10,7cc0516a38,7ccb59d13c,0,7cc0516a38,86ffff0000,5f8aebfe40 inst System.Void()
+m get_mNetState m=0x5f8575ef00 q=7c3dd31134,5f81399b10,7cc0522344,7ccb3a83a4,0,7cc0522344,896ffff0000,5f8aebfe60 static miHoYo.HYG.Network.NetState()
+m GetIP m=0x5f8575ef40 q=7c3dd31154,5f81399b10,7cc052237c,7ccb59b290,0,7cc052237c,86ffff0000,5f8aebffe0 inst System.String()
+m CompletePlayerSwitchGateSuccess m=0x5f8575ef80 q=7c3dd31174,5f81399b10,7cc0522538,7ccb59d13c,0,7cc0522538,86ffff0000,5f8aec0000 inst System.Void()
+m StopCoroutine m=0x5f8575efc0 q=7c3dd31194,5f81399b10,7cc0522724,7ccb5857e8,0,7cc0522724,10086ffff0000,5f8aec0020 inst System.Void(UnityEngine.Coroutine)
+m get_PlayerSwitchGateTicket m=0x5f8575f000 q=7c3dd311b4,5f81399b10,7cc051a4a8,7ccb59b290,0,7cc051a4a8,886ffff0000,5f8aec0040 inst System.String()
+m ConnectGateServer m=0x5f8575f040 q=7c3dd311d4,5f81399b10,7cc051ca84,7ccb458714,0,7cc051ca84,70083ffff0000,5f8aec0060 inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.String,System.String,System.Boolean,System.UInt32,System.Int32)
+m get_PlayerSwitchGateHandshakeTimeout m=0x5f8575f080 q=7c3dd311f4,5f81399b10,7cc0522c2c,7ccb59c20c,0,7cc0522c2c,886ffff0000,5f8aec0080 inst System.Single()
+m ConnectGameServer m=0x5f8575f0c0 q=7c3dd31214,5f81399b10,7cc0522c48,7ccb48adfc,0,7cc0522c48,40086ffff0000,5f8aec00a0 inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Int32)
+m IsConnect m=0x5f8575f100 q=7c3dd31234,5f81399b10,7cc05231b8,7ccb599250,0,7cc05231b8,86ffff0000,5f8aec00c0 inst System.Boolean()
+m GetClientRTT m=0x5f8575f140 q=7c3dd31254,5f81399b10,7cc05232ac,7ccb59cdd0,0,7cc05232ac,86ffff0000,5f8aec00e0 inst System.UInt32()
+m TryCompletePlayerSwitchGateHandshake m=0x5f8575f180 q=7c3dd31274,5f81399b10,7cc05233ec,7ccb53cf58,0,7cc05233ec,20086ffff0000,5f8aec0100 inst System.Boolean(Proto.PlayerSwitchGateRsp,System.String&)
+m GetNextClientSequenceId m=0x5f8575f1c0 q=7c3dd31294,5f81399b10,7cc0523d64,7ccb59cdd0,0,7cc0523d64,86ffff0000,5f8aec0120 inst System.UInt32()
+m SetClientNull m=0x5f8575f200 q=7c3dd312b4,5f81399b10,7cc0523e40,7ccb59d13c,0,7cc0523e40,86ffff0000,5f8aec0140 inst System.Void()
+m get_PlayerSwitchGateConnectTimeout m=0x5f8575f240 q=7c3dd312d4,5f81399b10,7cc0523f10,7ccb59c20c,0,7cc0523f10,886ffff0000,5f8aec0160 inst System.Single()
+m get_UsePacketStruct m=0x5f8575f280 q=7c3dd312f4,5f81399b10,7cc051f760,7ccb599250,0,7cc051f760,886ffff0000,5f8aec0180 inst System.Boolean()
+m ReLogin m=0x5f8575f2c0 q=7c3dd31314,5f81399b10,7cc051bf40,7ccb5830a4,0,7cc051bf40,10086ffff0000,5f8aec01a0 inst System.Void(System.Boolean)
+m SetServerStop m=0x5f8575f300 q=7c3dd31334,5f81399b10,7cc0523f2c,7ccb557044,0,7cc0523f2c,20086ffff0000,5f8aec01c0 inst System.Void(Proto.StopServerInfo,System.String)
+m OnReceivePacket m=0x5f846beee0 q=7c3dd31354,5f81399b10,7cc052404c,7ccb571590,0,7cc052404c,10081ffff0000,5f8aec01e0 inst System.Boolean(F0DEC767047ED33D)
+m OnGateResolveCompleted m=0x5f8575f340 q=7c3dd31374,5f81399b10,7cc05241c4,7ccb5857e8,0,7cc05241c4,10081ffff0000,5f8aec0200 inst System.Void(System.IAsyncResult)
+m CheckConnectFromBack m=0x5f8575f380 q=7c3dd31394,5f81399b10,7cc05244ec,7ccb59d13c,0,7cc05244ec,86ffff0000,5f8aec0220 inst System.Void()
+m RemoveCache m=0x5f8575f3c0 q=7c3dd313b4,5f81399b10,7cc05246ac,7ccb587970,0,7cc05246ac,10086ffff0000,5f8aec0240 inst System.Void(System.UInt32)
+m DisconnectGameServer m=0x5f8575f400 q=7c3dd313d4,5f81399b10,7cc0516954,7ccb59d13c,0,7cc0516954,86ffff0000,5f8aec0260 inst System.Void()
+m ShowErrorDialog m=0x5f8575f440 q=7c3dd313f4,5f81399b10,7cc051e478,7ccb4dea98,0,7cc051e478,30086ffff0000,5f8aec0280 inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,miHoYo.HYG.Network.NetManager.NetInfoPack)
+m PingRegionAddress m=0x5f8575f480 q=7c3dd31414,5f81399b10,7cc052491c,7ccb57bce4,0,7cc052491c,10081ffff0000,5f8aec02a0 inst System.Collections.IEnumerator(miHoYo.HYG.Network.ServerConfigAddress)
+m PreparePlayerSwitchGateReconnectState m=0x5f8575f4c0 q=7c3dd31434,5f81399b10,7cc0524af0,7ccb59d13c,0,7cc0524af0,86ffff0000,5f8aec02c0 inst System.Void()
+m TryBeginConnect m=0x5f8575f500 q=7c3dd31454,5f81399b10,7cc0522f14,7ccb48adc8,0,7cc0522f14,40081ffff0000,5f8aec02e0 inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Net.IPAddress&)
+m HandleError m=0x5f8575f540 q=7c3dd31474,5f81399b10,7cc051422c,7ccb5543c8,0,7cc051422c,20086ffff0000,5f8aec0300 inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+m AddGateAddress m=0x5f8575f580 q=7c3dd31494,5f81399b10,7cc052286c,7ccb356ca4,0,7cc052286c,30091ffff0000,5f8aec0320 static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.String)
+m BeginPlayerSwitchGateHandshakePhase m=0x5f8575f5c0 q=7c3dd314b4,5f81399b10,7cc0524c38,7ccb59d13c,0,7cc0524c38,86ffff0000,5f8aec0340 inst System.Void()
+m LateTick m=0x5f8139a3c0 q=7c3dd314d4,5f81399b10,7cc0524d48,7ccb59d13c,0,7cc0524d48,c6000a0000,5f8aec0360 inst System.Void()
+m PingAllDispatchAddress m=0x5f8575f600 q=7c3dd314f4,5f81399b10,7cc0519bc0,7ccb57bce4,0,7cc0519bc0,10081ffff0000,5f8aec0380 inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>)
+m RequestSecondDispatchInBackground m=0x5f8575f640 q=7c3dd31514,5f81399b10,7cc0524ec0,7ccb59d13c,0,7cc0524ec0,86ffff0000,5f8aec03a0 inst System.Void()
+m StopGateCoroutine m=0x5f8575f680 q=7c3dd31534,5f81399b10,7cc0525658,7ccb59d13c,0,7cc0525658,81ffff0000,5f8aec03c0 inst System.Void()
+m OnConnectedCallback m=0x5f846bee60 q=7c3dd31554,5f81399b10,7cc052585c,7ccb59d13c,0,7cc052585c,86ffff0000,5f8aec03e0 inst System.Void()
+m GetAllAddress m=0x5f8575f6c0 q=7c3dd31574,5f81399b10,7cc051985c,7ccb59b290,0,7cc051985c,86ffff0000,5f8aec0400 inst System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>()
+m <PingAllDispatchAddress>b__71_0 m=0x5f8575f700 q=7c3dd31594,5f81399b10,7cc0525964,7ccb599250,0,7cc0525964,81ffff0000,5f8aec0420 inst System.Boolean()
+m get_isDispatchRttProbeComplete m=0x5f8575f740 q=7c3dd315b4,5f81399b10,7cc0525974,7ccb599250,0,7cc0525974,886ffff0000,5f8aec0440 inst System.Boolean()
+m SelectServer m=0x5f8575f780 q=7c3dd315d4,5f81399b10,7cc052597c,7ccb5857e8,0,7cc052597c,10086ffff0000,5f8aec0460 inst System.Void(miHoYo.HYG.Network.ServerConfigAddress)
+m CancelGateConnect m=0x5f8575f7c0 q=7c3dd315f4,5f81399b10,7cc05220b0,7ccb59d13c,0,7cc05220b0,83ffff0000,5f8aec0480 inst System.Void()
+m get_curStopServerInfo m=0x5f8575f800 q=7c3dd31614,5f81399b10,7cc0525cc8,7ccb59b290,0,7cc0525cc8,886ffff0000,5f8aec04a0 inst Proto.StopServerInfo()
+m ShowNetInfoPage m=0x5f8575f840 q=7c3dd31634,5f81399b10,7cc0525d8c,7ccb46c680,0,7cc0525d8c,60086ffff0000,5f8aec04c0 inst System.Void(System.String,System.String,System.Action,System.String,System.Action,System.Action)
+m BuildStopServerMessage m=0x5f8575f880 q=7c3dd31654,5f81399b10,7cc0526034,7ccb59b290,0,7cc0526034,81ffff0000,5f8aec04e0 inst System.String()
+m GetNextClientMessageId m=0x5f8575f8c0 q=7c3dd31674,5f81399b10,7cc052673c,7ccb59cdd0,0,7cc052673c,86ffff0000,5f8aec0500 inst System.UInt32()
+m StopAllPingDispatchAddress m=0x5f8575f900 q=7c3dd31694,5f81399b10,7cc0514a74,7ccb59d13c,0,7cc0514a74,86ffff0000,5f8aec0520 inst System.Void()
+m ClearSecondDispatchData m=0x5f8575f940 q=7c3dd316b4,5f81399b10,7cc052533c,7ccb59d13c,0,7cc052533c,81ffff0000,5f8aec0540 inst System.Void()
+m SetClientNull m=0x5f8575f980 q=7c3dd316d4,5f81399b10,7cc0526818,7ccb5857e8,0,7cc0526818,10083ffff0000,5f8aec0560 inst System.Void(A194B13FC5822776)
+m get_IsGateConnectFailed m=0x5f8575f9c0 q=7c3dd316f4,5f81399b10,7cc0526910,7ccb599250,0,7cc0526910,883ffff0000,5f8aec0580 inst System.Boolean()
+m get_PlayerSwitchGateUid m=0x5f8575fa00 q=7c3dd31714,5f81399b10,7cc051a4c4,7ccb59cdd0,0,7cc051a4c4,886ffff0000,5f8aec05a0 inst System.UInt32()
+m GetClient m=0x5f8575fa40 q=7c3dd31734,5f81399b10,7cc0526920,7ccb59b290,0,7cc0526920,86ffff0000,5f8aec05c0 inst A194B13FC5822776()
+m <>iFixBaseProxy_ClearOnBackHome m=0x5f8575fa80 q=7c3dd31754,5f81399b10,7cc05269f0,7ccb59d13c,0,7cc05269f0,6ffff0000,5f8aec05e0 inst System.Void()
+m <>iFixBaseProxy_ReloadRes m=0x5f8575fac0 q=7c3dd31774,5f81399b10,7cc05269f4,7ccb59d13c,0,7cc05269f4,6ffff0000,5f8aec0600 inst System.Void()
+m get_IsGateConnectSucceeded m=0x5f8575fb00 q=7c3dd31794,5f81399b10,7cc05269f8,7ccb599250,0,7cc05269f8,883ffff0000,5f8aec0620 inst System.Boolean()
+m ShowServerStop m=0x5f8575fb40 q=7c3dd317b4,5f81399b10,7cc0526a08,7ccb5543c8,0,7cc0526a08,20086ffff0000,5f8aec0640 inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+m get_PlayerSwitchGateConnectPort m=0x5f8575fb80 q=7c3dd317d4,5f81399b10,7cc05272c0,7ccb59cdb0,0,7cc05272c0,886ffff0000,5f8aec0660 inst System.UInt16()
+m ReloadRes m=0x5f8139a400 q=7c3dd317f4,5f81399b10,7cc05272dc,7ccb59d13c,0,7cc05272dc,c6000f0000,5f8aec0680 inst System.Void()
+m RestartProcess m=0x5f8575fbc0 q=7c3dd31814,5f81399b10,7cc0527488,7ccb59d13c,0,7cc0527488,86ffff0000,5f8aec06a0 inst System.Void()
+m AddAddress m=0x5f8575fc00 q=7c3dd31834,5f81399b10,7cc0527630,7ccb556984,0,7cc0527630,20086ffff0000,5f8aec06c0 inst System.Void(miHoYo.HYG.Network.ServerConfigAddress,miHoYo.HYG.Network.DispatchServerType)
+m get_HasPlayerSwitchGateSocketBroken m=0x5f8575fc40 q=7c3dd31854,5f81399b10,7cc0527808,7ccb599250,0,7cc0527808,886ffff0000,5f8aec06e0 inst System.Boolean()
+m get_HasPlayerSwitchGateDisconnectCompleted m=0x5f8575fc80 q=7c3dd31874,5f81399b10,7cc0527810,7ccb599250,0,7cc0527810,886ffff0000,5f8aec0700 inst System.Boolean()
+m <>iFixBaseProxy_Tick m=0x5f8575fcc0 q=7c3dd31894,5f81399b10,7cc0527818,7ccb59d13c,0,7cc0527818,6ffff0000,5f8aec0720 inst System.Void()
+m GetDefaultServerConfig m=0x5f8575fd00 q=7c3dd318b4,5f81399b10,7cc052781c,7ccb57bce4,0,7cc052781c,10086ffff0000,5f8aec0740 inst miHoYo.HYG.Network.ServerConfigAddress(System.String)
+m set_DeferConnectOnLoginScene m=0x5f8575fd40 q=7c3dd318d4,5f81399b10,7cc0527aa0,7ccb5830a4,0,7cc0527aa0,10881ffff0000,5f8aec0760 inst System.Void(System.Boolean)
+m BgSecondDispatchWrapper m=0x5f8575fd80 q=7c3dd318f4,5f81399b10,7cc0525478,7ccb549aa0,0,7cc0525478,20081ffff0000,5f8aec0780 inst System.Collections.IEnumerator(miHoYo.HYG.Network.SecondDispatchProc,miHoYo.HYG.Network.ServerConfigAddress)
+m IsUsableGateAddress m=0x5f8575fdc0 q=7c3dd31914,5f81399b10,7cc051b050,7ccb398d34,0,7cc051b050,10091ffff0000,5f8aec07a0 static System.Boolean(System.Net.IPAddress)
+m get_IsPlayerSwitchGateInProgress m=0x5f8575fe00 q=7c3dd31934,5f81399b10,7cc0527ab4,7ccb599250,0,7cc0527ab4,886ffff0000,5f8aec07c0 inst System.Boolean()
+m TryGetKcpWaitSnd m=0x5f8575fe40 q=7c3dd31954,5f81399b10,7cc0527abc,7ccb3984ec,0,7cc0527abc,10096ffff0000,5f8aec07e0 static System.Boolean(System.UInt32&)
+m GateConnectCoroutine m=0x5f8575fe80 q=7c3dd31974,5f81399b10,7cc05229e4,7ccb454330,0,7cc05229e4,80081ffff0000,5f8aec0800 inst System.Collections.IEnumerator(miHoYo.HYG.Network.ClientType,System.Boolean,System.String,System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>)
+m ShowNetInfoPage m=0x5f8575fec0 q=7c3dd31994,5f81399b10,7cc0527c98,7ccb5857e8,0,7cc0527c98,10086ffff0000,5f8aec0820 inst System.Void(miHoYo.HYG.Network.NetManager.NetInfoPack)
+class miHoYo.HYG.Network.NetManager methods=157
+f _assignments : System.Collections.Generic.List<F52FC0D6676F30D4> @0x18
+f _serverLruList : miHoYo.HYG.Network.ServerLRUList @0x20
+f _curStopServerInfoRef : HYGProtoTool.ProtoRef<Proto.StopServerInfo> @0x28
+f curStopServerMsg : System.String @0x38
+f <lastIPAddress>k__BackingField : System.Net.IPAddress @0x40
+f _pingAllRegionAddressCoroutine : UnityEngine.Coroutine @0x48
+f _coroutine : miHoYo.HYG.Network.NetCoroutine @0x50
+f curServerName : System.String @0x58
+f _allAddressPingCoroutines : System.Collections.Generic.List<UnityEngine.Coroutine> @0x60
+f packetCache : System.Collections.Generic.List<F0DEC767047ED33D> @0x68
+f _bgSecondDispatchCoroutine : UnityEngine.Coroutine @0x70
+f _bgDispatchedServerName : System.String @0x78
+f _activeDispatchRttRequests : System.Collections.Generic.HashSet<UnityEngine.Networking.UnityWebRequest> @0x80
+f _curRegionInfoRef : HYGProtoTool.ProtoRef<Proto.RegionInfo> @0x88
+f cacheCallbackDic : System.Collections.Generic.Dictionary<System.UInt32,System.Action> @0x98
+f curServerConfig : miHoYo.HYG.Network.ServerConfigAddress @0xa0
+f _processes : System.Collections.Generic.List<miHoYo.HYG.Network.NetProcessBase> @0xa8
+f _playerSwitchGateContext : miHoYo.HYG.Network.NetManager.PlayerSwitchGateContext @0xb0
+f _waitPack : miHoYo.HYG.Network.NetManager.NetWaitPack @0xb8
+f serverPatterns : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.DispatchServerType,miHoYo.HYG.Network.ServerConfigPattern> @0xc0
+f _client : A194B13FC5822776 @0xc8
+f _gateCoroutine : UnityEngine.Coroutine @0xd0
+f runInMain : System.Action @0xd8
+f _connectStartTime : System.Single @0xe0
+f _reLoginTryCount : System.Int32 @0xe4
+f isGoBackHome : System.Boolean @0xe8
+f _gateConnectTimeout : System.Boolean @0xe9
+f _hasFocus : System.Boolean @0xea
+f _playerSwitchGateSocketBroken : System.Boolean @0xeb
+f _hasStartProcess : System.Boolean @0xec
+f _isPlayerSwitchGateFallbacking : System.Boolean @0xed
+f _isInLoading : System.Boolean @0xee
+f _isPlayerSwitchGateInProgress : System.Boolean @0xef
+f _gateResult : miHoYo.HYG.Network.NetManager.GateConnectResult @0xf0
+f _gateVersion : System.Int32 @0xf4
+f _clientMessageId : System.UInt32 @0xf8
+f reloginType : miHoYo.HYG.Network.ReLoginType @0xfc
+f _playerSwitchGateLastDisconnectReason : Proto.ENetReason @0x100
+f _hasReportedLoadingClose : System.Boolean @0x104
+f <DeferConnectOnLoginScene>k__BackingField : System.Boolean @0x105
+f _onNetWaitingShowing : System.Boolean @0x106
+f _playerSwitchGatePreparedReconnectState : System.Boolean @0x107
+f _clientGen : System.Int32 @0x108
+f _clientSequenceId : System.UInt32 @0x10c
+f _playerSwitchGateSceneEntered : System.Boolean @0x110
+f _inProcessing : System.Boolean @0x111
+f _isPlayerSwitchGateControlledDisconnect : System.Boolean @0x112
+f displayBlackScreenAfterLightReLogin : System.Boolean @0x113
+f _isSocketConnected : System.Boolean @0x114
+f isReLogin : System.Boolean @0x115
+f _hasReportedLoadingOpen : System.Boolean @0x116
+f <isDispatchRttProbeComplete>k__BackingField : System.Boolean @0x117
+f _clientType : miHoYo.HYG.Network.ClientType @0x118
+f _pauseApplicationTime : System.Single @0x11c
+f secondClock : System.Double @0x120
+f _playerSwitchGatePhase : miHoYo.HYG.Network.NetManager.PlayerSwitchGatePhase @0x128
+f givenUID : System.UInt32 @0x12c
+f _gateDeadlineMs : System.Double @0x130
+f handlingError : System.Boolean @0x138
+f isServerStop : System.Boolean @0x139
+f hasAddresses : System.Boolean @0x13a
+f _playerSwitchGateDisconnectComplete : System.Boolean @0x13b
+f _pendingDispatchRttCount : System.Int32 @0x13c
+f GateConnectClock : System.Diagnostics.Stopwatch @0x66c8
+f ReceivePacketCountFrame : System.Int32 @0x5fa8
+f SendPacketCountFrame : System.Int32 @0x5fac
+f SendPacketCountSecond : System.Int32 @0x5fb0
+f _mNetState : miHoYo.HYG.Network.NetState @0x5fb4
+f Min_Retry_Interval : System.Single @0x5fb8
+f _gateResolveInFlight : System.Int32 @0x5fbc
+f PingReqInterval : System.Int32 @0x5fc0
+f MaxServerLruCount : System.Int32 @0x0
+f PingRegionAddressTimeoutSecond : System.Single @0x0
+f LogoutAndBackHome : System.Int32 @0x0
+f BackHome : System.Int32 @0x0
+f QuitGame : System.Int32 @0x0
+f GateConnectMaxCandidates : System.Int32 @0x0
+f GateConnectAttemptTimeoutMs : System.Int32 @0x0
+f GateConnectResolveTimeoutMs : System.Int32 @0x0
+f GateConnectMaxResolveInFlight : System.Int32 @0x0
+f GateConnectDefaultTimeoutMs : System.Int32 @0x0
+f USE_THREAD_PING : System.Boolean @0x0
+f MAX_CACHE_COUNT : System.Int32 @0x0
+f GoBackHomeDisconnectTimeoutSeconds : System.Single @0x0
+class miHoYo.HYG.Network.NetManager fields=84
+class miHoYo.HYG.PacketQueue`1
+m .ctor m=0x5f81d75da0 q=7c3df9d434,5f81d75a40,7ccb9924ac,7ccd2a8144,0,7ccb9b33d8,8011886ffff0000,5f81d75de0 inst System.Void(System.Int32)
+m TryDequeue m=0x5f81d75e10 q=7c3df9d454,5f81d75a40,7ccb92052c,7ccd2a8144,0,7ccb9b0dec,10086ffff0000,5f81d75e50 inst System.Boolean(ABA34AE9343DBE78&)
+m Enqueue m=0x5f81d75e80 q=7c3df9d474,5f81d75a40,7ccb996794,7ccd2a8144,0,7ccb9b39bc,10086ffff0000,5f81d75ec0 inst System.Void(System.Collections.Generic.IEnumerable<ABA34AE9343DBE78>)
+m Contains m=0x5f81d75ef0 q=7c3df9d494,5f81d75a40,7ccd2539a0,7ccd2a8144,0,7ccd2539a0,10086ffff0000,5f81d75f30 inst System.Boolean(ABA34AE9343DBE78)
+m TryDrain m=0x5f81d75f60 q=7c3df9d4b4,5f81d75a40,7ccb9579a8,7ccd2a8144,0,7ccb9b14b4,10086ffff0000,5f81d75fa0 inst System.Int32(System.Collections.Generic.IList<ABA34AE9343DBE78>)
+m TryPeek m=0x5f81d75fd0 q=7c3df9d4d4,5f81d75a40,7ccd2539a0,7ccd2a8144,0,7ccd2539a0,10086ffff0000,5f81d76010 inst ABA34AE9343DBE78(System.Int32)
+m get_Count m=0x5f81d76040 q=7c3df9d4f4,5f81d75a40,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,886ffff0000,5f81d76080 inst System.Int32()
+m ToArray m=0x5f81d760a0 q=7c3df9d514,5f81d75a40,7ccb97ed60,7ccd2a8144,0,7ccb9b19a0,86ffff0000,5f81d760e0 inst ABA34AE9343DBE78[]()
+m Clear m=0x5f81d76100 q=7c3df9d534,5f81d75a40,7ccb98af38,7ccd2a8144,0,7ccb9b2b20,86ffff0000,5f81d76140 inst System.Void()
+m EnqueueFirst m=0x5f81d76160 q=7c3df9d554,5f81d75a40,7ccd2539a0,7ccd2a8144,0,7ccd2539a0,10086ffff0000,5f81d761a0 inst System.Void(ABA34AE9343DBE78)
+m get_Capacity m=0x5f81d761d0 q=7c3df9d574,5f81d75a40,7ccb93ce1c,7ccd2a8144,0,7ccb9b12cc,886ffff0000,5f81d76210 inst System.Int32()
+m SetCapacity m=0x5f81d76230 q=7c3df9d594,5f81d75a40,7ccb9924ac,7ccd2a8144,0,7ccb9b33d8,10081ffff0000,5f81d76270 inst System.Void(System.Int32)
+m Enqueue m=0x5f81d762a0 q=7c3df9d5b4,5f81d75a40,7ccd2539a0,7ccd2a8144,0,7ccd2539a0,10086ffff0000,5f81d762e0 inst System.Void(ABA34AE9343DBE78)
+class miHoYo.HYG.PacketQueue`1 methods=13
+f m_items : ABA34AE9343DBE78[] @0x0
+f m_lock : System.Threading.ReaderWriterLockSlim @0x0
+f m_size : System.Int32 @0x0
+f m_head : System.Int32 @0x0
+class miHoYo.HYG.PacketQueue`1 fields=4
+done targets=6

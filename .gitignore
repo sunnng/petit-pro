@@ -1,0 +1,20 @@
+# build outputs
+/build/
+/dist/
+# external downloads (APK, NDK, SDK, JRE, ecj.jar ...)
+/vendor/
+# machine-local config & secrets
+/config/env.local.ps1
+*.p12
+*.jks
+*.keystore
+*.apk
+*.so
+*.dex
+# python / editors / OS
+__pycache__/
+*.pyc
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

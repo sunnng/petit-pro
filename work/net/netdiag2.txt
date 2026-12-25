@@ -1,0 +1,889 @@
+--------- beginning of main
+12-25 15:11:22.179 22105 22156 I Naiwa   : probe: overlay show called
+12-25 15:11:22.179 22105 22156 I Naiwa   : probe: table nonnull=236
+12-25 15:11:22.182 22105 22156 I Naiwa   : probe: assemblies count=131
+12-25 15:11:22.182 22105 22156 I Naiwa   : probe: img_cs=0x5f80b6f310 img_core=0x5f80b6f5d0
+12-25 15:11:22.185 22105 22105 I Naiwa   : setAuto on=0 dist=15.0 delay=200
+12-25 15:11:22.186 22105 22105 I Naiwa   : setAutoOp on=0 mask=7 dist=20.0 autoTool=1
+12-25 15:11:22.186 22105 22105 I Naiwa   : setHuntKind kind=0 on=0 dist=18.0
+12-25 15:11:22.186 22105 22105 I Naiwa   : setHuntKind kind=1 on=1 dist=15.0
+12-25 15:11:22.186 22105 22105 I Naiwa   : setHuntKind kind=2 on=0 dist=15.0
+12-25 15:11:22.195 22105 22156 I Naiwa   : probe: Player(anchor)=0x5f80eaaa80
+12-25 15:11:22.198 22105 22156 I Naiwa   : probe: Entity=0x5f80e56c90
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: EntityQueryExtension=0x5f8457ff10
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: Entity valueSize=16 align=8
+12-25 15:11:22.201 22105 22156 I Naiwa   : Entity field[0] _guid : System.UInt64 @0x10
+12-25 15:11:22.201 22105 22156 I Naiwa   : Entity field[1] _serial : System.UInt32 @0x18
+12-25 15:11:22.201 22105 22156 I Naiwa   : Entity field[2] Factory : miHoYo.HYG.Entities.Entity.EntityFactory @0x5358
+12-25 15:11:22.201 22105 22156 I Naiwa   : Entity field[3] Invalid : miHoYo.HYG.Entities.Entity @0x6d8
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: Player.GetEntityControlledByLocalPlayer=0x5f8a569b50 ret=miHoYo.HYG.Entities.Entity params=0
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: EQE.GetPosition(1)=0x5f8477c5c0 ret=UnityEngine.Vector3 params=1 ; (-1)=0x5f8477c5c0
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: Time=0x5f89414d50
+12-25 15:11:22.201 22105 22156 I Naiwa   : probe: Time.get_timeScale=0x5f8a7bc510 set_timeScale=0x5f8a7bcb10
+12-25 15:11:22.204 22105 22156 I Naiwa   : probe: Locomotion=0x5f810e6de0 teleport=0x5f8a4fbaf0
+12-25 15:11:22.215 22105 22156 I Naiwa   : probe: auto bindings press=0x5f8a4dfaa0 phase=0x5f8a4dfae0 bestSlot=0x5f8a4e07a0 phases=0/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: .cctor/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: BlockInputState/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TempPutOnClothes/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntityType/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: InteractTypeToInt32/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetLeaveSceneButtonInfo/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanEntityInteract/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanEntityInteract/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCachedTerrainHeight/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetTerrainHeightCacheTime/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCachedTerrainHeight/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: ClearExpiredTerrainHeightCache/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCachedWaterHeight/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCachedWaterHeight/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetWaterHeight/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CheckWaterInteraction/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanEntityInteractByPos/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBindingPointPositionBySelector/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBindingPointRotationBySelector/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractWithTargetByLcSendCmd/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: HasInteractionConfig/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: HasBindingPointBySelector/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetTargetFurnitureState/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanCircularInteract/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: IsFurnitureRunning/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSimpleInteractTriggerConditionState/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSimpleInteractTriggerDisplayText/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: IsPlayerHoldingLucaBall/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TodayGuestLike/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: MessageBoardHasUnreadMessage/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: BroadcastMessageBoardHasUnreadMessage/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetLikeOrCancelLikeText/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: DoTriggerLikeOrDislikeMessageBoard/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendMessageBoardLikeReq/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetTerrainHeight/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: IsOrIsChildOfRecursive/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractCheckByRay/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetOpenStateIsUnlock/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: IsEntityPlayer/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CheckRange/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendSceneOpenChestReq/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: IsTargetSpecialChest/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetUidFromPlayerGuid/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSceneIndex/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNearestParentEntityGuid/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetParentEntityClosestToTheRoot/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CheckHouseIsTargetStatus/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CheckHouseOwnerIsNpc/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcHouseOwner/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetChatRoomId/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetTransportPointString/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CheckEntityAIsInFrontOfEntityB/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCurrentInteractTag/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCurrentInteractSlotId/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCurrentInteractTarget/1
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p0: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TriggerInteraction/3
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p0: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p1: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p2: miHoYo.HYG.GameplayTags.GameplayTag
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: ForceEntityStateMachineToStable/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetDetectRadius/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInRangeEntities/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetHighestScoreEntityInRange/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: QueryAllEntityInRange/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetHighestScoreEntity/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractInfoWithBestScore/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryInteract/4
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p0: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p1: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p2: miHoYo.HYG.GameplayTags.GameplayTag
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p3: System.Int32
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetHighestScoreNpc/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: QueryAllEntityInRangeByTag/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: QueryAllEntityInRangeByRadius/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SimulateButtonPress/5
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p0: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p1: miHoYo.HYG.Entities.Entity
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p2: miHoYo.HYG.GameplayTags.GameplayTag
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p3: System.Action<System.Boolean,System.Int32>
+12-25 15:11:22.215 22105 22156 I Naiwa   :    p4: System.Boolean
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SimulateButtonPhase/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: AddDetailedInteractionType/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: AddDetailedInteractionType/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: AddDetailedInteractionType/7
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: RemoveDetailedInteractionType/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: AddSellSignBoardInteraction/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: RemoveSellSignBoardInteraction/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSocketRealTransform/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSocketTransform/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotSocketPosition/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotSocketForward/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotSocketName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotTargetSocketName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: HasInteractionAbilitySetConfig/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetXmeisheXoidseSubEntityBySlotId/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SelectXmeisheXoidseSlot/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SelectAllXmeisheXoidseSlots/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: ClearXmeisheXoidseSelection/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: PlayXmeisheXoidseOpenAnimOnSlot/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: PlayXmeisheXoidseOpenAnimOnAll/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: ClearAndRefreshXmeisheXoidseStall/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendXmeisheXoidseHelpOpenReq/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendPlayEateReq/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryGetStallSlotIdByTargetGuid/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryGetXmeisheXoidseItemCfgId/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetMinExistingStallSlotId/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotTargetSocketRotation/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotTargetSocketPosition/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCanInteractPositionsBySlotId/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCanInteractPositionsBySlotId/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetCanInteractTransformsBySlotId/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CalculateBestInteractionRotation/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CalculateBestDirectionByConstraintType/6
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryGetNewEntityManager/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryCreateNewEntityShowModelWithAssetPath/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetAssetPath/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryCreateNewEntityShowModelWithAssetPath/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryCreateNewEntityShowModelWithConfigId/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryCreateNewEntityShowModelWithConfigId/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntityServerData/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendEntityEvent/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SendEntityEventToTarget/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSimpleInteractTriggerPerformanceId/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetPerformanceIdByTag/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSimpleInteractTriggerUIString/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetItemPerform/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcSuggestedActionForState/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcSuggestedActionForOperation/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcAvailableActions/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcAvailableActionsInPriority/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNpcShortestPathToState/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractionFurnitureCurrentState/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SearchSlotsByTag/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBestSlotByTag/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetAllSlotIdsByTag/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetPrioritizedInteractTag/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNearestEntityByConfigIdInRadius/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetNearestEntityByTagInRadius/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractFrom/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CopySearchSlotIds/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractRecommendRadius/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractRecommendRange/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractBestRangeByEntity/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractBestRange/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractAtPosition/5
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: get_LocalConstraint/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractAtPositionAutoForward/5
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanInteractAtPosition/6
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBestInteractionPosition/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBestInteractionDirection/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBestInteractionRadius/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanFurnitureRetrievable/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryFindFurnitureInteractTransformOnNavMesh/4
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TryFindFurnitureInteractTransformOnNavMesh/5
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: CanLocalPlayerShowButton/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntitySocketTransform/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntitySocketPositionBySocketName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntitySocketRotationBySocketName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntitySocketEulerAnglesBySocketName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetEntityRealSocketTransform/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: SetEntitySocketActiveBySocketName/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: DispatchAnchorRegionLightingLerpOverride/3
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: ApplyIndoorLightTemporaryZeroLerpOverride/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: RestoreIndoorLightTemporaryLerpOverride/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: TargetIsShowingHarvestInfo/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: HasUnreadStarMessage/0
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: BroadcastStarMessageHasUnreadMessage/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetInteractTarget/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: BroadcastEvent/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: BroadcastEvent/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetShopVisitCount/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallInfo/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetBuyRecord/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetSlotInfoByBuyRecord/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallSoldItemCount/1
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallBuyerName/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallPurchasedItemId/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallPurchasedItemCount/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallPurchasedItemPrice/2
+12-25 15:11:22.215 22105 22156 I Naiwa   : im: GetStallCustomerCount/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ClearStallRecord/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: StallBuy/4
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: StallEdit/7
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: StallCollectMoney/3
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: CanTeleport/0
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: UintToTag/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetStateAnimPlayerAnimTag/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetStateAnimPlayerDelay/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetStateAnimFurnitureAnimDelay/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: SwitchStateMachineTag/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ClearStateMachineTag/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: QueryStateMachineTag/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: KickoutSelfFromGroup/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: SubmitStarExpressOrderByHouseGuid/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetSouvenirSvnrTypeId/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetSouvenirSlotId/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ReportShareFoodStart/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ReportShareFoodSuccess/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ReportExchangeLuckBagInitiate/3
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ReportExchangeLuckBagComplete/3
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetBathtubFoamVfxPath/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: SetPlayerMoveActive/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetNpcFirstSecondaryInteraction/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ReportWeatherClockClick/0
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: IsInteractionHandleValid/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: BreakInteractionPolicySetting/6
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: BeginInteraction/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: EndInteraction/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetInteractionContext/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetInteractionContextWithAbilityHandle/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetInteractionHandleWithAbilityHandle/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: MakeInteractionHandleEventData/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetInteractionHandleFromCustomData/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ApplyDefaultFurnitureState/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: BuildEditorInteractableTags/0
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: IsEditorInteractionAllowed/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: IsEditorInteractionAllowed/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: StartContinuousInteraction/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: FinishContinuousInteraction/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: UnLockEntityAuthority/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ExitAuthorityGroup/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: UnLockSlot/3
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: DeactiveInteractionTagOnEntity/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ActiveInteractionTagOnEntity/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: CreateInteractionFakeEntity/5
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: SendEnterSceneByTransoportReq/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: DoSendTransportReq/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: BroadcastLeaveByDoorEvent/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: BroadcastEnterByDoorEvent/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: ChangeNPCSceneByTransportPointData/2
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetTransportPointData/1
+12-25 15:11:22.216 22105 22156 I Naiwa   : im: GetTransportPointTransform/1
+12-25 15:11:22.531 22105 22105 I Naiwa   : pump: il2cpp thread attached dom=0x7c6da880f0
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: HarvestPlantReq type=0x7000cd82a0
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: Activator=0x5f8a80ac10 CreateInstance=0x5f8a80af60
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req=0x700683c040 exc=0x0
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req field sceneId_ : System.UInt32
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req field isFromNpc_ : System.Boolean
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req field npcGuid_ : System.UInt64
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req field targetGuid_ : System.UInt64
+12-25 15:11:22.532 22105 22105 I Naiwa   : npi: req field _parser : Google.Protobuf.MessageParser
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: NetHandler cls=0x5f81125560
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: get_instance=0x5f8a80b820
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: Request_HarvestPlantReq=0x5f8a80d2e0
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: Request_PickUpEntityReq=0x5f8a80d3a0
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: Request_PlayerInteractReq/3 = 0x5f8a80d960
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p1 Proto.PlayerInteractionType
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p2 Proto.PlayerInteractionParam
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi: Request_PlayerInteractReq/4 = 0x5f8a80e860
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p1 Proto.PlayerInteractionType
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p2 System.UInt32
+12-25 15:11:22.537 22105 22105 I Naiwa   : npi:   p3 Proto.PlayerShowoffTargetType
+12-25 15:11:22.542 22105 22105 I Naiwa   : npi: Tool cls=0x5f80e7a3b0
+12-25 15:11:22.542 22105 22105 I Naiwa   : npi: PacketUtil cls=0x5f8521c890
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype None=0
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Normal=1
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Clothes=2
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Special=3
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Temporary=4
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Virtual=5
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype ToolsBar=6
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Momentary=7
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype UgcGrid=8
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Furniture=9
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Biota=10
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Hidden=11
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Cookware=12
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Planting=13
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Consume=14
+12-25 15:11:22.544 22105 22105 I Naiwa   : npi: bagtype Other=15
+12-25 15:11:22.548 22105 22105 I Naiwa   : npi: drop getItems=0x5f8a815dc0 dropItem=0x5f8a816040 bagT=4 bagM=7 lootGet=0x5f8a817b20 typeGet=0x5f8a818260
+12-25 15:11:22.550 22105 22105 I Naiwa   : npi: water fn=0x5f8a539660 benefit=0x5f8a539de0 held=0x5f8a587120 guidList=0x5f8a814a80 bag=1
+12-25 15:11:22.550 22105 22105 I Naiwa   : npi: water params=3
+12-25 15:11:22.550 22105 22105 I Naiwa   : npi: water p0 miHoYo.HYG.Entities.Entity
+12-25 15:11:22.550 22105 22105 I Naiwa   : npi: water p1 System.Collections.Generic.List<System.UInt64>
+12-25 15:11:22.550 22105 22105 I Naiwa   : npi: water p2 System.UInt64
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_MakeByRecipeReq/2
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookAccelerateEndReq/3
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_PlayPlantItemToScenReq/13
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_NpcPlantCropReq/7
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_LikeRecipeReq/3
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: CalculateDropablePosForServer/3
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_HarvestPlantReq/3
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookRecipeCollectReq/4
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookFinishBatchReq/6
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookAccelerateStartReq/3
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookwareSwitchReq/4
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CookRecipeTryReq/5
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_ItemDropToMapReq/4
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_ReportFishPointAreaReq/2
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: SendSceneBackEcologyDropPosNotify/5
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: Request_CatchInsectReq/4
+12-25 15:11:22.550 22105 22105 I Naiwa   : net2: ShouldCalculateDropablePosForServer/1
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: GetEntityFishingDataNode
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilRealGetFishActionNode
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilPlayFishingVfxActionNode
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetPlayerFirstShowOffAtlTagPureNode
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetCaughtFishSizePureNode
+12-25 15:11:22.551 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSetDragMixerArgActionNode
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilFishTapTipActionNode
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetAvatarShowAtlTagPureNode
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSendFishingFailedMsgActionNode
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilClearCaughtFishRecordActionNode
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingBuffValueData
+12-25 15:11:22.552 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilIsSelectedFishPureNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilCheckFishingBeforePrepareActionNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetFishCfgFloatPureNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilPlayFishingSfxActionNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetBuffScaleEatingPureNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilExitFishingCameraActionNode
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingRodObj
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: ConfigVarCanFishingFromPointToPoint
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: ConfigVarBroadcastRecentFishing
+12-25 15:11:22.553 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilQueryNearestFishActionNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSetYupiaoFishingStateActionNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingDragTaskNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilIsToolActionUnblockedPureNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilIsCaughtFishLockFailedPureNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilBroadcastFishingUIEventActionNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingState
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSendLuaFishingThrowResultActionNode
+12-25 15:11:22.554 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilModeFishingVfxActionNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilAutoGetFishPureNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetPlayerFirstShowOffLoopAtlTagPureNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingRod
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilLerpToDirActionNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSetFishingCameraActionNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSelectedFishPureNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilCloseAllUIActionNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: PerceptionFishingEventDataBBKeySelector
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingConstraint
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilHasWaterInRangePureNode
+12-25 15:11:22.555 22105 22105 I Naiwa   : fishcls2: FishingDragTask
+12-25 15:11:22.556 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilPlayMainFishAnimActionNode
+12-25 15:11:22.556 22105 22105 I Naiwa   : fishcls2: FishingState
+12-25 15:11:22.556 22105 22105 I Naiwa   : fishcls2: CreatureSetBioBeachCatchableActionNode
+12-25 15:11:22.556 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilYupiaoVfxPositionPureNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilCanFishingOnPointPureNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilResetFakeObjSizeActionNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetFishSizePureNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: CreatureIsBioBeachCatchablePureNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetWaterPosPureNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilModeThrowPosActionNode
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: Fishing
+12-25 15:11:22.557 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSetFishEatFloatActionNode
+12-25 15:11:22.558 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilSafeSetVfxHasFishActionNode
+12-25 15:11:22.558 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilCanSelectFishPureNode
+12-25 15:11:22.558 22105 22105 I Naiwa   : fishcls2: FishingPrivateUtilGetFishCfgBoolPureNode
+12-25 15:11:22.558 22105 22105 I Naiwa   : fishcls2: FishingRodCallBackFloatInvokeEntry
+12-25 15:11:22.561 22105 22105 I Naiwa   : fishcls2: FishingConstants
+12-25 15:11:22.561 22105 22105 I Naiwa   : fishcls2: BehaviourFishingArgs
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishcls2: FishingDragTask=0x5f82899100
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: .cctor/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: .ctor/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: FailedReturnFalse/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: SuccessReturnFalse/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: SetFishRotation/3
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: get_OnFailed/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: <>iFixBaseProxy_Serialize/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: GetMixerValue/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: RemoteOnActivate/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: SetMixerValue/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: RemoteOnTick/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: Color2Vec4/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: GenDelta/2
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: IsHostSilent/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: AuthorityOnActivate/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: Serialize/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: TryInitFishTool/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: <>iFixBaseProxy_GenDelta/2
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: MergeDelta/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: OnInput/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: get_OnSuccess/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: get_OnDragAnim/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: get_OnInputTriggered/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: <>iFixBaseProxy_MergeDelta/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: ColorLerp/3
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: OnInputTriggeredImpl/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: CalculateBeginEndPos/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: FailedTick/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: OnRemoteBecomeAuthority/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: DisGreatOnXZ/3
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: SafeGetNextState/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: get_OnTriggered/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: AuthorityOnDeactivate/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: TryActivate/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: __InitRepSerializer/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: OnTick/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: AuthorityOnTick/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: Deserialize/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: RemoteOnDeactivate/0
+12-25 15:11:22.571 22105 22105 I Naiwa   : fishm: <>iFixBaseProxy_Deserialize/1
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig: Request_ItemDropToMapReq/4 = 0x5f8a80eb60
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p1 System.UInt64
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p2 System.Int32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p3 System.Int32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig: Request_MakeByRecipeReq/2 = 0x5f8a80c4e0
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p1 System.Int32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig: Request_CookRecipeTryReq/5 = 0x5f8a80e4e0
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p1 System.UInt64
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p2 System.UInt32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p3 System.UInt32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p4 System.Collections.Generic.List<System.UInt64>
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig: Request_CookwareSwitchReq/4 = 0x5f8a80df60
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p1 System.UInt64
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p2 System.UInt32
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p3 System.Action<Proto.CookwareSwitchRsp>
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig: Request_CatchInsectReq/4 = 0x5f8a80f860
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p0 miHoYo.HYG.Network.NetHandler
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p1 System.UInt64
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p2 System.UInt64
+12-25 15:11:22.571 22105 22105 I Naiwa   : sig:   p3 System.Action<Proto.CatchInsectRsp>
+12-25 15:11:22.627 22105 22105 I Naiwa   : fsm: FishingRod.get_State -> miHoYo.HYG.Entities.FishingState
+12-25 15:11:22.635 22105 22105 I Naiwa   : fsm: A3B9B66761015832.B07322D424DBF12C -> miHoYo.HYG.Entities.FishingState
+12-25 15:11:22.850 22105 22105 I Naiwa   : fsm: done shown=2
+12-25 15:11:22.925 22105 22105 I Naiwa   : fishh: FishingRodObj._rod : miHoYo.HYG.Entities.FishingRod static=0
+12-25 15:11:22.929 22105 22105 I Naiwa   : fishh: A51AE58B6516EBA6.BB2BA87C3261B005 : miHoYo.HYG.Entities.FishingRod static=0
+12-25 15:11:22.940 22105 22105 I Naiwa   : fishh: ADC13602E48E5B4F.A578DDF35F0DD00D : miHoYo.HYG.Entities.FishingRod static=0
+12-25 15:11:22.943 22105 22105 I Naiwa   : fishh: FishingDragTaskNode.anchorType : miHoYo.HYG.Scripting.InDataPortWithField<miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType> static=0
+12-25 15:11:22.943 22105 22105 I Naiwa   : fishh: FishingDragTaskNode._task : miHoYo.HYG.Entities.FishingDragTask static=0
+12-25 15:11:22.974 22105 22105 I Naiwa   : fishh: FishingRod._obj : miHoYo.HYG.Entities.FishingRodObj static=0
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishEscapeAnchorType.Player : miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType static=1
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh:   value=0x0
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishEscapeAnchorType.Land : miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType static=1
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh:   value=0x1
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishEscapeAnchorType.Yupiao : miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType static=1
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh:   value=0x2
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishEscapeAnchorType.FirstEscapePos : miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType static=1
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh:   value=0x3
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishingDragTask._fishingRod : miHoYo.HYG.Entities.FishingRod static=0
+12-25 15:11:22.989 22105 22105 I Naiwa   : fishh: FishingDragTask.anchorType : miHoYo.HYG.Entities.FishingDragTask.FishEscapeAnchorType static=0
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh: InvokeType.None : Proto.FishingRodCallBackFloatInvokeEntry.Types.InvokeType static=1
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh:   value=0x0
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh: InvokeType.Id : Proto.FishingRodCallBackFloatInvokeEntry.Types.InvokeType static=1
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh:   value=0xa
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh: <>c.<>9 : Proto.FishingRodCallBackFloatInvokeEntry.<>c static=1
+12-25 15:11:23.156 22105 22105 I Naiwa   : fishh:   value=0x0
+12-25 15:11:23.448 22105 22105 I Naiwa   : fishh: hits=15
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishstate: HideAll=0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishstate: Twinkle=1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishstate: Enlarge=2
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishstate: Normal=4
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishstate: Struggle=8
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd: FishingRod class=0x5f89922d50
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform _camTransform val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN ADC13602E48E5B4F _lcfisher val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Collections.Generic.List<F14153724FBB4353> _colorHandles val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform _fishHead val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform _rootdaojvfree val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN miHoYo.HYG.Entities.FishingRodObj _obj val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform _yupiaoAnimTransRootDoajvFree2 val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN EB9D064597ECEAC6 _lcfish val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.GameObject _goObj val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform yupiao val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform rodTipIkBone val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Transform dummyYupiao val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 lastYupiaoPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN miHoYo.HYG.Entities.FishingState _state val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single TipIkEnterDuration val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _yupiaoLerpScale val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 lastYupiaoRealTransAnimPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoVfxPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 _lastAvatarPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoBeginAxisPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoThrowPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoAnimPosRootDoajvFree2 val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single TipIkExitDuration val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _jitterTimer val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoAnimEndPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN miHoYo.HYG.HTransform _avatarTrnas val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Quaternion _yupiaoLerpRotation val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single vfxPosY val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Boolean _stateSwitchedThisFrame val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Boolean _yuxianOffscreenUpdateEnabled val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Boolean _dxOpen val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 _throwBeginDir val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single ManualIkWeight val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN miHoYo.HYG.Entities.Entity _owner val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 yupiaoCurPos val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _touchDis val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN UnityEngine.Vector3 _jitterOffset val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _tipIkWeight val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _touchDuration val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F IN System.Single _adjustTimer val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F ST System.Collections.Generic.List<UnityEngine.Vector3> _debugRopePts val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F ST System.Int32 EmissionColor val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   F ST System.Int32 BaseColor val=0x0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M .ctor/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M .cctor/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M PerformUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M WaitUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M UpdateYuxianOffscreenByPosture/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M OnTouch/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M RodTipIKUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M LateUpdate/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M ThrowUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M LoseUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetFish/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M TouchUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M Clear/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M IsValid/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M get_State/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetYupiaoTargetPos/2
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M GetFishUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M GetEmptyUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M YupiaoUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M get_CurFish/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetFishingState/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SuccessUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M EndColorMod/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetYuxianUpdateWhenOffscreen/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M StruggleUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M Reset/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetRotAndScale/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M BeginColorMod/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M BeginSim/2
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M YuxianUpdate/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M SetColor/1
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M get_AvatarTrans/0
+12-25 15:11:23.449 22105 22105 I Naiwa   : fishd:   M EatUpdate/0
+12-25 15:11:23.450 22105 22105 I Naiwa   : fishd: FishingDragTask class=0x5f82899100
+12-25 15:11:23.450 22105 22105 I Naiwa   : fishd:   F IN System.String vfxPath val=0x0
+12-25 15:11:23.450 22105 22105 I Naiwa   : fishd:   F IN AF2008D5CF2D06C9 _onSuccess val=0x0
+12-25 15:11:23.450 22105 22105 I Naiwa   : fishd:   F IN EB9D064597ECEAC6 _lcFish val=0x0
+12-25 15:11:23.450 22105 22105 I Naiwa   : fishd:   F IN AF2008D5CF2D06C9 _onFailed val=0x0
+12-25 15:11:24.457 22105 22105 I Naiwa   : lua4: scan cnt=1406 no IM
+12-25 15:11:25.465 22105 22105 I Naiwa   : lua4: scan cnt=1411 no IM
+12-25 15:11:25.474 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:25.477 22105 22105 I Naiwa   : scene: scene=0 roots=4
+12-25 15:11:25.490 22105 22105 I Naiwa   : scene: go=0x7006840f00 comps=0x0 exc=0x700685c240
+12-25 15:11:25.494 22105 22105 I Naiwa   : scene: go=0x700472a2a0 comps=0x0 exc=0x700685c2d0
+12-25 15:11:25.495 22105 22105 I Naiwa   : scene: go=0x7000a4ce00 comps=0x0 exc=0x700685c360
+12-25 15:11:25.496 22105 22105 I Naiwa   : scene: go=0x7004a038e0 comps=0x0 exc=0x700685c3f0
+12-25 15:11:25.496 22105 22105 I Naiwa   : scene: scan done scenes=1 no rodobj
+12-25 15:11:26.488 22105 22105 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:11:27.489 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:27.494 22105 22105 I Naiwa   : scene: scene=0 roots=4
+12-25 15:11:27.500 22105 22105 I Naiwa   : scene: scan done scenes=1 no rodobj
+12-25 15:11:29.495 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:29.499 22105 22105 I Naiwa   : scene: scene=0 roots=4
+12-25 15:11:29.519 22105 22105 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:11:31.564 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:31.566 22105 22105 I Naiwa   : scene: scene=0 roots=5
+12-25 15:11:32.512 22105 22105 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:11:33.574 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:33.577 22105 22105 I Naiwa   : scene: scene=0 roots=5
+12-25 15:11:35.517 22105 22105 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:11:35.579 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:35.583 22105 22105 I Naiwa   : scene: scene=0 roots=5
+12-25 15:11:37.594 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:37.597 22105 22105 I Naiwa   : scene: scene=0 roots=5
+12-25 15:11:38.524 22105 22105 I Naiwa   : huntmain: PlayerLoop classes missing loop=0x0 system=0x5f89553260
+12-25 15:11:39.605 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:39.609 22105 22105 I Naiwa   : scene: scene=0 roots=5
+12-25 15:11:40.651 22105 22105 I Naiwa   : netdiag2: trigger
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpNative
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m .ctor ptr=0x7c63873514(?) inst System.Void()
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_tx_bandwidth ptr=0x7c63873534(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_peer_congestion ptr=0x7c63873554(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_create ptr=0x7c63873574(?) static System.IntPtr(Kcp.KcpClientInitParams&)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_reconnect ptr=0x7c63873594(?) static System.Int32(System.IntPtr,System.UInt32,System.UInt32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_packet_loss ptr=0x7c638735b4(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_send_packet ptr=0x7c638735d4(?) static System.Int32(System.IntPtr,Kcp.KcpPacket*)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_set_log_mask ptr=0x7c638735f4(?) static System.Void(System.IntPtr,System.Int32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_network_thread ptr=0x7c63873614(?) static System.Int32(System.IntPtr,System.Int32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_try_deque_event ptr=0x7c63873634(?) static System.Int32(System.IntPtr,Kcp.KcpEvent&)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_packet_create ptr=0x7c63873654(?) static Kcp.KcpPacket*(System.Byte[],System.Int32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_disconnect ptr=0x7c63873674(?) static System.Void(System.IntPtr,System.UInt32,System.UInt32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_waitsnd ptr=0x7c63873694(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_set_log_callback ptr=0x7c638736b4(?) static System.Void(System.IntPtr)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_packet_destroy ptr=0x7c638736d4(?) static System.Void(Kcp.KcpPacket*)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_packet_create ptr=0x7c638736f4(?) static Kcp.KcpPacket*(System.Byte*,System.Int32)
+12-25 15:11:40.654 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_rx_bandwidth ptr=0x7c63873714(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: m kcp_client_get_rtt ptr=0x7c63873734(?) static System.Int32(System.IntPtr)
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: m kcp_client_destroy ptr=0x7c63873754(?) static System.Void(System.IntPtr)
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: m kcp_client_connect ptr=0x7c63873774(?) static System.Int32(System.IntPtr,Kcp.NativeKcpAddress&,System.UInt32,System.UInt32)
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpNative methods=20
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: f LIB : System.String
+12-25 15:11:40.655 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpNative fields=1
+12-25 15:11:40.675 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpPacket
+12-25 15:11:40.676 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpPacket methods=0
+12-25 15:11:40.676 22105 22105 I Naiwa   : netdiag2: f data : System.IntPtr
+12-25 15:11:40.676 22105 22105 I Naiwa   : netdiag2: f dataLen : System.UInt32
+12-25 15:11:40.676 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpPacket fields=2
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpClientInitParams
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpClientInitParams methods=0
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f connection_timeout_time : System.UInt64
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f mtu : System.UInt32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f snd_wnd : System.UInt32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f rcv_wnd : System.UInt32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f kcp_log_mask : System.Int32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f is_debug_disable : System.Int32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f byte_check_mode : System.Int32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: f debug_byte_check : System.Int32
+12-25 15:11:40.684 22105 22105 I Naiwa   : netdiag2: class Kcp.KcpClientInitParams fields=8
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: class Kcp.NativeKcpAddress
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: m op_Implicit ptr=0x7c639c7a54(?) static System.Net.IPEndPoint(Kcp.NativeKcpAddress)
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: m op_Explicit ptr=0x7c639c7a74(?) static Kcp.NativeKcpAddress(System.Net.IPEndPoint)
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: class Kcp.NativeKcpAddress methods=2
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: f host : Kcp.AllHostAddress
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: f port : System.UInt16
+12-25 15:11:40.693 22105 22105 I Naiwa   : netdiag2: class Kcp.NativeKcpAddress fields=2
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: class Kcp.AllHostAddress
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: class Kcp.AllHostAddress methods=0
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: f is_ipv6 : System.Byte
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: f host_v4 : System.UInt32
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: f host_v6 : Kcp.AllHostAddress.<host_v6>e__FixedBuffer
+12-25 15:11:40.699 22105 22105 I Naiwa   : netdiag2: class Kcp.AllHostAddress fields=3
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: class miHoYo.HYG.Network.NetHandler
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m .ctor ptr=0x7c63ca9474(?) inst System.Void()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m .cctor ptr=0x7c63ca9494(?) static System.Void()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandler ptr=0x7c63ca94b4(?) inst System.Boolean(HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandler ptr=0x7c63ca94d4(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>,System.UInt32)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m BeginDispatchHold ptr=0x7c63ca94f4(?) static System.Void(Proto.IProtoMessage)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m TryGetCmdType ptr=0x7c63ca9514(?) inst System.Boolean(System.Int32,System.Type&)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m IsEscapeRetCode ptr=0x7c63ca9534(?) inst System.Boolean(Google.Protobuf.IMessage,System.Int32)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m TimeCount ptr=0x7c63ca9554(?) inst System.Void()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m UnregisterCmdHandler ptr=0x7c63ca9574(?) inst System.Void(HotProto.IHotProtoFacadeFactory)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m EndDispatchHold ptr=0x7c63ca9594(?) static System.Void(Proto.IProtoMessage)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m OnPlayerRetcodeHintNotify ptr=0x7c63ca95b4(?) inst System.Void(Proto.PlayerRetcodeHintNotify)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m get_instance ptr=0x7c63ca95d4(?) static miHoYo.HYG.Network.NetHandler()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandler ptr=0x7c63ca95f4(?) inst System.Boolean(System.Action<Google.Protobuf.IMessage>,System.Type,System.UInt32)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m MockOnMsgHandler ptr=0x7c63ca9614(?) inst System.Void(System.Type,Google.Protobuf.IMessage)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m UnregisterCmdHandler ptr=0x7c63ca9634(?) inst System.Void(System.Action<ABA34AE9343DBE78>)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m SendData ptr=0x7c63ca9654(?) inst System.Void(System.Int32,System.Byte[],System.Action)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m FlushMsgCount ptr=0x7c63ca9674(?) inst System.Void()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m CountAbilityByIds ptr=0x7c63ca9694(?) inst System.Void(System.Collections.Generic.List<System.ValueTuple<System.UInt32,System.Single>>)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m UnregisterCmdHandler ptr=0x7c63ca96b4(?) inst System.Void(HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m PackAndSend ptr=0x7c63ca96d4(?) inst System.Void(Proto.IProtoMessage,System.Boolean,System.UInt32)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m IsGloballyEscapedRetcode ptr=0x7c63ca96f4(?) static System.Boolean(Proto.Retcode)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca9714(?) inst System.Void(Proto.IProtoMessage,System.Action<Google.Protobuf.IMessage>,System.Type,System.Boolean)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m OnShowTipsRsp ptr=0x7c63ca9734(?) inst System.Void(Proto.ShowTipsRsp)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca9754(?) inst System.Void(HotProto.IHotProtoFacade,HotProto.IHotProtoFacadeFactory,System.Action<HotProto.IHotProtoFacade>,System.Boolean,System.Boolean)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m RemoveMsgHandler ptr=0x7c63ca9774(?) static System.Void(System.Collections.Generic.List<miHoYo.HYG.Network.NetHandler.INetMsgHandler>,System.Delegate)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m RegisterLuaCmdHandler ptr=0x7c63ca9794(?) inst System.Boolean(System.Int32,System.Action<Google.Protobuf.IMessage>)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m PreCheck ptr=0x7c63ca97b4(?) inst System.Boolean()
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m TryCreateDic ptr=0x7c63ca97d4(?) inst System.Void(miHoYo.HYG.Network.NetHandler.MsgId,System.Boolean)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m TryCreateAbilityDic ptr=0x7c63ca97f4(?) inst System.Void(System.UInt32)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca9814(?) inst System.Void(System.Int32,System.Byte[],System.Action)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m SendRpc ptr=0x7c63ca9834(?) inst System.UInt32(Proto.IProtoMessage,System.Action<ABA34AE9343DBE78>,System.Boolean,System.Boolean)
+12-25 15:11:40.704 22105 22105 I Naiwa   : netdiag2: m EndSample ptr=0x7c63ca9854(?) static System.Void()
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandler ptr=0x7c63ca9874(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m ProcessNetPacket ptr=0x7c63ca9894(?) inst System.Void(E9FFDDF99763FA5A)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m GetCmdTypeStr ptr=0x7c63ca98b4(?) inst System.String(System.Type)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m UnregisterRpcHandler ptr=0x7c63ca98d4(?) inst System.Void(System.UInt32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CheckRectCode ptr=0x7c63ca98f4(?) inst System.Void(System.UInt32,Google.Protobuf.IMessage)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CountMsg ptr=0x7c63ca9914(?) inst System.Void(E9FFDDF99763FA5A,System.Boolean)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m OnProtoFreqLimitNotify ptr=0x7c63ca9934(?) inst System.Void(Proto.ProtoFreqLimitNotify)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CollectAbilityByDoRecurrent ptr=0x7c63ca9954(?) inst System.Void(Proto.ProtoMessageBase,System.Collections.Generic.List<System.ValueTuple<System.UInt32,System.Single>>)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m BindMsgHandlerType ptr=0x7c63ca9974(?) static System.Void(miHoYo.HYG.Network.NetHandler.MsgHandler,System.Type)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m OnMapPlayMoveRsp ptr=0x7c63ca9994(?) inst System.Void(Proto.MapPlayMoveRsp)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m IsEscapeRetCode ptr=0x7c63ca99b4(?) inst System.Boolean(System.Type,System.Int32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandler ptr=0x7c63ca99d4(?) inst System.Boolean(System.Action<Google.Protobuf.IMessage>,System.Type)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca99f4(?) inst System.Void(Proto.IProtoMessage,System.Action<ABA34AE9343DBE78>,System.Boolean,System.Boolean)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m UnregisterCmdHandler ptr=0x7c63ca9a14(?) inst System.Void(System.Action<Google.Protobuf.IMessage>,System.Type)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m TryGetAbilityIdFromNode ptr=0x7c63ca9a34(?) static System.Boolean(Proto.ProtoMessageBase,System.UInt32&,System.Single&)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m MockOnMsgHandler ptr=0x7c63ca9a54(?) inst System.Void(ABA34AE9343DBE78)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m InitCmdDic ptr=0x7c63ca9a74(?) inst System.Void()
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m GetCmdId ptr=0x7c63ca9a94(?) inst System.Int32()
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m TryGetSampleMarker ptr=0x7c63ca9ab4(?) static System.Boolean(System.Type,System.Delegate,Unity.Profiling.ProfilerMarker&)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m UnregisterLuaCmdHandler ptr=0x7c63ca9ad4(?) inst System.Void(System.Int32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m GetCmdTypeStr ptr=0x7c63ca9af4(?) inst System.String(System.Int32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m InvokeMsgHandlers ptr=0x7c63ca9b14(?) static System.Void(miHoYo.HYG.Network.NetHandler.MsgHandler,Google.Protobuf.IMessage,System.Boolean,System.UInt32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m IniRegHandler ptr=0x7c63ca9b34(?) inst System.Void()
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca9b54(?) inst System.Void(HotProto.IHotProtoFacade,System.Boolean,System.Boolean)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m get_CurrentReceivedClientSequenceId ptr=0x7c63ca9b74(?) static System.UInt32()
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CountSubMsg ptr=0x7c63ca9b94(?) inst System.Void(E9FFDDF99763FA5A,System.Int32,System.Type,System.Boolean,System.Int32)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m Send ptr=0x7c63ca9bb4(?) inst System.Void(Proto.IProtoMessage,System.Boolean,System.Boolean)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m RegisterCmdHandlerBefore ptr=0x7c63ca9bd4(?) inst System.Boolean(System.Action<ABA34AE9343DBE78>)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m GetCmdId ptr=0x7c63ca9bf4(?) inst System.Int32(System.Type)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CountSplitMsg ptr=0x7c63ca9c14(?) inst System.Void(E9FFDDF99763FA5A,System.Boolean)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m CountAbility ptr=0x7c63ca9c34(?) inst System.Void(System.UInt32,System.Single)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: m BeginSample ptr=0x7c63ca9c54(?) static System.Void(System.Type,miHoYo.HYG.Network.NetHandler.INetMsgHandler)
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: class miHoYo.HYG.Network.NetHandler methods=64
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _protoType2IdLut : System.Collections.Generic.Dictionary<System.Type,System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f msgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _protoId2TypeLut : System.Collections.Generic.Dictionary<System.Int32,System.Type>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondSizeMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _freqLimitRecords : System.Collections.Generic.Dictionary<System.UInt32,miHoYo.HYG.Network.NetHandler.FreqLimitRecord>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f sendAbilityMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f receiveSumary : miHoYo.HYG.Tool.SimpleRingList<System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f sendAbilitySizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f sendSumary : miHoYo.HYG.Tool.SimpleRingList<System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f pendingsAfterSnapshot : System.Collections.Generic.List<miHoYo.HYG.IAuthorityPendingRequest>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _protoTypeToString : System.Collections.Generic.Dictionary<System.Type,System.String>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f receSizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f receMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Int32>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondSendAbilityMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondSendAbilitySizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondReceMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Int32>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f rpcRspHandlers : System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.Dictionary<System.UInt32,miHoYo.HYG.Network.NetHandler.MsgHandler>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f oneSecondReceSizeMsgCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,System.Single>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f notifyHandlers : System.Collections.Generic.Dictionary<System.Int32,miHoYo.HYG.Network.NetHandler.MsgHandler>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f msgSizeCount : System.Collections.Generic.Dictionary<miHoYo.HYG.Network.NetHandler.MsgId,miHoYo.HYG.Tool.SimpleRingList<System.Single>>
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f record : System.Boolean
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _lastFlushTime : System.Single
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _instance : miHoYo.HYG.Network.NetHandler
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f CountKey : miHoYo.HYG.Network.NetHandler.MsgId
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f _currentReceivedClientSequenceId : System.UInt32
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f isShowNpc : System.Boolean
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f kFreqLimitReportIntervalSec : System.Single
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: f DefautSaveCount : System.Int32
+12-25 15:11:40.705 22105 22105 I Naiwa   : netdiag2: class miHoYo.HYG.Network.NetHandler fields=29
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: class miHoYo.HYG.Network.NetManager
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m .ctor ptr=0x7c63930614(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m .cctor ptr=0x7c63930634(?) static System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_serverLruList ptr=0x7c63930654(?) inst miHoYo.HYG.Network.ServerLRUList()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m <>iFixBaseProxy_LateTick ptr=0x7c63930674(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m CommitGateConnected ptr=0x7c63930694(?) inst System.Boolean()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m HandleError ptr=0x7c639306b4(?) inst System.Void(miHoYo.HYG.Network.NetError)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m FinishAllPingDispatchAddress ptr=0x7c639306d4(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m ClearServerPattern ptr=0x7c639306f4(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m GetCurrentServerConfig ptr=0x7c63930714(?) inst miHoYo.HYG.Network.ServerConfigAddress()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateDisconnectTimeout ptr=0x7c63930734(?) inst System.Single()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m GetDateTimeFromTimeStamp ptr=0x7c63930754(?) inst System.DateTime(System.UInt32)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m StopAllActiveDispatchRttRequests ptr=0x7c63930774(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m InitAssignments ptr=0x7c63930794(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m HandleSdkMessage ptr=0x7c639307b4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_IsGateConnectTimeout ptr=0x7c639307d4(?) inst System.Boolean()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m HasServerSelectHistory ptr=0x7c639307f4(?) inst System.Boolean()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateConnectHost ptr=0x7c63930814(?) inst System.String()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m SortByReferenceOptimized ptr=0x7c63930834(?) inst System.Void(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>&,System.Collections.Generic.List<System.String>)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m SortServerList ptr=0x7c63930854(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m set_lastIPAddress ptr=0x7c63930874(?) inst System.Void(System.Net.IPAddress)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m StartConnect ptr=0x7c63930894(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m OnPlayerSwitchGateSceneNotify ptr=0x7c639308b4(?) inst System.Void(Proto.SelfEnterSceneNotify)
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m StartAllPingDispatchAddress ptr=0x7c639308d4(?) inst System.Void()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateEnterSceneTimeout ptr=0x7c639308f4(?) inst System.Single()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m get_DeferConnectOnLoginScene ptr=0x7c63930914(?) inst System.Boolean()
+12-25 15:11:40.707 22105 22105 I Naiwa   : netdiag2: m StartGateResolve ptr=0x7c63930934(?) inst System.Boolean(System.String,miHoYo.HYG.Network.NetManager.GateDnsState)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_curRegionInfo ptr=0x7c63930954(?) inst Proto.RegionInfo()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SendPacket ptr=0x7c63930974(?) inst System.Void(F0DEC767047ED33D,System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ClearSelection ptr=0x7c63930994(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ValidatePlayerSwitchGateContext ptr=0x7c639309b4(?) inst System.Boolean(System.String&)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_HasPlayerSwitchGateSceneEntered ptr=0x7c639309d4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m AddPacketCache ptr=0x7c639309f4(?) inst System.Void(F0DEC767047ED33D)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetSocketState ptr=0x7c63930a14(?) inst miHoYo.HYG.Network.ClientState()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m HandleRetCode ptr=0x7c63930a34(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m AddGateAddress ptr=0x7c63930a54(?) static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.Net.IPAddress)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m HandleError ptr=0x7c63930a74(?) inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m FailPlayerSwitchGate ptr=0x7c63930a94(?) inst System.Void(System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetDispatchAliveUrl ptr=0x7c63930ab4(?) static System.String(System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_IsPlayerSwitchGateWaitingScene ptr=0x7c63930ad4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TryBeginPlayerSwitchGateConnect ptr=0x7c63930af4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GoBackHomeInternal ptr=0x7c63930b14(?) inst System.Collections.IEnumerator(System.Boolean,System.Single)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CalculateWaitTime ptr=0x7c63930b34(?) inst System.Single()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m Init ptr=0x7c63930b54(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_clientType ptr=0x7c63930b74(?) inst miHoYo.HYG.Network.ClientType()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StartPreConnect ptr=0x7c63930b94(?) inst System.Void(miHoYo.HYG.GameConfig,System.Action)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TryGetKcpPeerCongestion ptr=0x7c63930bb4(?) static System.Boolean(System.UInt32&)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ResetServerStop ptr=0x7c63930bd4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnApplicationFocus ptr=0x7c63930bf4(?) inst System.Void(System.Boolean)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ShowErrorDialog ptr=0x7c63930c14(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Action)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m set_curRegionInfo ptr=0x7c63930c34(?) inst System.Void(Proto.RegionInfo)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m set_isDispatchRttProbeComplete ptr=0x7c63930c54(?) inst System.Void(System.Boolean)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m set_mNetState ptr=0x7c63930c74(?) static System.Void(miHoYo.HYG.Network.NetState)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m Tick ptr=0x7c63930c94(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m BeginPlayerSwitchGateConnectPhase ptr=0x7c63930cb4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m BeginPlayerSwitchGateControlledDisconnect ptr=0x7c63930cd4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m HandlePlayerSwitchGateDisconnected ptr=0x7c63930cf4(?) inst System.Boolean(Proto.ENetReason)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m InitClient ptr=0x7c63930d14(?) inst System.Void(miHoYo.HYG.Network.ClientType)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnLoadingStateChange ptr=0x7c63930d34(?) inst System.Void(System.Object)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_lastIPAddress ptr=0x7c63930d54(?) inst System.Net.IPAddress()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ReLoginEnd ptr=0x7c63930d74(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CompleteOneDispatchRttProbe ptr=0x7c63930d94(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StartGoBackHome ptr=0x7c63930db4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m set_curStopServerInfo ptr=0x7c63930dd4(?) inst System.Void(Proto.StopServerInfo)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ReleaseDispatchRttRequest ptr=0x7c63930df4(?) inst System.Void(UnityEngine.Networking.UnityWebRequest)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ResetPlayerSwitchGateRuntime ptr=0x7c63930e14(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m IsSecondDispatchReady ptr=0x7c63930e34(?) inst System.Boolean(System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StartCoroutine ptr=0x7c63930e54(?) inst UnityEngine.Coroutine(System.Collections.IEnumerator)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TryCloseClient ptr=0x7c63930e74(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TickAssignments ptr=0x7c63930e94(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m <HandleSdkMessage>b__100_0 ptr=0x7c63930eb4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m FailGateConnect ptr=0x7c63930ed4(?) inst System.Boolean(System.Boolean,System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ConnectCoroutine ptr=0x7c63930ef4(?) inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.NetProcessBase>,System.Action)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m IsGateLoopbackRejected ptr=0x7c63930f14(?) static System.Boolean(System.Net.IPAddress)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnReceivePacketStruct ptr=0x7c63930f34(?) inst System.Boolean(BD61BA4E647DFE93)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ClearOnBackHome ptr=0x7c63930f54(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m IsInLogoOrLoading ptr=0x7c63930f74(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m NetworkTick ptr=0x7c63930f94(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StartPlayerSwitchGate ptr=0x7c63930fb4(?) inst System.Void(Proto.PlayerSwitchGateNotify)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m Disconnect ptr=0x7c63930fd4(?) inst System.Void(Proto.ENetReason)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_isSocketConnected ptr=0x7c63930ff4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GateNowMs ptr=0x7c63931014(?) static System.Double()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m Destroy ptr=0x7c63931034(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m NetReachability ptr=0x7c63931054(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnDisconnectedCallback ptr=0x7c63931074(?) inst System.Void(System.UInt32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateSocketType ptr=0x7c63931094(?) inst miHoYo.HYG.Network.ClientType()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CancelPlayerSwitchGatePendingConnect ptr=0x7c639310b4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m HandleErrorInternal ptr=0x7c639310d4(?) inst System.Void(miHoYo.HYG.Network.NetManager.NetErrorPack)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SetPingInterval ptr=0x7c639310f4(?) inst System.Void(System.Int32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StopProcess ptr=0x7c63931114(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_mNetState ptr=0x7c63931134(?) static miHoYo.HYG.Network.NetState()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetIP ptr=0x7c63931154(?) inst System.String()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CompletePlayerSwitchGateSuccess ptr=0x7c63931174(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StopCoroutine ptr=0x7c63931194(?) inst System.Void(UnityEngine.Coroutine)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateTicket ptr=0x7c639311b4(?) inst System.String()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ConnectGateServer ptr=0x7c639311d4(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.String,System.String,System.Boolean,System.UInt32,System.Int32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateHandshakeTimeout ptr=0x7c639311f4(?) inst System.Single()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ConnectGameServer ptr=0x7c63931214(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Int32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m IsConnect ptr=0x7c63931234(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetClientRTT ptr=0x7c63931254(?) inst System.UInt32()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TryCompletePlayerSwitchGateHandshake ptr=0x7c63931274(?) inst System.Boolean(Proto.PlayerSwitchGateRsp,System.String&)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetNextClientSequenceId ptr=0x7c63931294(?) inst System.UInt32()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SetClientNull ptr=0x7c639312b4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateConnectTimeout ptr=0x7c639312d4(?) inst System.Single()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_UsePacketStruct ptr=0x7c639312f4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ReLogin ptr=0x7c63931314(?) inst System.Void(System.Boolean)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SetServerStop ptr=0x7c63931334(?) inst System.Void(Proto.StopServerInfo,System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnReceivePacket ptr=0x7c63931354(?) inst System.Boolean(F0DEC767047ED33D)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnGateResolveCompleted ptr=0x7c63931374(?) inst System.Void(System.IAsyncResult)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CheckConnectFromBack ptr=0x7c63931394(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m RemoveCache ptr=0x7c639313b4(?) inst System.Void(System.UInt32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m DisconnectGameServer ptr=0x7c639313d4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ShowErrorDialog ptr=0x7c639313f4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32,miHoYo.HYG.Network.NetManager.NetInfoPack)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m PingRegionAddress ptr=0x7c63931414(?) inst System.Collections.IEnumerator(miHoYo.HYG.Network.ServerConfigAddress)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m PreparePlayerSwitchGateReconnectState ptr=0x7c63931434(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m TryBeginConnect ptr=0x7c63931454(?) inst System.Boolean(miHoYo.HYG.Network.ClientType,System.String,System.UInt16,System.Net.IPAddress&)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m HandleError ptr=0x7c63931474(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m AddGateAddress ptr=0x7c63931494(?) static System.Void(System.Collections.Generic.List<System.Net.IPAddress>,System.Collections.Generic.List<System.Net.IPAddress>,System.String)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m BeginPlayerSwitchGateHandshakePhase ptr=0x7c639314b4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m LateTick ptr=0x7c639314d4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m PingAllDispatchAddress ptr=0x7c639314f4(?) inst System.Collections.IEnumerator(System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m RequestSecondDispatchInBackground ptr=0x7c63931514(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StopGateCoroutine ptr=0x7c63931534(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m OnConnectedCallback ptr=0x7c63931554(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetAllAddress ptr=0x7c63931574(?) inst System.Collections.Generic.List<miHoYo.HYG.Network.ServerConfigAddress>()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m <PingAllDispatchAddress>b__71_0 ptr=0x7c63931594(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_isDispatchRttProbeComplete ptr=0x7c639315b4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SelectServer ptr=0x7c639315d4(?) inst System.Void(miHoYo.HYG.Network.ServerConfigAddress)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m CancelGateConnect ptr=0x7c639315f4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_curStopServerInfo ptr=0x7c63931614(?) inst Proto.StopServerInfo()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ShowNetInfoPage ptr=0x7c63931634(?) inst System.Void(System.String,System.String,System.Action,System.String,System.Action,System.Action)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m BuildStopServerMessage ptr=0x7c63931654(?) inst System.String()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetNextClientMessageId ptr=0x7c63931674(?) inst System.UInt32()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m StopAllPingDispatchAddress ptr=0x7c63931694(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ClearSecondDispatchData ptr=0x7c639316b4(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m SetClientNull ptr=0x7c639316d4(?) inst System.Void(A194B13FC5822776)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_IsGateConnectFailed ptr=0x7c639316f4(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateUid ptr=0x7c63931714(?) inst System.UInt32()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m GetClient ptr=0x7c63931734(?) inst A194B13FC5822776()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m <>iFixBaseProxy_ClearOnBackHome ptr=0x7c63931754(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m <>iFixBaseProxy_ReloadRes ptr=0x7c63931774(?) inst System.Void()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_IsGateConnectSucceeded ptr=0x7c63931794(?) inst System.Boolean()
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m ShowServerStop ptr=0x7c639317b4(?) inst System.Void(miHoYo.HYG.Network.NetError,System.Int32)
+12-25 15:11:40.708 22105 22105 I Naiwa   : netdiag2: m get_PlayerSwitchGateConnectPort ptr=0x7c639317d4(?) inst System.UInt16()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m ReloadRes ptr=0x7c639317f4(?) inst System.Void()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m RestartProcess ptr=0x7c63931814(?) inst System.Void()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m AddAddress ptr=0x7c63931834(?) inst System.Void(miHoYo.HYG.Network.ServerConfigAddress,miHoYo.HYG.Network.DispatchServerType)
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m get_HasPlayerSwitchGateSocketBroken ptr=0x7c63931854(?) inst System.Boolean()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m get_HasPlayerSwitchGateDisconnectCompleted ptr=0x7c63931874(?) inst System.Boolean()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m <>iFixBaseProxy_Tick ptr=0x7c63931894(?) inst System.Void()
+12-25 15:11:40.709 22105 22105 I Naiwa   : netdiag2: m GetDefaultServerConfig ptr=0x7c639318b4(?) inst miHoYo.HYG.Network.ServerConfigAddress(System.String)
+12-25 15:11:43.620 22105 22105 I Naiwa   : edata: failed exc=0x0
+12-25 15:11:43.623 22105 22105 I Naiwa   : scene: scene=0 roots=5
