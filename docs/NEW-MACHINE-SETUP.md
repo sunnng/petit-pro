@@ -7,6 +7,38 @@
 
 ---
 
+## 0. 本机已备好的离线镜像：`E:\petit-pro-vendor\`（换机优先用这个）
+
+旧机已把新电脑缺的三个大件（外加 `tools`）原样镜像到 **`E:\petit-pro-vendor\`**，校验通过：
+
+```
+E:\petit-pro-vendor\
+├─ apk\PetitPlanet_1.0.0.apk      1 个文件      560.4 MB   SHA-256 f0a010769c5d8472630a2caf6991f91d2cf0e72007edeb9b3cf4bf6144125b89
+├─ ndk\android-ndk-r28c\          7,672 个文件  2,172.9 MB （r28c 原样目录）
+├─ sdk\{platform-tools, build-tools\34.0.0, platforms\android-34}   11,145 个文件  248.1 MB
+└─ tools\ecj.jar                  1 个文件      3.0 MB     SHA-256 f7686c4960cf70c2ebc5c500a73a8cfc04541b730c18f1c5c21329889b137f45
+```
+
+新电脑操作：
+
+1. 把旧机的整个 `E:\petit-pro-vendor\` 拷到新机的同一路径（U 盘/移动硬盘/局域网均可，约 2.98 GB）；
+2. clone 仓库、还原 vendor、自检、构建：
+
+```powershell
+git clone https://github.com/sunnng/petit-pro.git D:\dev\projects\petit-pro
+robocopy E:\petit-pro-vendor\apk   D:\dev\projects\petit-pro\vendor\apk   /E /NFL /NDL /NJH /NJS
+robocopy E:\petit-pro-vendor\ndk   D:\dev\projects\petit-pro\vendor\ndk   /E /NFL /NDL /NJH /NJS
+robocopy E:\petit-pro-vendor\sdk   D:\dev\projects\petit-pro\vendor\sdk   /E /NFL /NDL /NJH /NJS
+robocopy E:\petit-pro-vendor\tools D:\dev\projects\petit-pro\vendor\tools /E /NFL /NDL /NJH /NJS
+cd D:\dev\projects\petit-pro
+pwsh scripts\doctor.ps1      # 16 PASS / 0 FAIL
+pwsh scripts\build.ps1       # -> dist\petit-pro.apk
+```
+
+> 若新机没有 E 盘：把 `petit-pro-vendor` 放到任意盘，把上面 robocopy 的源路径改成实际路径即可。`tools\ecj.jar` 与 `build\signing\test.p12` 已在仓库中，第 4 条 robocopy 只是覆盖式补齐、可省略。
+
+---
+
 ## 1. GitHub 上已有的（clone 即得）
 
 - 全部源码：`src/native/wrapper.c`（已含 netdiag/netdiag2/kcptap 调试模块）、`src/java/naiwa/**`、`src/assets/**`
@@ -96,6 +128,7 @@ $py = 'C:\Python312\python.exe'   # 改成你的 python
 ## 6. 一键核对清单
 
 - [ ] `git clone https://github.com/sunnng/petit-pro.git`
+- [ ] 把旧机 `E:\petit-pro-vendor\` 拷到新机 `E:\petit-pro-vendor\`，按 §0 的 4 条 `robocopy` 还原到 `vendor\{apk,ndk,sdk,tools}`
 - [ ] 拷入 `vendor/apk/PetitPlanet_1.0.0.apk`（SHA-256 与 §2.1 一致）
 - [ ] 拷入/解压 `vendor/ndk/android-ndk-r28c`（约 2.17 GB）
 - [ ] 拷入 `vendor/sdk/{platform-tools,build-tools/34.0.0,platforms/android-34}`
