@@ -2,7 +2,8 @@
 
 > 仓库地址：https://github.com/sunnng/petit-pro （`main`）
 > 本文说明：GitHub 上已有什么、哪些大文件因 `.gitignore`/GitHub 限制**不在仓库里**、如何把它们从旧机器带过去或重新获取、以及如何校验。
-> 背景：`.gitignore` 忽略 `/vendor/`（约 2.98 GB）、`/build/`、`/dist/` 与签名文件；GitHub 单文件上限 100 MB、仓库不宜放 3 GB 二进制，所以这些必须走局域网/USB/网盘拷贝。
+> 背景：`.gitignore` 忽略 `/vendor/`（约 2.98 GB）、`/build/`、`/dist/`；GitHub 单文件上限 100 MB、仓库不宜放 3 GB 二进制，所以这些必须走局域网/USB/网盘拷贝。
+> **签名密钥 `build/signing/test.p12` 已强制加入仓库跟踪**（`git add -f`，2,542 字节），clone 即得，新机无需再拷。
 
 ---
 
@@ -28,10 +29,9 @@
 | `vendor/sdk/build-tools/34.0.0/` | — | aapt2 `4c7300d84054aa5e970323166cd078c88cf653110e15a30fbe9f8fe55a6857c0`；apksigner.jar `eefdd6aed9db9fb849e4c98a50d8741e19d1b674ba6547220bcb9c3ed152123a`；zipalign `0876c4652cd53d794a89e091be400ecb03d47c5209a82253c17834fbbd17f8a0`；d8.bat `ccc279cdc020fc20cb7889d829b9dc36a462ce4fca8ac713088f6be100b714d0` | Android SDK build-tools 34.0.0 |
 | `vendor/sdk/platforms/android-34/android.jar` | 25.1 MB | `6cea1df3efb77103ac3e2beb9bf4718964b0e0869ab16d39d29d5cbae1c147ad` | android-34 platform |
 | `vendor/ndk/android-ndk-r28c/` | 2.17 GB | source.properties `c00aa236fdb205e9be9edd9e2169763e48aca52735efff4e16f34205d49783b5` | NDK r28c（clang 编译 wrapper.c） |
-| `build/signing/test.p12` | <1 KB | `05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`（口令 `android`，见 `config/env.defaults.ps1`） | **APK 签名密钥**：要与已装设备同签名才能 `adb install -r` 覆盖安装；丢了只能新生成 → 签名变化 → 必须卸载重装、清数据并重新过协议/登录 |
+| `build/signing/test.p12` | 2,542 B | `05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`（口令 `android`，见 `config/env.defaults.ps1`） | **APK 签名密钥**：已提交在仓库里（`git add -f` 绕过 `/build/` 忽略），clone 即得。要与已装设备同签名才能 `adb install -r` 覆盖安装 |
 
-> `build/signing/test.p12` 在 `.gitignore`（`/build/`、`*.p12`），但**最值得从旧机拷走**。本机存在 `D:\dev\projects\petit-pro\build\signing\test.p12`。新机若找不到原密钥，可 `pwsh scripts/new-keystore.ps1` 生成新证书（会换签名）。
-> 本机该文件真实 SHA-256：`05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`（若你重新生成，hash 会不同）。
+> `build/signing/test.p12` 虽被 `.gitignore` 的 `/build/`、`*.p12` 匹配，但已用 `git add -f` 纳入版本控制并推送，`git clone` 后在 `build/signing/test.p12` 直接可用。SHA-256：`05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`。若丢失也可 `pwsh scripts/new-keystore.ps1` 重新生成（会换签名 → 需卸载重装）。
 
 ### 2.2 可选
 
@@ -98,7 +98,7 @@ $py = 'C:\Python312\python.exe'   # 改成你的 python
 - [ ] 拷入/解压 `vendor/ndk/android-ndk-r28c`（约 2.17 GB）
 - [ ] 拷入 `vendor/sdk/{platform-tools,build-tools/34.0.0,platforms/android-34}`
 - [ ] 拷入 `vendor/tools/ecj.jar`
-- [ ] 拷入 `build/signing/test.p12`（同签名覆盖安装的关键）
+- [ ] 确认 `build/signing/test.p12` 存在（仓库已跟踪，clone 即得；口令 `android`）
 - [ ] `pwsh scripts/doctor.ps1` → 16 PASS
 - [ ] `pwsh scripts/build.ps1` → `dist\petit-pro.apk` 生成且 apksigner verify 通过
 - [ ] （可选）`work\net\test_protopp.py` → 7 OK
