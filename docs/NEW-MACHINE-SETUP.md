@@ -1,0 +1,104 @@
+# 换机开发 · 资料清单（Petit Pro）
+
+> 仓库地址：https://github.com/sunnng/petit-pro （`main`）
+> 本文说明：GitHub 上已有什么、哪些大文件因 `.gitignore`/GitHub 限制**不在仓库里**、如何把它们从旧机器带过去或重新获取、以及如何校验。
+> 背景：`.gitignore` 忽略 `/vendor/`（约 2.98 GB）、`/build/`、`/dist/` 与签名文件；GitHub 单文件上限 100 MB、仓库不宜放 3 GB 二进制，所以这些必须走局域网/USB/网盘拷贝。
+
+---
+
+## 1. GitHub 上已有的（clone 即得）
+
+- 全部源码：`src/native/wrapper.c`（已含 netdiag/netdiag2/kcptap 调试模块）、`src/java/naiwa/**`、`src/assets/**`
+- 全部脚本：`scripts/*.ps1`、`tools/**`（repack 等）
+- 默认配置：`config/env.defaults.ps1`、`config/env.local.example.ps1`
+- PC 参考源码：`reference/pc/**`
+- 文档：`README.md`、`docs/*.md`（含 `PROTOCOL-REVERSAL-REPORT.md`、`ENVIRONMENT.md`、本文件）
+- 本次会话全部协议产物（未被忽略的部分，约 15 MB）：`work/net/**`（分析脚本、pcap、密钥样本、大消息、`REPORT.md`、`bigmsgs/`）
+- 忽略掉的运行产物：`work/net/libs/*.so`、`work/net/__pycache__/`（不需要；见 §3）
+
+## 2. 不在 GitHub、另一台电脑必需补齐的（二选一：整包拷贝 / 重新下载）
+
+### 2.1 最小集合（缺一不可，否则构建失败）
+
+| 本机路径 | 大小 | SHA-256 | 说明 / 获取 |
+|---|---|---|---|
+| `vendor/apk/PetitPlanet_1.0.0.apk` | 560.4 MB | `f0a010769c5d8472630a2caf6991f91d2cf0e72007edeb9b3cf4bf6144125b89` | 原版底包，`package.ps1` 重打包输入；只能从原来源/旧机拷 |
+| `vendor/tools/ecj.jar` | 3.0 MB | `f7686c4960cf70c2ebc5c500a73a8cfc04541b730c18f1c5c21329889b137f45` | ECJ 编译器（build-java 用） |
+| `vendor/sdk/platform-tools/` | — | adb.exe `bae5ce98846b19caa74a34900850caa8b21d01976932b2ad83baeb5de5651aee` | Android SDK platform-tools |
+| `vendor/sdk/build-tools/34.0.0/` | — | aapt2 `4c7300d84054aa5e970323166cd078c88cf653110e15a30fbe9f8fe55a6857c0`；apksigner.jar `eefdd6aed9db9fb849e4c98a50d8741e19d1b674ba6547220bcb9c3ed152123a`；zipalign `0876c4652cd53d794a89e091be400ecb03d47c5209a82253c17834fbbd17f8a0`；d8.bat `ccc279cdc020fc20cb7889d829b9dc36a462ce4fca8ac713088f6be100b714d0` | Android SDK build-tools 34.0.0 |
+| `vendor/sdk/platforms/android-34/android.jar` | 25.1 MB | `6cea1df3efb77103ac3e2beb9bf4718964b0e0869ab16d39d29d5cbae1c147ad` | android-34 platform |
+| `vendor/ndk/android-ndk-r28c/` | 2.17 GB | source.properties `c00aa236fdb205e9be9edd9e2169763e48aca52735efff4e16f34205d49783b5` | NDK r28c（clang 编译 wrapper.c） |
+| `build/signing/test.p12` | <1 KB | `05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`（口令 `android`，见 `config/env.defaults.ps1`） | **APK 签名密钥**：要与已装设备同签名才能 `adb install -r` 覆盖安装；丢了只能新生成 → 签名变化 → 必须卸载重装、清数据并重新过协议/登录 |
+
+> `build/signing/test.p12` 在 `.gitignore`（`/build/`、`*.p12`），但**最值得从旧机拷走**。本机存在 `D:\dev\projects\petit-pro\build\signing\test.p12`。新机若找不到原密钥，可 `pwsh scripts/new-keystore.ps1` 生成新证书（会换签名）。
+> 本机该文件真实 SHA-256：`05b8282d3d8181300f13fffeed0c15aea336a8175ad36b4422077e64365ea470`（若你重新生成，hash 会不同）。
+
+### 2.2 可选
+
+| 路径 | 说明 |
+|---|---|
+| `config/env.local.ps1` | 本机私有路径覆盖（旧机被 gitignore，可能不存在；不创建也能用默认 `vendor/` 布局） |
+| `work/net/libs/*.so` | 从真机拉下的 libil2cpp/libkcpnet 等分析件（被 `*.so` 忽略）；需要时用旧机 `work/net/libs` 或按 `REPORT.md` §5 从设备再 pull |
+| `work/net/xor_key_*.bin` | 已提交在仓库里（小文件），但它们是**旧会话**的 key，换局/换设备需按 `REPORT.md` §4 从 `/proc/<pid>/mem` 重新取 |
+
+## 3. 最快迁移方式：整目录打包（推荐）
+
+在旧机（Windows）打包这几个目录/文件，用移动硬盘或局域网拷到新机相同相对位置：
+
+```powershell
+# 旧机
+cd D:\dev\projects
+# 压缩成约 1.3GB 的包（vendor 2.98GB 压缩后）；如走 USB 直接 robocopy 也可以
+Compress-Archive -Path .\petit-pro\vendor, .\petit-pro\build\signing, `
+  (Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python') `
+  -DestinationPath .\petit-pro-portable.zip -CompressionLevel Optimal
+```
+
+或直接拷贝（新机先 clone 仓库到 `D:\dev\projects\petit-pro`）：
+
+```powershell
+git clone https://github.com/sunnng/petit-pro.git D:\dev\projects\petit-pro
+robocopy D:\dev\projects\petit-pro\vendor \\NEWPC\share\petit-pro\vendor /E /PURGE   # 方向按实际写
+```
+
+最省事：旧机把 `D:\dev\projects\petit-pro\vendor` 和 `build\signing` 两个目录原样拷到新机同路径即可。
+
+## 4. 新机自检与首次构建
+
+```powershell
+cd D:\dev\projects\petit-pro
+# 1) 环境自检：目标 16 PASS / 0 FAIL（缺什么按提示放到 vendor/ 或写 config/env.local.ps1）
+pwsh scripts\doctor.ps1
+# 2) 需要时生成/放置签名（若从旧机拷了 test.p12 跳过）
+# pwsh scripts\new-keystore.ps1        # 只有找不到旧密钥时才用
+# 3) 全量构建：native -> ECJ/d8 -> repack -> zipalign -> apksigner -> dist\petit-pro.apk
+pwsh scripts\build.ps1
+# 4) 快速增量（只改 wrapper.c 时）
+pwsh scripts\build.ps1 -SkipJava
+# 5) 部署（同签名用 -r 保留数据；首次/签名变化需 -Uninstall，会清数据）
+pwsh scripts\deploy.ps1 -Serial <设备序列号> -NoStart
+```
+
+依赖：Windows PowerShell 7（`pwsh`）、PATH 里的 `java.exe`（JDK 17/21，用于 apksigner/ECJ 驱动；若不在 PATH 写 `config/env.local.ps1` 的 `$JavaExe`）、Python 3.12（`work/net` 脚本用；设 `$env:PETIT_PYTHON` 或 `config/env.local.ps1` 的 `$Python`）。新机没有 `.dsh` 自带 Python 也没关系，仓库外工具而已；构建本身只用 clang/java。
+
+## 5. 新机验证协议工具（可选，验证拷贝无误）
+
+```powershell
+$py = 'C:\Python312\python.exe'   # 改成你的 python
+& $py work\net\test_protopp.py                 # 应 7 项 OK
+& $py work\net\protopp.py selftest
+```
+
+`work/net` 的抓包/密钥是旧会话数据，用于离线验证工具即可；要对新设备注入仍需按 `docs/PROTOCOL-REVERSAL-REPORT.md` §1/§4 重新取当前会话 key、token 并触发 `pp_kcptap`（重装后的 wrapper 已带调试模块，`pp_netdiag*`、`pp_kcptap`、`pp_send_hex` 触发方式见报告）。
+
+## 6. 一键核对清单
+
+- [ ] `git clone https://github.com/sunnng/petit-pro.git`
+- [ ] 拷入 `vendor/apk/PetitPlanet_1.0.0.apk`（SHA-256 与 §2.1 一致）
+- [ ] 拷入/解压 `vendor/ndk/android-ndk-r28c`（约 2.17 GB）
+- [ ] 拷入 `vendor/sdk/{platform-tools,build-tools/34.0.0,platforms/android-34}`
+- [ ] 拷入 `vendor/tools/ecj.jar`
+- [ ] 拷入 `build/signing/test.p12`（同签名覆盖安装的关键）
+- [ ] `pwsh scripts/doctor.ps1` → 16 PASS
+- [ ] `pwsh scripts/build.ps1` → `dist\petit-pro.apk` 生成且 apksigner verify 通过
+- [ ] （可选）`work\net\test_protopp.py` → 7 OK
