@@ -3,7 +3,7 @@
 > 仓库地址：https://github.com/sunnng/petit-pro （`main`）
 > 本文说明：GitHub 上已有什么、哪些大文件因 `.gitignore`/GitHub 限制**不在仓库里**、如何把它们从旧机器带过去或重新获取、以及如何校验。
 > 背景：`.gitignore` 忽略 `/vendor/`（约 2.98 GB）、`/build/`、`/dist/`；GitHub 单文件上限 100 MB、仓库不宜放 3 GB 二进制，所以这些必须走局域网/USB/网盘拷贝。
-> **签名密钥 `build/signing/test.p12` 已强制加入仓库跟踪**（`git add -f`，2,542 字节），clone 即得，新机无需再拷。
+> **签名密钥 `build/signing/test.p12`（2,542 B）与 `vendor/tools/ecj.jar`（3.0 MB）已强制加入仓库跟踪**（`git add -f` 绕过 `/build/`、`/vendor/` 忽略），clone 即得，新机无需再拷这两样。
 
 ---
 
@@ -15,6 +15,8 @@
 - PC 参考源码：`reference/pc/**`
 - 文档：`README.md`、`docs/*.md`（含 `PROTOCOL-REVERSAL-REPORT.md`、`ENVIRONMENT.md`、本文件）
 - 本次会话全部协议产物（未被忽略的部分，约 15 MB）：`work/net/**`（分析脚本、pcap、密钥样本、大消息、`REPORT.md`、`bigmsgs/`）
+- `vendor/tools/ecj.jar`（3.0 MB，ECJ 编译器；`git add -f` 已跟踪，clone 即得）
+- `build/signing/test.p12`（2,542 B，APK 签名密钥；已跟踪）
 - 忽略掉的运行产物：`work/net/libs/*.so`、`work/net/__pycache__/`（不需要；见 §3）
 
 ## 2. 不在 GitHub、另一台电脑必需补齐的（二选一：整包拷贝 / 重新下载）
@@ -24,7 +26,7 @@
 | 本机路径 | 大小 | SHA-256 | 说明 / 获取 |
 |---|---|---|---|
 | `vendor/apk/PetitPlanet_1.0.0.apk` | 560.4 MB | `f0a010769c5d8472630a2caf6991f91d2cf0e72007edeb9b3cf4bf6144125b89` | 原版底包，`package.ps1` 重打包输入；只能从原来源/旧机拷 |
-| `vendor/tools/ecj.jar` | 3.0 MB | `f7686c4960cf70c2ebc5c500a73a8cfc04541b730c18f1c5c21329889b137f45` | ECJ 编译器（build-java 用） |
+| `vendor/tools/ecj.jar` | 3.0 MB | `f7686c4960cf70c2ebc5c500a73a8cfc04541b730c18f1c5c21329889b137f45` | ECJ 编译器（build-java 用）；**已提交在仓库（`git add -f`），clone 即得，无需拷** |
 | `vendor/sdk/platform-tools/` | — | adb.exe `bae5ce98846b19caa74a34900850caa8b21d01976932b2ad83baeb5de5651aee` | Android SDK platform-tools |
 | `vendor/sdk/build-tools/34.0.0/` | — | aapt2 `4c7300d84054aa5e970323166cd078c88cf653110e15a30fbe9f8fe55a6857c0`；apksigner.jar `eefdd6aed9db9fb849e4c98a50d8741e19d1b674ba6547220bcb9c3ed152123a`；zipalign `0876c4652cd53d794a89e091be400ecb03d47c5209a82253c17834fbbd17f8a0`；d8.bat `ccc279cdc020fc20cb7889d829b9dc36a462ce4fca8ac713088f6be100b714d0` | Android SDK build-tools 34.0.0 |
 | `vendor/sdk/platforms/android-34/android.jar` | 25.1 MB | `6cea1df3efb77103ac3e2beb9bf4718964b0e0869ab16d39d29d5cbae1c147ad` | android-34 platform |
@@ -97,7 +99,7 @@ $py = 'C:\Python312\python.exe'   # 改成你的 python
 - [ ] 拷入 `vendor/apk/PetitPlanet_1.0.0.apk`（SHA-256 与 §2.1 一致）
 - [ ] 拷入/解压 `vendor/ndk/android-ndk-r28c`（约 2.17 GB）
 - [ ] 拷入 `vendor/sdk/{platform-tools,build-tools/34.0.0,platforms/android-34}`
-- [ ] 拷入 `vendor/tools/ecj.jar`
+- [ ] 确认 `vendor/tools/ecj.jar` 存在（仓库已跟踪，clone 即得）
 - [ ] 确认 `build/signing/test.p12` 存在（仓库已跟踪，clone 即得；口令 `android`）
 - [ ] `pwsh scripts/doctor.ps1` → 16 PASS
 - [ ] `pwsh scripts/build.ps1` → `dist\petit-pro.apk` 生成且 apksigner verify 通过
